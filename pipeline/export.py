@@ -39,8 +39,9 @@ def pack() -> Path:
     page = re.sub(r'<script src="(.+?)"></script>',
                   lambda m: f"<script>\n{(PLAY / m[1]).read_text(encoding='utf-8')}</script>",
                   (PLAY / "template.html").read_text(encoding="utf-8"))
-    font = base64.b64encode((PLAY / "font.woff2").read_bytes()).decode()
-    page = page.replace("url(font.woff2)", f"url(data:font/woff2;base64,{font})")
+    for name, kind in {"title.woff2": "font/woff2", "text.woff2": "font/woff2", "map.png": "image/png"}.items():
+        data = base64.b64encode((PLAY / name).read_bytes()).decode()
+        page = page.replace(f"url({name})", f"url(data:{kind};base64,{data})")
     out = PLAY / "blocgrid.html"
     out.write_text(page, encoding="utf-8")
     SITE.mkdir(exist_ok=True)

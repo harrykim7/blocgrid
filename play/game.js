@@ -5,12 +5,12 @@ var Game = (() => {
   const CANDIDATES = 12; // valid grids to compare before keeping the best one
   const PRIOR_WEIGHT = 50; // the estimate counts as much as this many players
   const TIERS = [
-    { min: 25, name: "Headline", icon: "🟦", colour: "#3b6fe0" },
-    { min: 10, name: "Briefing", icon: "🟩", colour: "#2e9e6b" },
-    { min: 5, name: "Cable", icon: "🟨", colour: "#e0b100" },
-    { min: 2, name: "Backchannel", icon: "🟧", colour: "#ee7d22" },
-    { min: 0.5, name: "Classified", icon: "🟥", colour: "#dc3b3b" },
-    { min: 0, name: "Top Secret", icon: "🟪", colour: "#8a4fd0" },
+    { min: 25, name: "Headline", icon: "🟦", colour: "#29adff" },
+    { min: 10, name: "Briefing", icon: "🟩", colour: "#00c853" },
+    { min: 5, name: "Cable", icon: "🟨", colour: "#ffe01b" },
+    { min: 2, name: "Backchannel", icon: "🟧", colour: "#ff8f00" },
+    { min: 0.5, name: "Classified", icon: "🟥", colour: "#ff004d" },
+    { min: 0, name: "Top Secret", icon: "🟪", colour: "#a13be8" },
   ];
 
   /** Every category as it stands on one day (YYYY-MM-DD). */

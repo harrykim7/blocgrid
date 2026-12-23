@@ -147,3 +147,8 @@ test("a pair has one name whichever way round it is", () => {
   assert.equal(Game.pairKey("nato", "g7"), "g7~nato");
   assert.equal(Game.pairKey("g7", "nato"), "g7~nato");
 });
+
+test("the pixel font can draw every name and label", () => {
+  const text = JSON.stringify([Object.values(DATA.countries).map(c => c.name), Object.values(DATA.cats).map(c => c.label)]);
+  assert.deepEqual([...new Set(text)].filter(c => c > "\u00ff"), []);
+});

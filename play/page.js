@@ -45,7 +45,7 @@
   const percent = Game.percent;
   const sides = n => [world.cats[state.grid.rows[Math.floor(n / 3)]], world.cats[state.grid.cols[n % 3]]];
 
-  function say(text, tone = "") { $("say").textContent = text; $("say").className = tone; }
+  function say(text, tone = "") { $("say").textContent = text; $("say").className = `panel ${tone}`; }
 
   function newGrid() {
     const last = memory.get("lastGrid", []);
@@ -64,19 +64,14 @@
     return el("button", { className: "cat", type: "button", onclick: () => explain(c), "aria-label": `${c.label}. See the rule` }, el("span", {}, c.label));
   }
 
-  function plus() {
-    const t = document.createElement("template");
-    t.innerHTML = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg>';
-    return t.content.firstChild;
-  }
-
   function square(n) {
     const got = state.cells[n], [row, col] = sides(n);
     const where = `${row.label} and ${col.label}`;
     const b = el("button", { type: "button", title: got ? name(got.iso) : "", onclick: () => got || state.over ? answers(n) : ask(n) });
     if (got) {
       b.className = "cell done";
-      b.append(flag(got.iso), el("span", { className: "cap" }, el("span", {}, name(got.iso)), rate(got.share)));
+      b.style.setProperty("--c", Game.tier(got.share).colour);
+      b.append(el("span", { className: "pic" }, flag(got.iso)), el("span", { className: "cap" }, el("span", { className: name(got.iso).length > 15 ? "long" : "" }, name(got.iso)), rate(got.share)));
       b.setAttribute("aria-label", `${where}: ${name(got.iso)}, ${percent(got.share)}${got.note ? ", disputed" : ""}`);
     } else if (state.over) {
       const cell = state.grid.cells[n];
@@ -85,17 +80,94 @@
       b.setAttribute("aria-label", `${where}: not filled. See the answers`);
     } else {
       b.className = "cell open";
-      b.append(plus());
+      b.append(el("b", {}, "?"));
       b.setAttribute("aria-label", `${where}: empty`);
     }
     return b;
+  }
+
+  /** Run the score to its new value in a few steps, like an arcade counter. */
+  let shown = 900, ticking = 0;
+  function tally() {
+    clearInterval(ticking);
+    const goal = Math.round(Game.score(state)), from = shown;
+    if (calm.matches || goal === from) { $("score").textContent = shown = goal; return; }
+    let i = 0;
+    ticking = setInterval(() => {
+      $("score").textContent = shown = Math.round(from + (goal - from) * ++i / 8);
+      if (i === 8) clearInterval(ticking);
+    }, 45);
+  }
+
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const NOTES = { right: [523, 659, 784, 1047], rare: [523, 659, 784, 1047, 1319, 1568], wrong: [196, 147], free: [440, 440], start: [392, 523], win: [523, 523, 523, 698, 880, 784, 880, 1047], over: [392, 330, 262, 196] };
+  let audio;
+  function beep(tune) {
+    if (!$("sound").checked) return;
+    try {
+      audio ??= new AudioContext();
+      audio.resume();
+      NOTES[tune].forEach((hz, i) => {
+        const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + i * .08;
+        o.type = "square";
+        o.frequency.value = hz;
+        g.gain.setValueAtTime(.04, t);
+        g.gain.exponentialRampToValueAtTime(.0005, t + .12);
+        o.connect(g).connect(audio.destination);
+        o.start(t);
+        o.stop(t + .13);
+      });
+    } catch { /* silent */ }
+  }
+
+  /** Throw square sparks out of a square, and float a label above it. */
+  function burst(cell, colours, label, count = 18) {
+    if (calm.matches) return;
+    const box = cell.getBoundingClientRect(), x = box.left + box.width / 2, y = box.top + box.height / 2;
+    for (let i = 0; i < count; i++) {
+      const bit = el("i", { className: "bit" }), turn = i / count * 2 * Math.PI, far = 70 + Math.random() * 80;
+      bit.style.cssText = `left:${x}px;top:${y}px;background:${colours[i % colours.length]}`;
+      document.body.append(bit);
+      const dx = Math.cos(turn) * far, dy = Math.sin(turn) * far;
+      bit.animate([{ transform: "none" }, { transform: `translate(${dx}px,${dy - 30}px)`, offset: .5 }, { transform: `translate(${dx * 1.3}px,${dy + 90}px)` }],
+        { duration: 650 + Math.random() * 250, easing: "steps(10)" }).onfinish = () => bit.remove();
+    }
+    if (!label) return;
+    const tag = el("span", { className: "tag", "aria-hidden": "true" }, label);
+    tag.style.cssText = `left:${Math.min(Math.max(x, 90), innerWidth - 90)}px;top:${box.top}px`;
+    document.body.append(tag);
+    tag.animate([{ transform: "translateY(20px)" }, { transform: "translateY(-22px)", offset: .3 }, { transform: "translateY(-22px)" }], { duration: 1100, easing: "steps(8)" }).onfinish = () => tag.remove();
+  }
+
+  function react(n, r) {
+    const cell = $("grid").querySelectorAll(".cell")[n];
+    if (r.share !== undefined) {
+      const t = Game.tier(r.share);
+      cell.classList.add("land");
+      setTimeout(() => cell.classList.remove("land"), 1200);
+      burst(cell, [t.colour, "#fff", "#ffd21f"], t.name);
+      beep(r.share < 5 ? "rare" : "right");
+    } else {
+      if (r.result === "wrong") {
+        cell.classList.add("miss");
+        setTimeout(() => cell.classList.remove("miss"), 400);
+      }
+      beep(r.result === "wrong" ? "wrong" : "free");
+    }
+    if (r.result !== "unknown") $("pips").children[state.guesses]?.classList.add("lost");
+    if (state.over) setTimeout(() => {
+      const won = state.cells.every(Boolean);
+      beep(won ? "win" : "over");
+      if (won) $("grid").querySelectorAll(".cell").forEach((c, i) => setTimeout(() => burst(c, Game.TIERS.map(t => t.colour), "", 12), i * 90));
+    }, 700);
   }
 
   function draw() {
     const { rows, cols } = state.grid;
     $("grid").replaceChildren(el("div", { className: "cat corner" }, "Select a category to see its rule"), ...cols.map(category),
       ...rows.flatMap((r, i) => [category(r), ...[0, 1, 2].map(j => square(i * 3 + j))]));
-    $("score").textContent = Math.round(Game.score(state));
+    tally();
+    $("pips").replaceChildren(...Array.from({ length: Game.GUESSES }, (_, i) => el("i", { className: state.unlimited || i < state.guesses ? "on" : "" })));
     $("left").textContent = state.unlimited ? "∞" : state.guesses;
     const begun = state.guesses < Game.GUESSES;
     $("unlimited").disabled = begun;
@@ -153,15 +225,19 @@
     said = $("say").textContent;
     draw();
     if (state.over) finished();
-    $("grid").querySelectorAll(".cell")[n].focus();
+    $("grid").querySelectorAll(".cell")[n].focus({ focusVisible: false });
+    react(n, r);
     if (r.share === undefined) return;
     const grid = state.grid;
     const reply = await api("/api/guess", { a: row.id, b: col.id, iso, player: player() });
     if (!reply || state.grid !== grid) return;
     state = Game.reshare(state, n, reply.counts);
-    const focus = [...$("grid").children].indexOf(document.activeElement);
-    draw();
-    if (focus >= 0) $("grid").children[focus].focus();
+    // Change only this square's numbers, so its landing is not cut short.
+    const old = $("grid").querySelectorAll(".cell")[n], fresh = square(n);
+    old.querySelector(".cap").replaceChildren(...fresh.querySelector(".cap").childNodes);
+    old.style.cssText = fresh.style.cssText;
+    old.setAttribute("aria-label", fresh.getAttribute("aria-label"));
+    tally();
     if (state.over) finished();
   }
 
@@ -229,7 +305,9 @@
     state = Game.start(state.grid, $("unlimited").checked);
     draw();
   };
-  $("new").onclick = newGrid;
+  $("sound").checked = memory.get("sound", false) === true;
+  $("sound").onchange = () => { memory.set("sound", $("sound").checked); beep("right"); };
+  $("new").onclick = () => { newGrid(); beep("start"); };
   $("help").onclick = () => show("How to play", ...HELP.map(t => el("p", {}, t)));
   $("finish").onclick = () => {
     if (!sure) { sure = true; $("finish").textContent = "Press again to finish"; return; }
@@ -237,6 +315,7 @@
     said = "";
     draw();
     finished();
+    beep("over");
   };
   $("share").onclick = async () => {
     const text = Game.shareText(state);

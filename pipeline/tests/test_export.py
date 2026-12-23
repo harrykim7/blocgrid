@@ -53,4 +53,4 @@ def test_the_game_is_one_file_that_needs_nothing_else():
         assert (ROOT / "play" / name).read_text(encoding="utf-8") in page, \
             "run: python -m pipeline.cli export"
     assert page.count("</script>") == 4
-    assert "url(font.woff2)" not in page
+    assert re.findall(r"url\((?!data:)", page) == []
