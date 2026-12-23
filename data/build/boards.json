@@ -1,0 +1,3686 @@
+[
+ {
+  "id": 1,
+  "date": "2027-01-04",
+  "headline": "g20",
+  "approved": false,
+  "rows": [
+   {
+    "id": "liberal-democracy",
+    "label": "Liberal democracy",
+    "rule": "V-Dem classed it as a liberal democracy in 2025.",
+    "source": {
+     "name": "V-Dem v16, Regimes of the World, via Our World in Data",
+     "url": "https://ourworldindata.org/grapher/political-regime",
+     "licence": "CC BY-SA 4.0",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "g20",
+    "label": "G20 member",
+    "rule": "A country that is a member in its own right. The EU, the African Union and guests do not count.",
+    "source": {
+     "name": "G20 Miami 2026",
+     "url": "https://g20.org/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "unclos-nonparty",
+    "label": "Not party to the Law of the Sea convention",
+    "rule": "Not bound by the 1982 UN Convention on the Law of the Sea (UNCLOS), whether or not it signed.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en&Temp=mtdsg3",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "ccm-party",
+    "label": "Party to the cluster munitions ban",
+    "rule": "Bound by the 2008 Convention on Cluster Munitions today. Signing without ratifying does not count.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-6&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "palestine-not-recognised",
+    "label": "Does not recognise Palestine",
+    "rule": "Has not recognised the State of Palestine.",
+    "source": {
+     "name": "Wikipedia, International recognition of Palestine",
+     "url": "https://en.wikipedia.org/wiki/International_recognition_of_Palestine",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "un-founder",
+    "label": "Founding UN member",
+    "rule": "One of the 51 original members of the UN in 1945, or the same state under a newer name.",
+    "source": {
+     "name": "United Nations",
+     "url": "https://www.un.org/en/about-us/growth-in-un-membership",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "AU": 0.067741,
+     "JP": 0.064263,
+     "DE": 0.063579,
+     "ES": 0.058386,
+     "FR": 0.056425,
+     "CZ": 0.052883,
+     "NL": 0.051595,
+     "NZ": 0.049064,
+     "CH": 0.046697,
+     "IT": 0.04615,
+     "NO": 0.045971,
+     "SE": 0.043779,
+     "BE": 0.040123,
+     "DK": 0.038259,
+     "IS": 0.037371,
+     "AT": 0.035272,
+     "IE": 0.03267,
+     "LU": 0.031145,
+     "UY": 0.030706,
+     "SC": 0.029726,
+     "CL": 0.02921,
+     "TT": 0.025835,
+     "CR": 0.02315
+    },
+    "contested": {},
+    "unknown": [
+     "AD",
+     "AG",
+     "BZ",
+     "GD",
+     "KN",
+     "LC",
+     "LI",
+     "MC",
+     "NR",
+     "PS",
+     "PW",
+     "SM",
+     "VA",
+     "VC",
+     "WS"
+    ]
+   },
+   {
+    "yes": {
+     "JP": 0.097326,
+     "DE": 0.09629,
+     "TW": 0.086459,
+     "NL": 0.078141,
+     "NZ": 0.074308,
+     "CH": 0.070722,
+     "IT": 0.069894,
+     "KR": 0.062312,
+     "DK": 0.057943,
+     "AT": 0.05342,
+     "FI": 0.053063,
+     "LT": 0.050461,
+     "LV": 0.045484,
+     "EE": 0.043412
+    },
+    "contested": {
+     "BE": {
+      "note": "Belgium announced recognition in September 2025 but tied it to conditions that have not been met.",
+      "prior": 0.060766
+     }
+    },
+    "unknown": [
+     "FM",
+     "KI",
+     "LI",
+     "MH",
+     "NR",
+     "PW",
+     "TO",
+     "TV",
+     "WS"
+    ]
+   },
+   {
+    "yes": {
+     "AU": 0.130151,
+     "FR": 0.108411,
+     "NL": 0.09913,
+     "NZ": 0.094268,
+     "NO": 0.088326,
+     "BE": 0.077088,
+     "DK": 0.073508,
+     "LU": 0.059839,
+     "UY": 0.058996,
+     "CL": 0.056122,
+     "CR": 0.044479
+    },
+    "contested": {
+     "TW": {
+      "note": "The Republic of China signed in 1945 and held China's seat until 1971.",
+      "prior": 0.109683
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "GB": 0.165679,
+     "CA": 0.12176,
+     "AU": 0.120898,
+     "JP": 0.114691,
+     "DE": 0.11347,
+     "FR": 0.100703,
+     "MX": 0.094261,
+     "IT": 0.082364
+    },
+    "contested": {
+     "ZA": {
+      "note": "The US left South Africa out of the 2026 G20, but it says it is still a member.",
+      "prior": 0.086176
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.415829,
+     "JP": 0.174498,
+     "DE": 0.17264,
+     "IT": 0.125313,
+     "KR": 0.11172
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.148636,
+     "GB": 0.090103,
+     "IN": 0.08411,
+     "CN": 0.068591,
+     "CA": 0.066218,
+     "AU": 0.065749,
+     "RU": 0.062922,
+     "AR": 0.058091,
+     "TR": 0.056422,
+     "FR": 0.054766,
+     "BR": 0.054284,
+     "MX": 0.051263,
+     "SA": 0.048444
+    },
+    "contested": {
+     "PL": {
+      "note": "The US listed Poland among the 2026 participants, but other members never agreed to admit it.",
+      "prior": 0.043535
+     },
+     "ZA": {
+      "note": "The US left South Africa out of the 2026 G20, but it says it is still a member.",
+      "prior": 0.046866
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AF": 0.166256,
+     "CO": 0.144225,
+     "LI": 0.120155,
+     "VA": 0.107174,
+     "AD": 0.103556,
+     "SV": 0.103496,
+     "PE": 0.098561,
+     "SS": 0.088274,
+     "BI": 0.068305
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.397327,
+     "IL": 0.193908,
+     "TW": 0.148116,
+     "XK": 0.097423,
+     "LI": 0.084428,
+     "ER": 0.078798
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.244909,
+     "IR": 0.175537,
+     "VE": 0.12461,
+     "TR": 0.092967,
+     "SY": 0.062662,
+     "CO": 0.062466,
+     "ET": 0.058039,
+     "SV": 0.044826,
+     "PE": 0.042688
+    },
+    "contested": {
+     "TW": {
+      "note": "The Republic of China signed in 1945 and held China's seat until 1971.",
+      "prior": 0.091297
+     }
+    },
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "date": "2027-01-05",
+  "headline": "nato",
+  "approved": false,
+  "rows": [
+   {
+    "id": "borders-russia-china",
+    "label": "Borders Russia or China",
+    "rule": "Shares a land border with Russia, China or both. Kaliningrad counts.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "unsc-regular",
+    "label": "Security Council: permanent, or elected 5+ times",
+    "rule": "A permanent member, or a country the UN lists with five or more elected terms, including current ones.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "gdp-top-20",
+    "label": "Top 20 GDP",
+    "rule": "Among the 20 largest economies in 2025, by GDP in current US dollars.",
+    "source": {
+     "name": "World Bank, World Development Indicators",
+     "licence": "CC BY 4.0",
+     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "nato",
+    "label": "NATO member",
+    "rule": "Party to the North Atlantic Treaty.",
+    "source": {
+     "name": "NATO",
+     "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "ctbt-not-ratified",
+    "label": "Has not ratified the test ban treaty",
+    "rule": "Has not ratified the 1996 Comprehensive Nuclear-Test-Ban Treaty (CTBT), whether or not it signed, or has withdrawn its ratification.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-4&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "military-top-20",
+    "label": "Top 20 military spender",
+    "rule": "Among the 20 largest military budgets in 2025, in constant US dollars, of countries SIPRI has a figure for.",
+    "source": {
+     "name": "SIPRI Military Expenditure Database, via Our World in Data",
+     "licence": "SIPRI terms: free for non-commercial use with credit",
+     "url": "https://ourworldindata.org/grapher/military-spending-sipri",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "NO": 0.210998,
+     "PL": 0.205867,
+     "FI": 0.16081,
+     "LT": 0.152925,
+     "LV": 0.13784,
+     "EE": 0.131561
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.22049,
+     "CN": 0.179808,
+     "RU": 0.164946,
+     "PK": 0.135985,
+     "KP": 0.122749,
+     "NP": 0.104709,
+     "BT": 0.071313
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.279101,
+     "CN": 0.227605,
+     "RU": 0.208792,
+     "PL": 0.14446,
+     "UA": 0.140043
+    },
+    "contested": {},
+    "unknown": [
+     "AF",
+     "BT",
+     "KP",
+     "LA",
+     "MM"
+    ]
+   },
+   {
+    "yes": {
+     "US": 0.201622,
+     "GB": 0.122223,
+     "CA": 0.089823,
+     "DE": 0.083707,
+     "ES": 0.076871,
+     "FR": 0.074289,
+     "NL": 0.06793,
+     "IT": 0.06076,
+     "NO": 0.060526,
+     "PL": 0.059054,
+     "BE": 0.052825,
+     "DK": 0.050372
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.325361,
+     "IN": 0.184115,
+     "CN": 0.150145,
+     "RU": 0.137734,
+     "PK": 0.113552,
+     "EG": 0.089093
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.154789,
+     "GB": 0.093833,
+     "IN": 0.087592,
+     "CN": 0.07143,
+     "CA": 0.068959,
+     "AU": 0.06847,
+     "RU": 0.065526,
+     "JP": 0.064955,
+     "DE": 0.064264,
+     "ES": 0.059015,
+     "FR": 0.057033,
+     "NL": 0.052151,
+     "IT": 0.046647,
+     "PL": 0.045337
+    },
+    "contested": {},
+    "unknown": [
+     "VE"
+    ]
+   },
+   {
+    "yes": {
+     "US": 0.236158,
+     "GB": 0.143158,
+     "CA": 0.105209,
+     "DE": 0.098046,
+     "ES": 0.090038,
+     "TR": 0.089645,
+     "FR": 0.087014,
+     "NL": 0.079565,
+     "IT": 0.071168
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.360152,
+     "IN": 0.203803,
+     "CN": 0.1662,
+     "RU": 0.152462,
+     "SA": 0.117383
+    },
+    "contested": {},
+    "unknown": [
+     "KP",
+     "SS",
+     "SY",
+     "TW",
+     "YE"
+    ]
+   },
+   {
+    "yes": {
+     "US": 0.140022,
+     "GB": 0.084881,
+     "IN": 0.079236,
+     "CN": 0.064616,
+     "CA": 0.06238,
+     "AU": 0.061939,
+     "RU": 0.059275,
+     "JP": 0.058759,
+     "DE": 0.058133,
+     "ES": 0.053385,
+     "TR": 0.053152,
+     "FR": 0.051592,
+     "NL": 0.047176,
+     "SA": 0.045637,
+     "IT": 0.042197,
+     "KR": 0.037619
+    },
+    "contested": {},
+    "unknown": [
+     "AF",
+     "CU",
+     "ER",
+     "KP",
+     "LI",
+     "SM",
+     "SY",
+     "VA",
+     "YE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "date": "2027-01-06",
+  "headline": "recognises-taiwan",
+  "approved": false,
+  "rows": [
+   {
+    "id": "unsc-never",
+    "label": "Never on the Security Council",
+    "rule": "A UN member that has not yet served a term. Service by a predecessor state does not count.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "monarchy",
+    "label": "Monarchy",
+    "rule": "Its head of state is a monarch, including the 15 countries that share King Charles III.",
+    "source": {
+     "name": "Wikipedia, List of current monarchies",
+     "url": "https://en.wikipedia.org/wiki/List_of_current_monarchies",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "recognises-taiwan",
+    "label": "Recognises Taiwan (ROC)",
+    "rule": "Has formal diplomatic relations with the Republic of China (Taiwan).",
+    "source": {
+     "name": "Taiwan Ministry of Foreign Affairs",
+     "url": "https://en.mofa.gov.tw/AlliesIndex.aspx?n=1294&sms=1007",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "commonwealth",
+    "label": "Commonwealth member",
+    "rule": "Member of the Commonwealth of Nations.",
+    "source": {
+     "name": "The Commonwealth",
+     "url": "https://thecommonwealth.org/our-member-countries",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "no-army",
+    "label": "No standing army",
+    "rule": "Has no standing army. Police, coast guards and small paramilitary units do not count as one.",
+    "source": {
+     "name": "Wikipedia, List of sovereign states without armed forces",
+     "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_without_armed_forces",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "icc-nonparty",
+    "label": "Not party to the ICC",
+    "rule": "Not bound by the Rome Statute today, including states that signed but never ratified and states whose withdrawal has taken effect.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "CY": 0.07749,
+     "MV": 0.060379,
+     "SC": 0.052147,
+     "SZ": 0.051303,
+     "PG": 0.050589,
+     "BN": 0.048634,
+     "FJ": 0.048413,
+     "KI": 0.047984,
+     "BS": 0.046926,
+     "NR": 0.046681,
+     "BZ": 0.046641,
+     "BB": 0.042558,
+     "VU": 0.038607,
+     "WS": 0.034857,
+     "GD": 0.034786,
+     "LC": 0.03344,
+     "LS": 0.033228,
+     "TO": 0.032061,
+     "DM": 0.031082,
+     "TV": 0.03079,
+     "KN": 0.030284,
+     "MW": 0.02874,
+     "SB": 0.02672,
+     "AG": 0.025658
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IS": 0.099564,
+     "LI": 0.086695,
+     "AD": 0.074719,
+     "KI": 0.072875,
+     "NR": 0.070896,
+     "VU": 0.058634,
+     "WS": 0.052938,
+     "GD": 0.052831,
+     "PW": 0.052813,
+     "LC": 0.050787,
+     "DM": 0.047206,
+     "TV": 0.046762,
+     "MH": 0.04482,
+     "SB": 0.04058,
+     "FM": 0.033564
+    },
+    "contested": {
+     "MC": {
+      "note": "Monaco has two small military units but leaves its defence to France.",
+      "prior": 0.114313
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IL": 0.109904,
+     "SA": 0.073398,
+     "KP": 0.070945,
+     "MC": 0.063097,
+     "UZ": 0.060682,
+     "MM": 0.059926,
+     "HT": 0.048334,
+     "ER": 0.044661,
+     "TM": 0.043777,
+     "SZ": 0.043006,
+     "PG": 0.042408,
+     "BT": 0.041216,
+     "BN": 0.040769,
+     "BS": 0.039337,
+     "LA": 0.036884,
+     "SS": 0.035156,
+     "PW": 0.029151,
+     "TO": 0.026876,
+     "TV": 0.025811,
+     "ST": 0.023738,
+     "SB": 0.022399,
+     "FM": 0.018526
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "GB": 0.144815,
+     "CA": 0.106426,
+     "AU": 0.105673,
+     "NZ": 0.076539,
+     "MY": 0.066081,
+     "SZ": 0.045621,
+     "PG": 0.044986,
+     "BN": 0.043248,
+     "BS": 0.041729,
+     "JM": 0.041483,
+     "BZ": 0.041475,
+     "GD": 0.030934,
+     "LC": 0.029737,
+     "LS": 0.029548,
+     "TO": 0.02851,
+     "TV": 0.02738,
+     "KN": 0.02693,
+     "SB": 0.023761,
+     "AG": 0.022816,
+     "VC": 0.022306
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "LI": 0.148932,
+     "VA": 0.132843,
+     "AD": 0.128357,
+     "GD": 0.090757,
+     "LC": 0.087245,
+     "TV": 0.080332,
+     "SB": 0.069712,
+     "VC": 0.065445
+    },
+    "contested": {
+     "MC": {
+      "note": "Monaco has two small military units but leaves its defence to France.",
+      "prior": 0.196376
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AE": 0.087292,
+     "MA": 0.077376,
+     "SA": 0.074281,
+     "MC": 0.063855,
+     "MY": 0.063043,
+     "TH": 0.059729,
+     "BH": 0.057996,
+     "OM": 0.054568,
+     "QA": 0.050768,
+     "SZ": 0.043523,
+     "VA": 0.043196,
+     "KW": 0.043108,
+     "PG": 0.042918,
+     "BT": 0.041712,
+     "BN": 0.041259,
+     "BS": 0.03981,
+     "JM": 0.039576,
+     "TO": 0.0272,
+     "TV": 0.026121,
+     "SB": 0.022668
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "SZ": 0.235829,
+     "BZ": 0.214397,
+     "LC": 0.153718,
+     "TV": 0.141538,
+     "KN": 0.13921,
+     "VC": 0.115308
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "VA": 0.248962,
+     "PW": 0.170031,
+     "LC": 0.163507,
+     "TV": 0.150551,
+     "MH": 0.144298,
+     "VC": 0.122651
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "HT": 0.255758,
+     "SZ": 0.227563,
+     "VA": 0.225853,
+     "PW": 0.154249,
+     "TV": 0.136577
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "date": "2027-01-07",
+  "headline": "nuclear-armed",
+  "approved": false,
+  "rows": [
+   {
+    "id": "unga-es11-1",
+    "label": "Did not vote for the 2022 UN resolution on Ukraine",
+    "rule": "A UN member that voted against, abstained or did not vote on UNGA resolution ES-11/1 on 2 March 2022, which demanded that Russia withdraw from Ukraine.",
+    "source": {
+     "name": "UN Digital Library",
+     "url": "https://digitallibrary.un.org/record/3959039",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "electoral-autocracy",
+    "label": "Electoral autocracy",
+    "rule": "V-Dem classed it as an electoral autocracy: elections are held but are not free or fair in 2025.",
+    "source": {
+     "name": "V-Dem v16, Regimes of the World, via Our World in Data",
+     "url": "https://ourworldindata.org/grapher/political-regime",
+     "licence": "CC BY-SA 4.0",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "five-neighbours",
+    "label": "5+ land neighbours",
+    "rule": "Shares a land border with five or more of the 197 countries. Borders of overseas territories do not count.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "in-asia",
+    "label": "In Asia",
+    "rule": "In Asia in the UN's standard regions (M49).",
+    "source": {
+     "name": "UN M49",
+     "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "nuclear-armed",
+    "label": "Nuclear-armed",
+    "rule": "Has its own nuclear weapons. Hosting another country's weapons does not count.",
+    "source": {
+     "name": "Federation of American Scientists",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "conflict-2025",
+    "label": "State-based conflict on its territory in 2025",
+    "rule": "At least 25 battle deaths on its territory in 2025 in fighting that involved a government.",
+    "source": {
+     "name": "UCDP Georeferenced Event Dataset 26.1",
+     "url": "https://ucdp.uu.se/downloads/",
+     "licence": "CC BY 4.0",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "IR": 0.115365,
+     "IN": 0.091082,
+     "CN": 0.074277,
+     "PK": 0.056174,
+     "KP": 0.050706,
+     "KZ": 0.048725,
+     "BD": 0.048362,
+     "VN": 0.046208,
+     "LK": 0.044259,
+     "UZ": 0.043371,
+     "AM": 0.04163,
+     "SY": 0.041182,
+     "AZ": 0.040656,
+     "IQ": 0.038588,
+     "KG": 0.034888,
+     "MN": 0.033713,
+     "TM": 0.031289,
+     "LA": 0.026362,
+     "TJ": 0.025025
+    },
+    "contested": {
+     "RU": {
+      "note": "Most of Russia's land is in Asia, but the UN counts it in Europe.",
+      "prior": 0.068137
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.267592,
+     "CN": 0.218219,
+     "RU": 0.200182,
+     "PK": 0.165035,
+     "KP": 0.148972
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.171512,
+     "IN": 0.135411,
+     "RU": 0.101299,
+     "PK": 0.083513,
+     "SY": 0.061225,
+     "IQ": 0.057368,
+     "ET": 0.056708,
+     "BF": 0.052922,
+     "SD": 0.042782,
+     "ML": 0.039128,
+     "SS": 0.037356,
+     "AO": 0.036025,
+     "CM": 0.035906,
+     "MZ": 0.03251,
+     "CF": 0.031584,
+     "TG": 0.02475
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.114885,
+     "IN": 0.090703,
+     "SG": 0.064376,
+     "TR": 0.060845,
+     "PK": 0.055941,
+     "PH": 0.054728,
+     "ID": 0.052864,
+     "KZ": 0.048522,
+     "LB": 0.046234,
+     "GE": 0.044141,
+     "UZ": 0.043191,
+     "TH": 0.042008,
+     "AZ": 0.040487,
+     "IQ": 0.038428,
+     "KG": 0.034743,
+     "KH": 0.03124,
+     "TJ": 0.024921
+    },
+    "contested": {
+     "EG": {
+      "note": "Sinai is in Asia, but the UN counts Egypt in Africa.",
+      "prior": 0.043891
+     },
+     "RU": {
+      "note": "Most of Russia's land is in Asia, but the UN counts it in Europe.",
+      "prior": 0.067854
+     }
+    },
+    "unknown": [
+     "BN",
+     "PS"
+    ]
+   },
+   {
+    "yes": {
+     "IN": 0.422864,
+     "RU": 0.316339,
+     "PK": 0.260798
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.133011,
+     "IN": 0.105014,
+     "RU": 0.078559,
+     "PK": 0.064766,
+     "PH": 0.063362,
+     "ID": 0.061204,
+     "CD": 0.060335,
+     "LB": 0.053528,
+     "UA": 0.052692,
+     "TH": 0.048635,
+     "IQ": 0.04449,
+     "ET": 0.043978,
+     "KH": 0.036168,
+     "BJ": 0.029571,
+     "AO": 0.027938,
+     "CM": 0.027846,
+     "MZ": 0.025212,
+     "CF": 0.024494,
+     "TG": 0.019194
+    },
+    "contested": {},
+    "unknown": [
+     "PS"
+    ]
+   },
+   {
+    "yes": {
+     "IR": 0.127692,
+     "IN": 0.100814,
+     "IL": 0.086945,
+     "CN": 0.082213,
+     "TR": 0.067627,
+     "SA": 0.058065,
+     "KZ": 0.053931,
+     "AF": 0.052381,
+     "UZ": 0.048006,
+     "MM": 0.047408,
+     "SY": 0.045582,
+     "AZ": 0.045,
+     "IQ": 0.042711,
+     "JO": 0.037027,
+     "LA": 0.029179
+    },
+    "contested": {
+     "RU": {
+      "note": "Most of Russia's land is in Asia, but the UN counts it in Europe.",
+      "prior": 0.075418
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.245271,
+     "IL": 0.211528,
+     "CN": 0.200016,
+     "RU": 0.183484,
+     "FR": 0.159701
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.12374,
+     "IN": 0.097694,
+     "IL": 0.084254,
+     "RU": 0.073084,
+     "CD": 0.05613,
+     "AF": 0.05076,
+     "UA": 0.04902,
+     "MM": 0.04594,
+     "SY": 0.044171,
+     "CO": 0.044033,
+     "IQ": 0.041389,
+     "ET": 0.040913,
+     "BF": 0.038181,
+     "SD": 0.030866,
+     "KE": 0.028782,
+     "ML": 0.02823,
+     "SS": 0.026951,
+     "CM": 0.025905,
+     "NE": 0.023716,
+     "MZ": 0.023455,
+     "CF": 0.022787
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "date": "2027-01-08",
+  "headline": "brics",
+  "approved": false,
+  "rows": [
+   {
+    "id": "brics",
+    "label": "BRICS member",
+    "rule": "Full members only. BRICS partner countries do not count.",
+    "source": {
+     "name": "BRICS India 2026",
+     "url": "https://www.brics2026.gov.in/about-us/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "oecd",
+    "label": "OECD member",
+    "rule": "Member country of the OECD. Accession candidates and key partners do not count.",
+    "source": {
+     "name": "OECD",
+     "url": "https://www.oecd.org/en/about/members-partners.html",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "military-over-2.5",
+    "label": "Military spending over 2.5% of GDP",
+    "rule": "SIPRI puts military spending above 2.5% of GDP in 2025.",
+    "source": {
+     "name": "SIPRI Military Expenditure Database, via Our World in Data",
+     "licence": "SIPRI terms: free for non-commercial use with credit",
+     "url": "https://ourworldindata.org/grapher/military-spending-as-a-share-of-gdp-sipri",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "un-founder",
+    "label": "Founding UN member",
+    "rule": "One of the 51 original members of the UN in 1945, or the same state under a newer name.",
+    "source": {
+     "name": "United Nations",
+     "url": "https://www.un.org/en/about-us/growth-in-un-membership",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "mine-ban-nonparty",
+    "label": "Not party to the Mine Ban Treaty",
+    "rule": "Not bound by the 1997 Ottawa Convention on anti-personnel mines today, including states whose withdrawal has taken effect.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "former-british",
+    "label": "Former British rule",
+    "rule": "Britain was its main colonial ruler or the power it became independent from.",
+    "source": {
+     "name": "Issue Correlates of War Colonial History 1.1, checked against Wikipedia",
+     "url": "https://www.paulhensel.org/icowcol.html",
+     "licence": "No licence stated; free academic download, cite Hensel (2018)",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "IR": 0.194521,
+     "IN": 0.153576,
+     "CN": 0.12524,
+     "RU": 0.114888,
+     "BR": 0.099117,
+     "ZA": 0.085572,
+     "EG": 0.074315,
+     "ET": 0.064316
+    },
+    "contested": {
+     "SA": {
+      "note": "BRICS lists Saudi Arabia as a member, but Riyadh has never confirmed that it joined.",
+      "prior": 0.088454
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.227524,
+     "IN": 0.179633,
+     "CN": 0.14649,
+     "RU": 0.134381,
+     "AE": 0.121586,
+     "EG": 0.086924
+    },
+    "contested": {
+     "SA": {
+      "note": "BRICS lists Saudi Arabia as a member, but Riyadh has never confirmed that it joined.",
+      "prior": 0.103462
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.367924,
+     "AE": 0.249031,
+     "ZA": 0.205006
+    },
+    "contested": {
+     "EG": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.178038
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.156659,
+     "GB": 0.094967,
+     "CA": 0.069792,
+     "AU": 0.069298,
+     "TR": 0.059467,
+     "FR": 0.057722,
+     "MX": 0.05403,
+     "NL": 0.052781,
+     "NZ": 0.050192,
+     "NO": 0.047028,
+     "PL": 0.045884,
+     "BE": 0.041045,
+     "CO": 0.039957,
+     "DK": 0.039139,
+     "GR": 0.036613,
+     "LU": 0.031861,
+     "CL": 0.029882,
+     "CR": 0.023682
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.347314,
+     "IL": 0.1695,
+     "PL": 0.101726,
+     "KR": 0.093312,
+     "FI": 0.079462,
+     "LT": 0.075566,
+     "LV": 0.068112,
+     "EE": 0.065009
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.343689,
+     "IL": 0.167731,
+     "CA": 0.153114,
+     "AU": 0.15203,
+     "NZ": 0.110115,
+     "IE": 0.07332
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.273723,
+     "RU": 0.115875,
+     "SA": 0.089214,
+     "NO": 0.08217,
+     "PL": 0.080172,
+     "LB": 0.078954,
+     "UA": 0.077721,
+     "CO": 0.069815,
+     "DK": 0.068385,
+     "GR": 0.063972
+    },
+    "contested": {},
+    "unknown": [
+     "CU",
+     "SY",
+     "VE"
+    ]
+   },
+   {
+    "yes": {
+     "US": 0.167084,
+     "IL": 0.081542,
+     "RU": 0.070731,
+     "SG": 0.067105,
+     "PK": 0.058312,
+     "MA": 0.056726,
+     "SA": 0.054457,
+     "PL": 0.048938,
+     "KR": 0.04489,
+     "AM": 0.043215,
+     "BH": 0.042518,
+     "AZ": 0.042203,
+     "FI": 0.038227,
+     "LT": 0.036353,
+     "KG": 0.036217,
+     "LV": 0.032767,
+     "EE": 0.031274
+    },
+    "contested": {
+     "UA": {
+      "note": "Ukraine says it suspended the treaty in July 2025. Other parties reply that the treaty does not allow suspension.",
+      "prior": 0.047442
+     }
+    },
+    "unknown": [
+     "AE",
+     "CU",
+     "FM",
+     "KP",
+     "LA",
+     "LY",
+     "MM",
+     "SY",
+     "UZ"
+    ]
+   },
+   {
+    "yes": {
+     "US": 0.276614,
+     "IL": 0.134996,
+     "SG": 0.111096,
+     "PK": 0.096539,
+     "BH": 0.070391,
+     "JO": 0.057491,
+     "KW": 0.052321,
+     "BW": 0.037651
+    },
+    "contested": {
+     "NA": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.053489
+     },
+     "OM": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.06623
+     },
+     "SS": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.043182
+     }
+    },
+    "unknown": [
+     "AE",
+     "AF",
+     "AG",
+     "BB",
+     "BN",
+     "BS",
+     "BT",
+     "DM",
+     "GD",
+     "KI",
+     "KN",
+     "LC",
+     "LY",
+     "MM",
+     "MV",
+     "NR",
+     "PS",
+     "QA",
+     "SB",
+     "SD",
+     "TO",
+     "TV",
+     "VC",
+     "VU",
+     "YE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "date": "2027-01-09",
+  "headline": "former-soviet",
+  "approved": false,
+  "rows": [
+   {
+    "id": "independent-since-1990",
+    "label": "Independent since 1990",
+    "rule": "Became independent in 1990 or later. Russia and Serbia, as successor states, do not count.",
+    "source": {
+     "name": "Issue Correlates of War Colonial History 1.1, checked against Wikipedia",
+     "url": "https://www.paulhensel.org/icowcol.html",
+     "licence": "No licence stated; free academic download, cite Hensel (2018)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "sco",
+    "label": "SCO member",
+    "rule": "Full member of the Shanghai Cooperation Organisation. Observers and dialogue partners do not count.",
+    "source": {
+     "name": "SCO Secretariat",
+     "url": "https://eng.sectsco.org/20170109/192193.html",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "icc-party",
+    "label": "Party to the ICC",
+    "rule": "Bound by the Rome Statute today. A state that has given notice of withdrawal stays a party until the notice takes effect, one year later.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "borders-russia-china",
+    "label": "Borders Russia or China",
+    "rule": "Shares a land border with Russia, China or both. Kaliningrad counts.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "former-soviet",
+    "label": "Former Soviet republic",
+    "rule": "Was one of the 15 union republics of the USSR, by its own choice or not.",
+    "source": {
+     "name": "Wikipedia, Republics of the Soviet Union",
+     "url": "https://en.wikipedia.org/wiki/Republics_of_the_Soviet_Union",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "landlocked",
+    "label": "Landlocked",
+    "rule": "Has no coast on the open sea.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "KZ": 0.130553,
+     "UA": 0.122453,
+     "GE": 0.118766,
+     "AZ": 0.108933,
+     "BY": 0.099635,
+     "KG": 0.09348,
+     "TJ": 0.067051
+    },
+    "contested": {
+     "EE": {
+      "note": "Estonia regained the independence it had before 1940. Whether that counts as new independence is disputed.",
+      "prior": 0.080723
+     },
+     "LV": {
+      "note": "Latvia regained the independence it had before 1940. Whether that counts as new independence is disputed.",
+      "prior": 0.084575
+     },
+     "LT": {
+      "note": "Lithuania regained the independence it had before 1940. Whether that counts as new independence is disputed.",
+      "prior": 0.093831
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KZ": 0.094102,
+     "UA": 0.088263,
+     "GE": 0.085605,
+     "UZ": 0.083762,
+     "AM": 0.0804,
+     "AZ": 0.078518,
+     "BY": 0.071816,
+     "KG": 0.067379,
+     "TM": 0.060427,
+     "MD": 0.05462,
+     "TJ": 0.04833
+    },
+    "contested": {
+     "EE": {
+      "note": "Estonia regained the independence it had before 1940. Whether that counts as new independence is disputed.",
+      "prior": 0.058184
+     },
+     "LV": {
+      "note": "Latvia regained the independence it had before 1940. Whether that counts as new independence is disputed.",
+      "prior": 0.060961
+     },
+     "LT": {
+      "note": "Lithuania regained the independence it had before 1940. Whether that counts as new independence is disputed.",
+      "prior": 0.067633
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "CZ": 0.107913,
+     "KZ": 0.094599,
+     "UZ": 0.084205,
+     "AM": 0.080824,
+     "AZ": 0.078933,
+     "XK": 0.076622,
+     "BY": 0.072195,
+     "KG": 0.067735,
+     "MK": 0.062262,
+     "SK": 0.061687,
+     "TM": 0.060746,
+     "MD": 0.054909,
+     "SS": 0.048783,
+     "TJ": 0.048585
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.209147,
+     "CN": 0.170557,
+     "RU": 0.15646,
+     "PK": 0.128989,
+     "KZ": 0.111884,
+     "BY": 0.085387,
+     "KG": 0.080112,
+     "TJ": 0.057463
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "RU": 0.264783,
+     "KZ": 0.189346,
+     "UZ": 0.168542,
+     "BY": 0.144504,
+     "KG": 0.135577,
+     "TJ": 0.097247
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KZ": 0.257538,
+     "UZ": 0.229242,
+     "BY": 0.196546,
+     "KG": 0.184405,
+     "TJ": 0.132269
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "NO": 0.113666,
+     "AF": 0.111328,
+     "PL": 0.110902,
+     "UA": 0.107512,
+     "GE": 0.104274,
+     "FI": 0.086629,
+     "LT": 0.082382,
+     "MN": 0.079309,
+     "LV": 0.074255,
+     "EE": 0.070873,
+     "TJ": 0.058869
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "UA": 0.16225,
+     "GE": 0.157364,
+     "AM": 0.147794,
+     "LT": 0.124326,
+     "LV": 0.112062,
+     "EE": 0.106957,
+     "MD": 0.100406,
+     "TJ": 0.088842
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "CZ": 0.063554,
+     "CH": 0.056119,
+     "AF": 0.054111,
+     "AM": 0.0476,
+     "RS": 0.04639,
+     "HU": 0.044465,
+     "AT": 0.042389,
+     "BF": 0.040702,
+     "LI": 0.039106,
+     "MN": 0.038548,
+     "LU": 0.037429,
+     "PY": 0.037362,
+     "MK": 0.036668,
+     "SK": 0.03633,
+     "AD": 0.033704,
+     "UG": 0.032605,
+     "MD": 0.032338,
+     "ML": 0.030093,
+     "SM": 0.03,
+     "BO": 0.029274,
+     "TJ": 0.028613,
+     "NE": 0.025282,
+     "BW": 0.02505,
+     "CF": 0.024292,
+     "TD": 0.022807,
+     "LS": 0.022763,
+     "ZM": 0.022716,
+     "MW": 0.019689
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "date": "2027-01-10",
+  "headline": "arab-league",
+  "approved": false,
+  "rows": [
+   {
+    "id": "arab-league",
+    "label": "Arab League member",
+    "rule": "Member state of the League of Arab States.",
+    "source": {
+     "name": "Wikipedia, Member states of the Arab League",
+     "url": "https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "low-income",
+    "label": "Low-income country",
+    "rule": "In the World Bank's low-income group in its current classification.",
+    "source": {
+     "name": "World Bank, World Development Indicators",
+     "licence": "CC BY 4.0",
+     "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "ccm-party",
+    "label": "Party to the cluster munitions ban",
+    "rule": "Bound by the 2008 Convention on Cluster Munitions today. Signing without ratifying does not count.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-6&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "un-sanctions",
+    "label": "Under a UN sanctions regime",
+    "rule": "A Security Council sanctions committee deals with the country or with an armed group in it.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/sanctions/information",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "closed-autocracy",
+    "label": "Closed autocracy",
+    "rule": "V-Dem classed it as a closed autocracy: no multi-party election for the executive or the legislature in 2025.",
+    "source": {
+     "name": "V-Dem v16, Regimes of the World, via Our World in Data",
+     "url": "https://ourworldindata.org/grapher/political-regime",
+     "licence": "CC BY-SA 4.0",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "icc-nonparty",
+    "label": "Not party to the ICC",
+    "rule": "Not bound by the Rome Statute today, including states that signed but never ratified and states whose withdrawal has taken effect.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "LB": 0.209827,
+     "YE": 0.177933,
+     "IQ": 0.174399,
+     "SO": 0.173167,
+     "LY": 0.134618,
+     "SD": 0.130057
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AE": 0.11733,
+     "MA": 0.104001,
+     "SA": 0.099841,
+     "SY": 0.078377,
+     "BH": 0.077953,
+     "YE": 0.074928,
+     "OM": 0.073345,
+     "SO": 0.072921,
+     "QA": 0.068237,
+     "JO": 0.063667,
+     "KW": 0.057942,
+     "LY": 0.056688,
+     "SD": 0.054767
+    },
+    "contested": {},
+    "unknown": [
+     "PS"
+    ]
+   },
+   {
+    "yes": {
+     "AE": 0.089298,
+     "MA": 0.079153,
+     "SA": 0.075987,
+     "LB": 0.067248,
+     "EG": 0.063841,
+     "SY": 0.059651,
+     "DZ": 0.059481,
+     "BH": 0.059328,
+     "YE": 0.057026,
+     "IQ": 0.055894,
+     "OM": 0.055821,
+     "SO": 0.055499,
+     "QA": 0.051934,
+     "KW": 0.044099,
+     "LY": 0.043144,
+     "SD": 0.041682,
+     "MR": 0.040914
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "CD": 0.163111,
+     "KP": 0.158049,
+     "AF": 0.147507,
+     "YE": 0.122713,
+     "SO": 0.119426,
+     "SD": 0.089695,
+     "SS": 0.078319,
+     "CF": 0.066219,
+     "GW": 0.054962
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KP": 0.116421,
+     "AF": 0.108655,
+     "SY": 0.094552,
+     "YE": 0.090392,
+     "SO": 0.087971,
+     "BF": 0.08173,
+     "ER": 0.07329,
+     "MG": 0.071548,
+     "SD": 0.06607,
+     "ML": 0.060428,
+     "SS": 0.057691,
+     "NE": 0.050767,
+     "GW": 0.040486
+    },
+    "contested": {},
+    "unknown": [
+     "VA"
+    ]
+   },
+   {
+    "yes": {
+     "KP": 0.133617,
+     "SY": 0.108518,
+     "YE": 0.103744,
+     "SO": 0.100965,
+     "ET": 0.100513,
+     "ER": 0.084115,
+     "SD": 0.075829,
+     "RW": 0.071165,
+     "SS": 0.066212,
+     "MZ": 0.057623,
+     "BI": 0.051234,
+     "GW": 0.046466
+    },
+    "contested": {},
+    "unknown": [
+     "TW",
+     "VA"
+    ]
+   },
+   {
+    "yes": {
+     "AF": 0.221748,
+     "LB": 0.217543,
+     "IQ": 0.180812,
+     "SO": 0.179535,
+     "SS": 0.117737,
+     "GW": 0.082625
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AF": 0.131201,
+     "CU": 0.114548,
+     "SO": 0.106224,
+     "BF": 0.098688,
+     "MG": 0.086394,
+     "SZ": 0.085217,
+     "LA": 0.073086,
+     "ML": 0.072966,
+     "SS": 0.069661,
+     "NE": 0.061301,
+     "GN": 0.051828,
+     "GW": 0.048887
+    },
+    "contested": {},
+    "unknown": [
+     "AD",
+     "AG",
+     "BZ",
+     "GD",
+     "KN",
+     "LC",
+     "LI",
+     "MC",
+     "NR",
+     "PS",
+     "PW",
+     "SM",
+     "VA",
+     "VC",
+     "WS"
+    ]
+   },
+   {
+    "yes": {
+     "PH": 0.085887,
+     "LB": 0.072557,
+     "MC": 0.070479,
+     "LK": 0.069169,
+     "CU": 0.064572,
+     "IQ": 0.060306,
+     "SO": 0.05988,
+     "SZ": 0.048038,
+     "VA": 0.047677,
+     "MR": 0.044144,
+     "RW": 0.042206,
+     "LA": 0.041199,
+     "NI": 0.039659,
+     "SS": 0.039269,
+     "CM": 0.037745,
+     "MZ": 0.034175,
+     "PW": 0.032562,
+     "BI": 0.030386,
+     "GW": 0.027558,
+     "ST": 0.026516,
+     "TG": 0.026018
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "date": "2027-01-11",
+  "headline": "opec",
+  "approved": false,
+  "rows": [
+   {
+    "id": "tpnw-party",
+    "label": "Party to the nuclear ban treaty",
+    "rule": "Bound by the 2017 Treaty on the Prohibition of Nuclear Weapons (TPNW). Signing without ratifying does not count.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "former-french",
+    "label": "Former French rule",
+    "rule": "France was its main colonial ruler or the power it became independent from.",
+    "source": {
+     "name": "Issue Correlates of War Colonial History 1.1, checked against Wikipedia",
+     "url": "https://www.paulhensel.org/icowcol.html",
+     "licence": "No licence stated; free academic download, cite Hensel (2018)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "opec",
+    "label": "OPEC member",
+    "rule": "Full members only. OPEC+ partners do not count.",
+    "source": {
+     "name": "OPEC",
+     "url": "https://www.opec.org/member-countries.html",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "five-neighbours",
+    "label": "5+ land neighbours",
+    "rule": "Shares a land border with five or more of the 197 countries. Borders of overseas territories do not count.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "electoral-autocracy",
+    "label": "Electoral autocracy",
+    "rule": "V-Dem classed it as an electoral autocracy: elections are held but are not free or fair in 2025.",
+    "source": {
+     "name": "V-Dem v16, Regimes of the World, via Our World in Data",
+     "url": "https://ourworldindata.org/grapher/political-regime",
+     "licence": "CC BY-SA 4.0",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "in-africa",
+    "label": "In Africa",
+    "rule": "In Africa in the UN's standard regions (M49).",
+    "source": {
+     "name": "UN M49",
+     "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "CD": 0.160186,
+     "ZA": 0.15535,
+     "KZ": 0.149149,
+     "CI": 0.11371,
+     "AT": 0.113481,
+     "PE": 0.085877,
+     "LA": 0.080695,
+     "BO": 0.07837,
+     "CG": 0.063182
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "VE": 0.13655,
+     "MX": 0.09256,
+     "PH": 0.091633,
+     "ID": 0.088512,
+     "CD": 0.087255,
+     "KZ": 0.081243,
+     "TH": 0.070335,
+     "CI": 0.061939,
+     "KH": 0.052306,
+     "SV": 0.049121,
+     "BJ": 0.042765,
+     "NI": 0.042312,
+     "SL": 0.038995,
+     "CG": 0.034416,
+     "KM": 0.030057
+    },
+    "contested": {},
+    "unknown": [
+     "AG",
+     "BZ",
+     "DM",
+     "GD",
+     "KI",
+     "KN",
+     "LC",
+     "NR",
+     "PS",
+     "PW",
+     "SM",
+     "TO",
+     "TV",
+     "VA",
+     "VC",
+     "WS"
+    ]
+   },
+   {
+    "yes": {
+     "CV": 0.191913,
+     "CD": 0.087934,
+     "ZA": 0.085279,
+     "NG": 0.069762,
+     "CI": 0.062421,
+     "GH": 0.059356,
+     "SC": 0.052501,
+     "NA": 0.052299,
+     "BJ": 0.043098,
+     "SL": 0.039298,
+     "BW": 0.036814,
+     "CG": 0.034684,
+     "GM": 0.03382,
+     "LS": 0.033453,
+     "KM": 0.030291,
+     "GW": 0.029631,
+     "MW": 0.028935,
+     "ST": 0.02851
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "SY": 0.103233,
+     "DZ": 0.10294,
+     "CI": 0.093121,
+     "BF": 0.089234,
+     "SN": 0.086914,
+     "LA": 0.066084,
+     "ML": 0.065976,
+     "CM": 0.060542,
+     "NE": 0.055428,
+     "CF": 0.053256,
+     "CG": 0.051742,
+     "TD": 0.050001,
+     "GN": 0.046862
+    },
+    "contested": {
+     "LY": {
+      "note": "Sources differ on whether France was its main colonial ruler.",
+      "prior": 0.074667
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "LB": 0.116162,
+     "DZ": 0.102745,
+     "CI": 0.092945,
+     "KH": 0.07849,
+     "TN": 0.074619,
+     "MR": 0.070673,
+     "BJ": 0.064173,
+     "CM": 0.060428,
+     "DJ": 0.054294,
+     "CF": 0.053155,
+     "CG": 0.051644,
+     "TD": 0.049907,
+     "KM": 0.045103,
+     "GA": 0.044008,
+     "TG": 0.041654
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "MA": 0.087817,
+     "DZ": 0.065992,
+     "CI": 0.059697,
+     "BF": 0.057205,
+     "SN": 0.055718,
+     "MG": 0.050079,
+     "TN": 0.047926,
+     "MR": 0.045392,
+     "ML": 0.042295,
+     "BJ": 0.041217,
+     "CM": 0.038812,
+     "NE": 0.035533,
+     "DJ": 0.034872,
+     "CF": 0.034141,
+     "CG": 0.03317,
+     "TD": 0.032054,
+     "GN": 0.030042,
+     "KM": 0.028969,
+     "GA": 0.028266,
+     "TG": 0.026754
+    },
+    "contested": {
+     "LY": {
+      "note": "Sources differ on whether France was its main colonial ruler.",
+      "prior": 0.047867
+     },
+     "MU": {
+      "note": "Sources differ on whether France was its main colonial ruler.",
+      "prior": 0.076183
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.387255,
+     "SA": 0.176096,
+     "DZ": 0.137845,
+     "IQ": 0.129532,
+     "LY": 0.099985,
+     "CG": 0.069287
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.33744,
+     "VE": 0.239541,
+     "DZ": 0.120113,
+     "IQ": 0.112869,
+     "GQ": 0.078216,
+     "CG": 0.060374,
+     "GA": 0.051447
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "NG": 0.234109,
+     "DZ": 0.231562,
+     "LY": 0.167962,
+     "GQ": 0.15079,
+     "CG": 0.116393,
+     "GA": 0.099183
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "date": "2027-01-12",
+  "headline": "asean",
+  "approved": false,
+  "rows": [
+   {
+    "id": "former-british",
+    "label": "Former British rule",
+    "rule": "Britain was its main colonial ruler or the power it became independent from.",
+    "source": {
+     "name": "Issue Correlates of War Colonial History 1.1, checked against Wikipedia",
+     "url": "https://www.paulhensel.org/icowcol.html",
+     "licence": "No licence stated; free academic download, cite Hensel (2018)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "unclos-nonparty",
+    "label": "Not party to the Law of the Sea convention",
+    "rule": "Not bound by the 1982 UN Convention on the Law of the Sea (UNCLOS), whether or not it signed.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en&Temp=mtdsg3",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "asean",
+    "label": "ASEAN member",
+    "rule": "Member state of the Association of Southeast Asian Nations.",
+    "source": {
+     "name": "ASEAN",
+     "url": "https://asean.org/member-states/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "unsc-never",
+    "label": "Never on the Security Council",
+    "rule": "A UN member that has not yet served a term. Service by a predecessor state does not count.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "conflict-2025",
+    "label": "State-based conflict on its territory in 2025",
+    "rule": "At least 25 battle deaths on its territory in 2025 in fighting that involved a government.",
+    "source": {
+     "name": "UCDP Georeferenced Event Dataset 26.1",
+     "url": "https://ucdp.uu.se/downloads/",
+     "licence": "CC BY 4.0",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "mine-ban-nonparty",
+    "label": "Not party to the Mine Ban Treaty",
+    "rule": "Not bound by the 1997 Ottawa Convention on anti-personnel mines today, including states whose withdrawal has taken effect.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "IL": 0.097999,
+     "AF": 0.059041,
+     "CY": 0.057922,
+     "MM": 0.053435,
+     "MV": 0.045132,
+     "SC": 0.038979,
+     "SZ": 0.038348,
+     "BN": 0.036353,
+     "FJ": 0.036188,
+     "KI": 0.035867,
+     "BS": 0.035076,
+     "BZ": 0.034863,
+     "BB": 0.031812,
+     "VU": 0.028858,
+     "GD": 0.026002,
+     "LC": 0.024996,
+     "LS": 0.024837,
+     "TO": 0.023965,
+     "DM": 0.023234,
+     "TV": 0.023015,
+     "KN": 0.022637,
+     "MW": 0.021483,
+     "SB": 0.019973,
+     "AG": 0.019179
+    },
+    "contested": {
+     "BT": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.036752
+     },
+     "NR": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.034893
+     },
+     "PG": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.037814
+     },
+     "SS": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.031348
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.145885,
+     "IL": 0.125815,
+     "PK": 0.089973,
+     "AF": 0.075799,
+     "MM": 0.068602,
+     "NG": 0.066496,
+     "YE": 0.063058,
+     "IQ": 0.061806,
+     "SD": 0.046091,
+     "KE": 0.042979
+    },
+    "contested": {
+     "CM": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.038683
+     },
+     "PS": {
+      "note": "Sources differ on whether Britain was its main colonial ruler. UCDP counts fighting in Gaza and the West Bank under Israel.",
+      "prior": 0.073198
+     },
+     "SO": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.061369
+     },
+     "SS": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.040245
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.239979,
+     "IN": 0.1358,
+     "IL": 0.117117,
+     "SG": 0.096383,
+     "AE": 0.091917,
+     "PK": 0.083753,
+     "MM": 0.063859,
+     "BH": 0.061069,
+     "LY": 0.04441
+    },
+    "contested": {
+     "EG": {
+      "note": "Sources differ on whether Britain was its main colonial ruler.",
+      "prior": 0.065713
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IL": 0.164625,
+     "KP": 0.106268,
+     "AF": 0.09918,
+     "UZ": 0.090895,
+     "LI": 0.071678,
+     "ER": 0.066898,
+     "TM": 0.065573,
+     "AD": 0.061776,
+     "SV": 0.06174,
+     "BT": 0.061738,
+     "SS": 0.05266,
+     "TJ": 0.052445,
+     "CF": 0.044524
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.282763,
+     "IL": 0.192533,
+     "AF": 0.115993,
+     "SY": 0.100938,
+     "CO": 0.100623,
+     "ET": 0.093492,
+     "SS": 0.061587,
+     "CF": 0.052072
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.220561,
+     "IR": 0.158086,
+     "IL": 0.10764,
+     "AE": 0.084479,
+     "TW": 0.082221,
+     "KP": 0.069484,
+     "KZ": 0.066768,
+     "UZ": 0.059432,
+     "SY": 0.056432,
+     "XK": 0.054081,
+     "LY": 0.040816
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "MM": 0.278137,
+     "KH": 0.203712,
+     "BN": 0.189222,
+     "LA": 0.171191,
+     "TL": 0.157738
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "PH": 0.244875,
+     "ID": 0.236535,
+     "MM": 0.190848,
+     "TH": 0.187961,
+     "KH": 0.13978
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "SG": 0.359045,
+     "VN": 0.256646,
+     "MM": 0.23789,
+     "LA": 0.146419
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "date": "2027-01-13",
+  "headline": "mnna",
+  "approved": false,
+  "rows": [
+   {
+    "id": "monarchy",
+    "label": "Monarchy",
+    "rule": "Its head of state is a monarch, including the 15 countries that share King Charles III.",
+    "source": {
+     "name": "Wikipedia, List of current monarchies",
+     "url": "https://en.wikipedia.org/wiki/List_of_current_monarchies",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "g20",
+    "label": "G20 member",
+    "rule": "A country that is a member in its own right. The EU, the African Union and guests do not count.",
+    "source": {
+     "name": "G20 Miami 2026",
+     "url": "https://g20.org/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "nam",
+    "label": "Non-Aligned Movement member",
+    "rule": "Full member of the Non-Aligned Movement. Observers do not count.",
+    "source": {
+     "name": "Wikipedia, Non-Aligned Movement",
+     "url": "https://en.wikipedia.org/wiki/Non-Aligned_Movement",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "mnna",
+    "label": "Major non-NATO ally of the US",
+    "rule": "Designated a major non-NATO ally under US law.",
+    "source": {
+     "name": "US State Department",
+     "url": "https://www.state.gov/major-non-nato-ally-status/",
+     "licence": "US government work, public domain",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "unsc-regular",
+    "label": "Security Council: permanent, or elected 5+ times",
+    "rule": "A permanent member, or a country the UN lists with five or more elected terms, including current ones.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "in-americas",
+    "label": "In the Americas",
+    "rule": "In the Americas in the UN's standard regions (M49).",
+    "source": {
+     "name": "UN M49",
+     "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "AU": 0.148235,
+     "JP": 0.140624,
+     "MA": 0.113772,
+     "SA": 0.10922,
+     "NZ": 0.107366,
+     "TH": 0.087824,
+     "BH": 0.085276,
+     "QA": 0.074648,
+     "JO": 0.069648,
+     "KW": 0.063386
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "GB": 0.176021,
+     "CA": 0.12936,
+     "AU": 0.128444,
+     "JP": 0.12185,
+     "ES": 0.110707,
+     "NL": 0.09783,
+     "NO": 0.087167,
+     "BE": 0.076077,
+     "DK": 0.072544
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "CA": 0.292511,
+     "BS": 0.114692,
+     "JM": 0.114015,
+     "BZ": 0.113994,
+     "GD": 0.085021,
+     "LC": 0.081731,
+     "KN": 0.074017,
+     "AG": 0.06271,
+     "VC": 0.061309
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AU": 0.19992,
+     "JP": 0.189657,
+     "AR": 0.176636,
+     "BR": 0.165059,
+     "SA": 0.147303,
+     "KR": 0.121425
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.146131,
+     "GB": 0.088584,
+     "IN": 0.082693,
+     "CN": 0.067435,
+     "CA": 0.065102,
+     "AU": 0.064641,
+     "RU": 0.061861,
+     "JP": 0.061322,
+     "DE": 0.060669,
+     "AR": 0.057112,
+     "FR": 0.053843,
+     "BR": 0.053369,
+     "MX": 0.050399,
+     "IT": 0.044038
+    },
+    "contested": {
+     "PL": {
+      "note": "The US listed Poland among the 2026 participants, but other members never agreed to admit it.",
+      "prior": 0.042801
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.392706,
+     "CA": 0.174952,
+     "AR": 0.153481,
+     "BR": 0.143422,
+     "MX": 0.13544
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "PK": 0.098384,
+     "PH": 0.09625,
+     "MA": 0.095707,
+     "SA": 0.091879,
+     "EG": 0.077192,
+     "TH": 0.07388,
+     "CO": 0.071901,
+     "BH": 0.071736,
+     "QA": 0.062795,
+     "JO": 0.05859,
+     "KW": 0.053321,
+     "TN": 0.052232,
+     "PE": 0.049136,
+     "KE": 0.046997
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IN": 0.223157,
+     "VE": 0.200647,
+     "PK": 0.13763,
+     "EG": 0.107985,
+     "NG": 0.101717,
+     "CO": 0.100583,
+     "PE": 0.068737,
+     "PA": 0.059544
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "VE": 0.113646,
+     "CU": 0.057336,
+     "CO": 0.05697,
+     "GY": 0.051726,
+     "HT": 0.04794,
+     "DO": 0.045415,
+     "SR": 0.042736,
+     "BS": 0.039016,
+     "EC": 0.039003,
+     "PE": 0.038932,
+     "JM": 0.038786,
+     "BZ": 0.038779,
+     "TT": 0.037681,
+     "BO": 0.035528,
+     "BB": 0.035385,
+     "NI": 0.035215,
+     "PA": 0.033726,
+     "GT": 0.033094,
+     "HN": 0.029149,
+     "GD": 0.028923,
+     "LC": 0.027803,
+     "DM": 0.025843,
+     "KN": 0.025179,
+     "AG": 0.021333,
+     "VC": 0.020856
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "date": "2027-01-14",
+  "headline": "unsc-now",
+  "approved": false,
+  "rows": [
+   {
+    "id": "gdp-top-20",
+    "label": "Top 20 GDP",
+    "rule": "Among the 20 largest economies in 2025, by GDP in current US dollars.",
+    "source": {
+     "name": "World Bank, World Development Indicators",
+     "licence": "CC BY 4.0",
+     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "ccm-party",
+    "label": "Party to the cluster munitions ban",
+    "rule": "Bound by the 2008 Convention on Cluster Munitions today. Signing without ratifying does not count.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-6&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "in-europe",
+    "label": "In Europe",
+    "rule": "In Europe in the UN's standard regions (M49).",
+    "source": {
+     "name": "UN M49",
+     "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "unsc-now",
+    "label": "On the Security Council this year",
+    "rule": "One of the five permanent members, or serving an elected two-year term on the day of the board.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "oecd",
+    "label": "OECD member",
+    "rule": "Member country of the OECD. Accession candidates and key partners do not count.",
+    "source": {
+     "name": "OECD",
+     "url": "https://www.oecd.org/en/about/members-partners.html",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "palestine-not-recognised",
+    "label": "Does not recognise Palestine",
+    "rule": "Has not recognised the State of Palestine.",
+    "source": {
+     "name": "Wikipedia, International recognition of Palestine",
+     "url": "https://en.wikipedia.org/wiki/International_recognition_of_Palestine",
+     "licence": "CC BY-SA 4.0 (facts only)",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "US": 0.349717,
+     "GB": 0.211998,
+     "CN": 0.161384,
+     "RU": 0.148045,
+     "FR": 0.128856
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.166253,
+     "GB": 0.100782,
+     "CA": 0.074066,
+     "AU": 0.073542,
+     "JP": 0.069766,
+     "DE": 0.069023,
+     "ES": 0.063386,
+     "TR": 0.063109,
+     "FR": 0.061257,
+     "MX": 0.057339,
+     "NL": 0.056013,
+     "CH": 0.050696,
+     "IT": 0.050101,
+     "KR": 0.044667
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.328226,
+     "JP": 0.137736,
+     "DE": 0.13627,
+     "NL": 0.110585,
+     "CH": 0.100086,
+     "IT": 0.098913,
+     "KR": 0.088184
+    },
+    "contested": {},
+    "unknown": [
+     "ER",
+     "LI",
+     "TW"
+    ]
+   },
+   {
+    "yes": {
+     "GB": 0.317773,
+     "FR": 0.193148,
+     "PT": 0.1462,
+     "CO": 0.133703,
+     "AT": 0.12074,
+     "TT": 0.088435
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "GB": 0.070983,
+     "CA": 0.052166,
+     "AU": 0.051797,
+     "JP": 0.049138,
+     "DE": 0.048614,
+     "ES": 0.044644,
+     "FR": 0.043145,
+     "CZ": 0.040436,
+     "MX": 0.040385,
+     "NL": 0.039451,
+     "NZ": 0.037516,
+     "CH": 0.035706,
+     "IT": 0.035288,
+     "NO": 0.035151,
+     "SE": 0.033475,
+     "PT": 0.032658,
+     "BE": 0.030679,
+     "CO": 0.029866,
+     "DK": 0.029254,
+     "IS": 0.028575,
+     "HU": 0.028291,
+     "AT": 0.02697,
+     "IE": 0.02498,
+     "SI": 0.023865,
+     "LU": 0.023814,
+     "SK": 0.023115,
+     "CL": 0.022335,
+     "CR": 0.017701
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "JP": 0.09103,
+     "DE": 0.09006,
+     "NL": 0.073085,
+     "NZ": 0.069501,
+     "CH": 0.066147,
+     "IT": 0.065372,
+     "HR": 0.058066,
+     "DK": 0.054195,
+     "AT": 0.049964,
+     "LI": 0.046094,
+     "MK": 0.04322,
+     "FJ": 0.039092,
+     "MD": 0.038116,
+     "NR": 0.037694,
+     "PA": 0.032754,
+     "CM": 0.032549,
+     "WS": 0.028146,
+     "PW": 0.02808
+    },
+    "contested": {
+     "BE": {
+      "note": "Belgium announced recognition in September 2025 but tied it to conditions that have not been met.",
+      "prior": 0.056834
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "GB": 0.28821,
+     "RU": 0.201266,
+     "FR": 0.175179,
+     "PT": 0.132599,
+     "AT": 0.109507,
+     "LV": 0.093238
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "GB": 0.078664,
+     "DE": 0.053875,
+     "ES": 0.049475,
+     "FR": 0.047813,
+     "CZ": 0.044812,
+     "NL": 0.04372,
+     "CH": 0.03957,
+     "IT": 0.039106,
+     "NO": 0.038955,
+     "PL": 0.038008,
+     "SE": 0.037097,
+     "PT": 0.036192,
+     "BE": 0.033999,
+     "DK": 0.03242,
+     "IS": 0.031667,
+     "HU": 0.031352,
+     "GR": 0.030328,
+     "AT": 0.029889,
+     "FI": 0.029689,
+     "LT": 0.028233,
+     "IE": 0.027683,
+     "SI": 0.026447,
+     "LU": 0.026391,
+     "SK": 0.025616,
+     "LV": 0.025448,
+     "EE": 0.024289
+    },
+    "contested": {
+     "TR": {
+      "note": "Part of Türkiye is in Europe, but the UN counts it in Asia.",
+      "prior": 0.049259
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "DE": 0.097361,
+     "NL": 0.07901,
+     "CH": 0.071509,
+     "IT": 0.070671,
+     "HR": 0.062774,
+     "DK": 0.058588,
+     "XK": 0.057501,
+     "GR": 0.054807,
+     "AT": 0.054014,
+     "FI": 0.053653,
+     "LT": 0.051023,
+     "LI": 0.049831,
+     "MK": 0.046724,
+     "LV": 0.04599,
+     "EE": 0.043895,
+     "MD": 0.041206
+    },
+    "contested": {
+     "BE": {
+      "note": "Belgium announced recognition in September 2025 but tied it to conditions that have not been met.",
+      "prior": 0.061442
+     }
+    },
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "date": "2027-01-15",
+  "headline": "eu",
+  "approved": false,
+  "rows": [
+   {
+    "id": "military-over-2.5",
+    "label": "Military spending over 2.5% of GDP",
+    "rule": "SIPRI puts military spending above 2.5% of GDP in 2025.",
+    "source": {
+     "name": "SIPRI Military Expenditure Database, via Our World in Data",
+     "licence": "SIPRI terms: free for non-commercial use with credit",
+     "url": "https://ourworldindata.org/grapher/military-spending-as-a-share-of-gdp-sipri",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "landlocked",
+    "label": "Landlocked",
+    "rule": "Has no coast on the open sea.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "un-founder",
+    "label": "Founding UN member",
+    "rule": "One of the 51 original members of the UN in 1945, or the same state under a newer name.",
+    "source": {
+     "name": "United Nations",
+     "url": "https://www.un.org/en/about-us/growth-in-un-membership",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "eu",
+    "label": "EU member",
+    "rule": "Member state of the European Union. Candidates do not count.",
+    "source": {
+     "name": "European Union",
+     "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "icc-nonparty",
+    "label": "Not party to the ICC",
+    "rule": "Not bound by the Rome Statute today, including states that signed but never ratified and states whose withdrawal has taken effect.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "imf-programme",
+    "label": "Has an active IMF programme",
+    "rule": "Has a current IMF lending programme with conditions attached.",
+    "source": {
+     "name": "IMF, Lending Arrangements as of 30 November 2026",
+     "url": "https://www.imf.org/external/np/fin/tad/extarr11.aspx?memberKey1=ZZZZ&date1key=2026-11-30",
+     "licence": "IMF terms: non-commercial use with credit; ask first for commercial use",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "PL": 0.182365,
+     "DK": 0.155554,
+     "GR": 0.145516,
+     "FI": 0.142452,
+     "LT": 0.135467,
+     "LV": 0.122104,
+     "EE": 0.116542
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.182622,
+     "IL": 0.089125,
+     "RU": 0.077309,
+     "SG": 0.073346,
+     "PK": 0.063735,
+     "MA": 0.062002,
+     "SA": 0.059521,
+     "LB": 0.052676,
+     "DZ": 0.046592,
+     "BH": 0.046473,
+     "AZ": 0.046128,
+     "OM": 0.043725,
+     "KG": 0.039585,
+     "KW": 0.034543,
+     "MR": 0.032048,
+     "SS": 0.028509,
+     "BI": 0.02206
+    },
+    "contested": {},
+    "unknown": [
+     "AE",
+     "BN",
+     "BS",
+     "BT",
+     "CU",
+     "ER",
+     "FM",
+     "KP",
+     "LA",
+     "LY",
+     "MC",
+     "MM",
+     "PW",
+     "QA",
+     "SB",
+     "SD",
+     "ST",
+     "SY",
+     "TM",
+     "TO",
+     "TV",
+     "UZ",
+     "VA",
+     "YE"
+    ]
+   },
+   {
+    "yes": {
+     "PK": 0.178107,
+     "UA": 0.144904,
+     "AM": 0.131994,
+     "BF": 0.112865,
+     "JO": 0.106067,
+     "MR": 0.089558,
+     "TD": 0.063243
+    },
+    "contested": {
+     "MA": {
+      "note": "Has a precautionary IMF credit line, not a programme with conditions.",
+      "prior": 0.173262
+     }
+    },
+    "unknown": [
+     "BB",
+     "KM",
+     "ST"
+    ]
+   },
+   {
+    "yes": {
+     "CZ": 0.283512,
+     "HU": 0.198355,
+     "AT": 0.189098,
+     "LU": 0.166969,
+     "SK": 0.162066
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KZ": 0.084449,
+     "UZ": 0.075171,
+     "NP": 0.074968,
+     "AZ": 0.070464,
+     "XK": 0.068402,
+     "ET": 0.06611,
+     "BY": 0.064449,
+     "KG": 0.060468,
+     "ZW": 0.054338,
+     "TM": 0.054229,
+     "SZ": 0.053275,
+     "VA": 0.052874,
+     "BT": 0.051057,
+     "RW": 0.046807,
+     "LA": 0.04569,
+     "SS": 0.04355,
+     "BI": 0.033698
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AM": 0.221523,
+     "ET": 0.202972,
+     "BF": 0.18942,
+     "RW": 0.143708,
+     "BO": 0.136236,
+     "TD": 0.10614
+    },
+    "contested": {},
+    "unknown": [
+     "NE"
+    ]
+   },
+   {
+    "yes": {
+     "FR": 0.189226,
+     "NL": 0.173027,
+     "PL": 0.150419,
+     "BE": 0.134554,
+     "DK": 0.128304,
+     "GR": 0.120025,
+     "LU": 0.104445
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.148323,
+     "IR": 0.10631,
+     "IN": 0.083933,
+     "CN": 0.068447,
+     "RU": 0.062789,
+     "TR": 0.056303,
+     "PH": 0.050643,
+     "SA": 0.048342,
+     "LB": 0.042783,
+     "EG": 0.040615,
+     "CU": 0.038075,
+     "SY": 0.037949,
+     "IQ": 0.035559,
+     "ET": 0.03515,
+     "BY": 0.034267,
+     "HT": 0.031835,
+     "NI": 0.023385
+    },
+    "contested": {
+     "TW": {
+      "note": "The Republic of China signed in 1945 and held China's seat until 1971.",
+      "prior": 0.055292
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "AR": 0.170502,
+     "UA": 0.123871,
+     "ET": 0.103386,
+     "SV": 0.079848,
+     "LR": 0.077198,
+     "EC": 0.076179,
+     "BO": 0.069393
+    },
+    "contested": {
+     "CL": {
+      "note": "Has a precautionary IMF credit line, not a programme with conditions.",
+      "prior": 0.083213
+     },
+     "CR": {
+      "note": "Has a precautionary IMF credit line, not a programme with conditions.",
+      "prior": 0.065949
+     },
+     "MX": {
+      "note": "Has a precautionary IMF credit line, not a programme with conditions.",
+      "prior": 0.15046
+     }
+    },
+    "unknown": [
+     "EG",
+     "HN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "date": "2027-01-16",
+  "headline": "sco",
+  "approved": false,
+  "rows": [
+   {
+    "id": "sco",
+    "label": "SCO member",
+    "rule": "Full member of the Shanghai Cooperation Organisation. Observers and dialogue partners do not count.",
+    "source": {
+     "name": "SCO Secretariat",
+     "url": "https://eng.sectsco.org/20170109/192193.html",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "electoral-autocracy",
+    "label": "Electoral autocracy",
+    "rule": "V-Dem classed it as an electoral autocracy: elections are held but are not free or fair in 2025.",
+    "source": {
+     "name": "V-Dem v16, Regimes of the World, via Our World in Data",
+     "url": "https://ourworldindata.org/grapher/political-regime",
+     "licence": "CC BY-SA 4.0",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "unclos-nonparty",
+    "label": "Not party to the Law of the Sea convention",
+    "rule": "Not bound by the 1982 UN Convention on the Law of the Sea (UNCLOS), whether or not it signed.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en&Temp=mtdsg3",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "five-neighbours",
+    "label": "5+ land neighbours",
+    "rule": "Shares a land border with five or more of the 197 countries. Borders of overseas territories do not count.",
+    "source": {
+     "name": "world-countries 5.1.0",
+     "licence": "ODbL 1.0",
+     "url": "https://github.com/mledoze/countries",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "ctbt-not-ratified",
+    "label": "Has not ratified the test ban treaty",
+    "rule": "Has not ratified the 1996 Comprehensive Nuclear-Test-Ban Treaty (CTBT), whether or not it signed, or has withdrawn its ratification.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-4&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "independent-since-1990",
+    "label": "Independent since 1990",
+    "rule": "Became independent in 1990 or later. Russia and Serbia, as successor states, do not count.",
+    "source": {
+     "name": "Issue Correlates of War Colonial History 1.1, checked against Wikipedia",
+     "url": "https://www.paulhensel.org/icowcol.html",
+     "licence": "No licence stated; free academic download, cite Hensel (2018)",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "IR": 0.241277,
+     "IN": 0.190491,
+     "CN": 0.155344,
+     "RU": 0.142504,
+     "KZ": 0.101905,
+     "UZ": 0.090708,
+     "BY": 0.077771
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.284827,
+     "IN": 0.224875,
+     "CN": 0.183383,
+     "RU": 0.168226,
+     "PK": 0.138689
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KZ": 0.257538,
+     "UZ": 0.229242,
+     "BY": 0.196546,
+     "KG": 0.184405,
+     "TJ": 0.132269
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.116805,
+     "IN": 0.092219,
+     "RU": 0.068988,
+     "TR": 0.061861,
+     "CD": 0.052984,
+     "KZ": 0.049333,
+     "UA": 0.046272,
+     "UZ": 0.043913,
+     "DZ": 0.041577,
+     "AZ": 0.041163,
+     "RS": 0.041078,
+     "HU": 0.039373,
+     "IQ": 0.03907,
+     "ET": 0.03862,
+     "CI": 0.037611,
+     "TZ": 0.030946,
+     "UG": 0.028872,
+     "CM": 0.024453,
+     "MZ": 0.022141,
+     "CF": 0.02151,
+     "CG": 0.020898,
+     "TD": 0.020196,
+     "ZM": 0.020115
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "IR": 0.307777,
+     "IN": 0.242994,
+     "RU": 0.18178,
+     "PK": 0.149864,
+     "EG": 0.117584
+    },
+    "contested": {},
+    "unknown": [
+     "PS"
+    ]
+   },
+   {
+    "yes": {
+     "BA": 0.155246,
+     "KZ": 0.145602,
+     "UA": 0.136568,
+     "GE": 0.132455,
+     "UZ": 0.129604,
+     "AZ": 0.121489,
+     "KG": 0.104255,
+     "TJ": 0.07478
+    },
+    "contested": {},
+    "unknown": [
+     "PW"
+    ]
+   },
+   {
+    "yes": {
+     "IR": 0.186365,
+     "IL": 0.126895,
+     "TR": 0.098701,
+     "KZ": 0.078712,
+     "AF": 0.076449,
+     "UZ": 0.070064,
+     "SY": 0.066527,
+     "CO": 0.066319,
+     "ET": 0.061619,
+     "LY": 0.048117,
+     "PE": 0.045321,
+     "SS": 0.040591,
+     "CF": 0.03432
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "US": 0.267897,
+     "IR": 0.192014,
+     "IL": 0.130742,
+     "TW": 0.099867,
+     "KP": 0.084396,
+     "SY": 0.068543,
+     "XK": 0.065687,
+     "BT": 0.049031,
+     "SS": 0.041821
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KZ": 0.198939,
+     "UZ": 0.177082,
+     "XK": 0.161136,
+     "ER": 0.130331,
+     "TM": 0.127748,
+     "SS": 0.102591,
+     "TJ": 0.102174
+    },
+    "contested": {},
+    "unknown": []
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "date": "2027-01-17",
+  "headline": "african-union",
+  "approved": false,
+  "rows": [
+   {
+    "id": "unsc-never",
+    "label": "Never on the Security Council",
+    "rule": "A UN member that has not yet served a term. Service by a predecessor state does not count.",
+    "source": {
+     "name": "UN Security Council",
+     "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "former-french",
+    "label": "Former French rule",
+    "rule": "France was its main colonial ruler or the power it became independent from.",
+    "source": {
+     "name": "Issue Correlates of War Colonial History 1.1, checked against Wikipedia",
+     "url": "https://www.paulhensel.org/icowcol.html",
+     "licence": "No licence stated; free academic download, cite Hensel (2018)",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "tpnw-party",
+    "label": "Party to the nuclear ban treaty",
+    "rule": "Bound by the 2017 Treaty on the Prohibition of Nuclear Weapons (TPNW). Signing without ratifying does not count.",
+    "source": {
+     "name": "UN Treaty Collection",
+     "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_en",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cols": [
+   {
+    "id": "african-union",
+    "label": "African Union member",
+    "rule": "Member state of the African Union. States suspended after a coup are still members.",
+    "source": {
+     "name": "African Union",
+     "url": "https://au.int/en/member_states/countryprofiles2",
+     "licence": "Facts from an official list",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "low-income",
+    "label": "Low-income country",
+    "rule": "In the World Bank's low-income group in its current classification.",
+    "source": {
+     "name": "World Bank, World Development Indicators",
+     "licence": "CC BY 4.0",
+     "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519",
+     "accessed": "2026-12-23"
+    }
+   },
+   {
+    "id": "fuel-exporter",
+    "label": "Fuels over half of goods exports",
+    "rule": "Fuels made up more than 50% of goods exports in the latest year reported since 2021.",
+    "source": {
+     "name": "World Bank, World Development Indicators",
+     "licence": "CC BY 4.0",
+     "url": "https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN",
+     "accessed": "2026-12-23"
+    }
+   }
+  ],
+  "cells": [
+   {
+    "yes": {
+     "ER": 0.150291,
+     "SC": 0.147102,
+     "SZ": 0.14472,
+     "SS": 0.118302,
+     "CF": 0.100025,
+     "LS": 0.093733,
+     "KM": 0.084871,
+     "MW": 0.081074,
+     "ST": 0.079882
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "KP": 0.261991,
+     "AF": 0.244516,
+     "ER": 0.16493,
+     "SS": 0.129826,
+     "CF": 0.109768,
+     "MW": 0.088971
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "SA": 0.253534,
+     "CY": 0.224381,
+     "MN": 0.162934,
+     "BN": 0.140825,
+     "TL": 0.117394,
+     "WS": 0.100932
+    },
+    "contested": {},
+    "unknown": [
+     "AF",
+     "ER",
+     "FM",
+     "HT",
+     "KN",
+     "KP",
+     "LC",
+     "LI",
+     "MC",
+     "MH",
+     "NR",
+     "PW",
+     "RS",
+     "SB",
+     "SM",
+     "SS",
+     "TM",
+     "TV",
+     "VU"
+    ]
+   },
+   {
+    "yes": {
+     "MA": 0.087817,
+     "DZ": 0.065992,
+     "CI": 0.059697,
+     "BF": 0.057205,
+     "SN": 0.055718,
+     "MG": 0.050079,
+     "TN": 0.047926,
+     "MR": 0.045392,
+     "ML": 0.042295,
+     "BJ": 0.041217,
+     "CM": 0.038812,
+     "NE": 0.035533,
+     "DJ": 0.034872,
+     "CF": 0.034141,
+     "CG": 0.03317,
+     "TD": 0.032054,
+     "GN": 0.030042,
+     "KM": 0.028969,
+     "GA": 0.028266,
+     "TG": 0.026754
+    },
+    "contested": {
+     "LY": {
+      "note": "Sources differ on whether France was its main colonial ruler.",
+      "prior": 0.047867
+     },
+     "MU": {
+      "note": "Sources differ on whether France was its main colonial ruler.",
+      "prior": 0.076183
+     }
+    },
+    "unknown": []
+   },
+   {
+    "yes": {
+     "SY": 0.208449,
+     "BF": 0.180181,
+     "MG": 0.157734,
+     "ML": 0.133218,
+     "NE": 0.11192,
+     "CF": 0.107534,
+     "TD": 0.100963
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "DZ": 0.32706,
+     "CM": 0.192355,
+     "NE": 0.176105,
+     "CG": 0.164394,
+     "GA": 0.140087
+    },
+    "contested": {},
+    "unknown": [
+     "GN",
+     "HT",
+     "LY",
+     "SY",
+     "TD",
+     "VU"
+    ]
+   },
+   {
+    "yes": {
+     "CV": 0.191913,
+     "CD": 0.087934,
+     "ZA": 0.085279,
+     "NG": 0.069762,
+     "CI": 0.062421,
+     "GH": 0.059356,
+     "SC": 0.052501,
+     "NA": 0.052299,
+     "BJ": 0.043098,
+     "SL": 0.039298,
+     "BW": 0.036814,
+     "CG": 0.034684,
+     "GM": 0.03382,
+     "LS": 0.033453,
+     "KM": 0.030291,
+     "GW": 0.029631,
+     "MW": 0.028935,
+     "ST": 0.02851
+    },
+    "contested": {},
+    "unknown": []
+   },
+   {
+    "yes": {
+     "CD": 0.400397,
+     "SL": 0.178939,
+     "GM": 0.153994,
+     "GW": 0.134918,
+     "MW": 0.131752
+    },
+    "contested": {},
+    "unknown": [
+     "VA"
+    ]
+   },
+   {
+    "yes": {
+     "KZ": 0.214605,
+     "NG": 0.182855,
+     "GY": 0.164172,
+     "MN": 0.148488,
+     "TL": 0.106986,
+     "WS": 0.091984,
+     "CG": 0.090911
+    },
+    "contested": {},
+    "unknown": [
+     "BD",
+     "GW",
+     "KN",
+     "LC",
+     "NR",
+     "PW",
+     "SB",
+     "SL",
+     "SM",
+     "TV",
+     "VA",
+     "VE",
+     "VU"
+    ]
+   }
+  ]
+ }
+]
