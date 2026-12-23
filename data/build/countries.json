@@ -1,0 +1,3212 @@
+[
+ {
+  "iso2": "AF",
+  "iso3": "AFG",
+  "name": "Afghanistan",
+  "aliases": [
+   "Islamic Republic of Afghanistan",
+   "Afġānistān"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "IR",
+   "PK",
+   "TJ",
+   "TM",
+   "UZ"
+  ]
+ },
+ {
+  "iso2": "AL",
+  "iso3": "ALB",
+  "name": "Albania",
+  "aliases": [
+   "Republic of Albania",
+   "Shqipëri",
+   "Shqipëria",
+   "Shqipnia"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "GR",
+   "ME",
+   "MK",
+   "XK"
+  ]
+ },
+ {
+  "iso2": "DZ",
+  "iso3": "DZA",
+  "name": "Algeria",
+  "aliases": [
+   "People's Democratic Republic of Algeria",
+   "Dzayer",
+   "Algérie"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "LY",
+   "MA",
+   "ML",
+   "MR",
+   "NE",
+   "TN"
+  ]
+ },
+ {
+  "iso2": "AD",
+  "iso3": "AND",
+  "name": "Andorra",
+  "aliases": [
+   "Principality of Andorra",
+   "Principat d'Andorra"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "ES",
+   "FR"
+  ]
+ },
+ {
+  "iso2": "AO",
+  "iso3": "AGO",
+  "name": "Angola",
+  "aliases": [
+   "Republic of Angola",
+   "República de Angola",
+   "ʁɛpublika de an'ɡɔla"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CD",
+   "CG",
+   "NA",
+   "ZM"
+  ]
+ },
+ {
+  "iso2": "AG",
+  "iso3": "ATG",
+  "name": "Antigua and Barbuda",
+  "aliases": [
+   "Antigua"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "AR",
+  "iso3": "ARG",
+  "name": "Argentina",
+  "aliases": [
+   "Argentine Republic",
+   "República Argentina"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BO",
+   "BR",
+   "CL",
+   "PY",
+   "UY"
+  ]
+ },
+ {
+  "iso2": "AM",
+  "iso3": "ARM",
+  "name": "Armenia",
+  "aliases": [
+   "Republic of Armenia",
+   "Hayastan"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "AZ",
+   "GE",
+   "IR",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "AU",
+  "iso3": "AUS",
+  "name": "Australia",
+  "aliases": [
+   "Commonwealth of Australia"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "AT",
+  "iso3": "AUT",
+  "name": "Austria",
+  "aliases": [
+   "Republic of Austria",
+   "Osterreich",
+   "Oesterreich"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "CH",
+   "CZ",
+   "DE",
+   "HU",
+   "IT",
+   "LI",
+   "SI",
+   "SK"
+  ]
+ },
+ {
+  "iso2": "AZ",
+  "iso3": "AZE",
+  "name": "Azerbaijan",
+  "aliases": [
+   "Republic of Azerbaijan",
+   "Azərbaycan Respublikası"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "AM",
+   "GE",
+   "IR",
+   "RU",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "BS",
+  "iso3": "BHS",
+  "name": "Bahamas",
+  "aliases": [
+   "Commonwealth of the Bahamas"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "BH",
+  "iso3": "BHR",
+  "name": "Bahrain",
+  "aliases": [
+   "Kingdom of Bahrain",
+   "Mamlakat al-Baḥrayn"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "BD",
+  "iso3": "BGD",
+  "name": "Bangladesh",
+  "aliases": [
+   "People's Republic of Bangladesh",
+   "Gônôprôjatôntri Bangladesh"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "IN",
+   "MM"
+  ]
+ },
+ {
+  "iso2": "BB",
+  "iso3": "BRB",
+  "name": "Barbados",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "BY",
+  "iso3": "BLR",
+  "name": "Belarus",
+  "aliases": [
+   "Republic of Belarus",
+   "Bielaruś",
+   "Byelorussia"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "LT",
+   "LV",
+   "PL",
+   "RU",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "BE",
+  "iso3": "BEL",
+  "name": "Belgium",
+  "aliases": [
+   "Kingdom of Belgium",
+   "België",
+   "Belgien",
+   "Belgique",
+   "Koninkrijk België",
+   "Royaume de Belgique",
+   "Königreich Belgien"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "DE",
+   "FR",
+   "LU",
+   "NL"
+  ]
+ },
+ {
+  "iso2": "BZ",
+  "iso3": "BLZ",
+  "name": "Belize",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "GT",
+   "MX"
+  ]
+ },
+ {
+  "iso2": "BJ",
+  "iso3": "BEN",
+  "name": "Benin",
+  "aliases": [
+   "Republic of Benin",
+   "République du Bénin"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BF",
+   "NE",
+   "NG",
+   "TG"
+  ]
+ },
+ {
+  "iso2": "BT",
+  "iso3": "BTN",
+  "name": "Bhutan",
+  "aliases": [
+   "Kingdom of Bhutan"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "IN"
+  ]
+ },
+ {
+  "iso2": "BO",
+  "iso3": "BOL",
+  "name": "Bolivia",
+  "aliases": [
+   "Plurinational State of Bolivia",
+   "Buliwya",
+   "Wuliwya",
+   "Bolivia, Plurinational State of",
+   "Estado Plurinacional de Bolivia",
+   "Buliwya Mamallaqta",
+   "Wuliwya Suyu",
+   "Tetã Volívia"
+  ],
+  "region": "Americas",
+  "landlocked": true,
+  "neighbours": [
+   "AR",
+   "BR",
+   "CL",
+   "PE",
+   "PY"
+  ]
+ },
+ {
+  "iso2": "BA",
+  "iso3": "BIH",
+  "name": "Bosnia and Herzegovina",
+  "aliases": [
+   "Bosnia-Herzegovina",
+   "Bosnia",
+   "BiH"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "HR",
+   "ME",
+   "RS"
+  ]
+ },
+ {
+  "iso2": "BW",
+  "iso3": "BWA",
+  "name": "Botswana",
+  "aliases": [
+   "Republic of Botswana",
+   "Lefatshe la Botswana"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "NA",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ {
+  "iso2": "BR",
+  "iso3": "BRA",
+  "name": "Brazil",
+  "aliases": [
+   "Federative Republic of Brazil",
+   "Brasil",
+   "República Federativa do Brasil"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "AR",
+   "BO",
+   "CO",
+   "GY",
+   "PE",
+   "PY",
+   "SR",
+   "UY",
+   "VE"
+  ]
+ },
+ {
+  "iso2": "BN",
+  "iso3": "BRN",
+  "name": "Brunei",
+  "aliases": [
+   "Nation of Brunei, Abode of Peace",
+   "Brunei Darussalam",
+   "Nation of Brunei",
+   "the Abode of Peace"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "MY"
+  ]
+ },
+ {
+  "iso2": "BG",
+  "iso3": "BGR",
+  "name": "Bulgaria",
+  "aliases": [
+   "Republic of Bulgaria"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "GR",
+   "MK",
+   "RO",
+   "RS",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "BF",
+  "iso3": "BFA",
+  "name": "Burkina Faso",
+  "aliases": [],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "BJ",
+   "CI",
+   "GH",
+   "ML",
+   "NE",
+   "TG"
+  ]
+ },
+ {
+  "iso2": "BI",
+  "iso3": "BDI",
+  "name": "Burundi",
+  "aliases": [
+   "Republic of Burundi",
+   "Republika y'Uburundi",
+   "République du Burundi"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "CD",
+   "RW",
+   "TZ"
+  ]
+ },
+ {
+  "iso2": "KH",
+  "iso3": "KHM",
+  "name": "Cambodia",
+  "aliases": [
+   "Kingdom of Cambodia"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "LA",
+   "TH",
+   "VN"
+  ]
+ },
+ {
+  "iso2": "CM",
+  "iso3": "CMR",
+  "name": "Cameroon",
+  "aliases": [
+   "Republic of Cameroon",
+   "République du Cameroun"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CF",
+   "CG",
+   "GA",
+   "GQ",
+   "NG",
+   "TD"
+  ]
+ },
+ {
+  "iso2": "CA",
+  "iso3": "CAN",
+  "name": "Canada",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "US"
+  ]
+ },
+ {
+  "iso2": "CV",
+  "iso3": "CPV",
+  "name": "Cape Verde",
+  "aliases": [
+   "Republic of Cabo Verde",
+   "República de Cabo Verde",
+   "Cabo Verde"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "CF",
+  "iso3": "CAF",
+  "name": "Central African Republic",
+  "aliases": [
+   "République centrafricaine",
+   "CAR"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "CD",
+   "CG",
+   "CM",
+   "SD",
+   "SS",
+   "TD"
+  ]
+ },
+ {
+  "iso2": "TD",
+  "iso3": "TCD",
+  "name": "Chad",
+  "aliases": [
+   "Republic of Chad",
+   "Tchad",
+   "République du Tchad"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "CF",
+   "CM",
+   "LY",
+   "NE",
+   "NG",
+   "SD"
+  ]
+ },
+ {
+  "iso2": "CL",
+  "iso3": "CHL",
+  "name": "Chile",
+  "aliases": [
+   "Republic of Chile",
+   "República de Chile"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "AR",
+   "BO",
+   "PE"
+  ]
+ },
+ {
+  "iso2": "CN",
+  "iso3": "CHN",
+  "name": "China",
+  "aliases": [
+   "People's Republic of China",
+   "Zhōngguó",
+   "Zhonghua",
+   "Zhōnghuá Rénmín Gònghéguó"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AF",
+   "BT",
+   "IN",
+   "KG",
+   "KP",
+   "KZ",
+   "LA",
+   "MM",
+   "MN",
+   "NP",
+   "PK",
+   "RU",
+   "TJ",
+   "VN"
+  ]
+ },
+ {
+  "iso2": "CO",
+  "iso3": "COL",
+  "name": "Colombia",
+  "aliases": [
+   "Republic of Colombia",
+   "República de Colombia"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BR",
+   "EC",
+   "PA",
+   "PE",
+   "VE"
+  ]
+ },
+ {
+  "iso2": "KM",
+  "iso3": "COM",
+  "name": "Comoros",
+  "aliases": [
+   "Union of the Comoros",
+   "Union des Comores",
+   "Udzima wa Komori",
+   "al-Ittiḥād al-Qumurī"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "CR",
+  "iso3": "CRI",
+  "name": "Costa Rica",
+  "aliases": [
+   "Republic of Costa Rica",
+   "República de Costa Rica"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "NI",
+   "PA"
+  ]
+ },
+ {
+  "iso2": "HR",
+  "iso3": "HRV",
+  "name": "Croatia",
+  "aliases": [
+   "Republic of Croatia",
+   "Hrvatska",
+   "Republika Hrvatska"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BA",
+   "HU",
+   "ME",
+   "RS",
+   "SI"
+  ]
+ },
+ {
+  "iso2": "CU",
+  "iso3": "CUB",
+  "name": "Cuba",
+  "aliases": [
+   "Republic of Cuba",
+   "República de Cuba"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "CY",
+  "iso3": "CYP",
+  "name": "Cyprus",
+  "aliases": [
+   "Republic of Cyprus",
+   "Kýpros",
+   "Kıbrıs",
+   "Kıbrıs Cumhuriyeti"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "CZ",
+  "iso3": "CZE",
+  "name": "Czechia",
+  "aliases": [
+   "Czech Republic",
+   "Česká republika",
+   "Česko"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AT",
+   "DE",
+   "PL",
+   "SK"
+  ]
+ },
+ {
+  "iso2": "CD",
+  "iso3": "COD",
+  "name": "DR Congo",
+  "aliases": [
+   "Democratic Republic of the Congo",
+   "Congo-Kinshasa",
+   "Congo, the Democratic Republic of the",
+   "Democratic Republic of Congo",
+   "DRC",
+   "Congo DR",
+   "Zaire"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "AO",
+   "BI",
+   "CF",
+   "CG",
+   "RW",
+   "SS",
+   "TZ",
+   "UG",
+   "ZM"
+  ]
+ },
+ {
+  "iso2": "DK",
+  "iso3": "DNK",
+  "name": "Denmark",
+  "aliases": [
+   "Kingdom of Denmark",
+   "Danmark",
+   "Kongeriget Danmark"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "DE"
+  ]
+ },
+ {
+  "iso2": "DJ",
+  "iso3": "DJI",
+  "name": "Djibouti",
+  "aliases": [
+   "Republic of Djibouti",
+   "Jabuuti",
+   "Gabuuti",
+   "République de Djibouti",
+   "Gabuutih Ummuuno",
+   "Jamhuuriyadda Jabuuti"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "ER",
+   "ET",
+   "SO"
+  ]
+ },
+ {
+  "iso2": "DM",
+  "iso3": "DMA",
+  "name": "Dominica",
+  "aliases": [
+   "Commonwealth of Dominica",
+   "Dominique",
+   "Wai‘tu kubuli"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "DO",
+  "iso3": "DOM",
+  "name": "Dominican Republic",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "HT"
+  ]
+ },
+ {
+  "iso2": "EC",
+  "iso3": "ECU",
+  "name": "Ecuador",
+  "aliases": [
+   "Republic of Ecuador",
+   "República del Ecuador"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "CO",
+   "PE"
+  ]
+ },
+ {
+  "iso2": "EG",
+  "iso3": "EGY",
+  "name": "Egypt",
+  "aliases": [
+   "Arab Republic of Egypt"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "IL",
+   "LY",
+   "PS",
+   "SD"
+  ]
+ },
+ {
+  "iso2": "SV",
+  "iso3": "SLV",
+  "name": "El Salvador",
+  "aliases": [
+   "Republic of El Salvador",
+   "República de El Salvador"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "GT",
+   "HN"
+  ]
+ },
+ {
+  "iso2": "GQ",
+  "iso3": "GNQ",
+  "name": "Equatorial Guinea",
+  "aliases": [
+   "Republic of Equatorial Guinea",
+   "República de Guinea Ecuatorial",
+   "République de Guinée équatoriale",
+   "República da Guiné Equatorial"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CM",
+   "GA"
+  ]
+ },
+ {
+  "iso2": "ER",
+  "iso3": "ERI",
+  "name": "Eritrea",
+  "aliases": [
+   "State of Eritrea",
+   "Dawlat Iritriyá",
+   "Iritriyā"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "DJ",
+   "ET",
+   "SD"
+  ]
+ },
+ {
+  "iso2": "EE",
+  "iso3": "EST",
+  "name": "Estonia",
+  "aliases": [
+   "Republic of Estonia",
+   "Eesti",
+   "Eesti Vabariik"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "LV",
+   "RU"
+  ]
+ },
+ {
+  "iso2": "SZ",
+  "iso3": "SWZ",
+  "name": "Eswatini",
+  "aliases": [
+   "Kingdom of Eswatini",
+   "Swaziland",
+   "weSwatini",
+   "Swatini",
+   "Ngwane",
+   "Umbuso weSwatini"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "MZ",
+   "ZA"
+  ]
+ },
+ {
+  "iso2": "ET",
+  "iso3": "ETH",
+  "name": "Ethiopia",
+  "aliases": [
+   "Federal Democratic Republic of Ethiopia"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "DJ",
+   "ER",
+   "KE",
+   "SD",
+   "SO",
+   "SS"
+  ]
+ },
+ {
+  "iso2": "FJ",
+  "iso3": "FJI",
+  "name": "Fiji",
+  "aliases": [
+   "Republic of Fiji",
+   "Viti",
+   "Matanitu ko Viti",
+   "Fijī Gaṇarājya"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "FI",
+  "iso3": "FIN",
+  "name": "Finland",
+  "aliases": [
+   "Republic of Finland",
+   "Suomi",
+   "Suomen tasavalta",
+   "Republiken Finland"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "NO",
+   "RU",
+   "SE"
+  ]
+ },
+ {
+  "iso2": "FR",
+  "iso3": "FRA",
+  "name": "France",
+  "aliases": [
+   "French Republic",
+   "République française"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AD",
+   "BE",
+   "CH",
+   "DE",
+   "ES",
+   "IT",
+   "LU",
+   "MC"
+  ]
+ },
+ {
+  "iso2": "GA",
+  "iso3": "GAB",
+  "name": "Gabon",
+  "aliases": [
+   "Gabonese Republic",
+   "République Gabonaise"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CG",
+   "CM",
+   "GQ"
+  ]
+ },
+ {
+  "iso2": "GM",
+  "iso3": "GMB",
+  "name": "Gambia",
+  "aliases": [
+   "Republic of the Gambia"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "SN"
+  ]
+ },
+ {
+  "iso2": "GE",
+  "iso3": "GEO",
+  "name": "Georgia",
+  "aliases": [
+   "Sakartvelo"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AM",
+   "AZ",
+   "RU",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "DE",
+  "iso3": "DEU",
+  "name": "Germany",
+  "aliases": [
+   "Federal Republic of Germany",
+   "Bundesrepublik Deutschland"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AT",
+   "BE",
+   "CH",
+   "CZ",
+   "DK",
+   "FR",
+   "LU",
+   "NL",
+   "PL"
+  ]
+ },
+ {
+  "iso2": "GH",
+  "iso3": "GHA",
+  "name": "Ghana",
+  "aliases": [
+   "Republic of Ghana"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BF",
+   "CI",
+   "TG"
+  ]
+ },
+ {
+  "iso2": "GR",
+  "iso3": "GRC",
+  "name": "Greece",
+  "aliases": [
+   "Hellenic Republic",
+   "Elláda"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AL",
+   "BG",
+   "MK",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "GD",
+  "iso3": "GRD",
+  "name": "Grenada",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "GT",
+  "iso3": "GTM",
+  "name": "Guatemala",
+  "aliases": [
+   "Republic of Guatemala"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BZ",
+   "HN",
+   "MX",
+   "SV"
+  ]
+ },
+ {
+  "iso2": "GN",
+  "iso3": "GIN",
+  "name": "Guinea",
+  "aliases": [
+   "Republic of Guinea",
+   "République de Guinée"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CI",
+   "GW",
+   "LR",
+   "ML",
+   "SL",
+   "SN"
+  ]
+ },
+ {
+  "iso2": "GW",
+  "iso3": "GNB",
+  "name": "Guinea-Bissau",
+  "aliases": [
+   "Republic of Guinea-Bissau",
+   "República da Guiné-Bissau"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "GN",
+   "SN"
+  ]
+ },
+ {
+  "iso2": "GY",
+  "iso3": "GUY",
+  "name": "Guyana",
+  "aliases": [
+   "Co-operative Republic of Guyana"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BR",
+   "SR",
+   "VE"
+  ]
+ },
+ {
+  "iso2": "HT",
+  "iso3": "HTI",
+  "name": "Haiti",
+  "aliases": [
+   "Republic of Haiti",
+   "République d'Haïti",
+   "Repiblik Ayiti"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "DO"
+  ]
+ },
+ {
+  "iso2": "HN",
+  "iso3": "HND",
+  "name": "Honduras",
+  "aliases": [
+   "Republic of Honduras",
+   "República de Honduras"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "GT",
+   "NI",
+   "SV"
+  ]
+ },
+ {
+  "iso2": "HU",
+  "iso3": "HUN",
+  "name": "Hungary",
+  "aliases": [],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AT",
+   "HR",
+   "RO",
+   "RS",
+   "SI",
+   "SK",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "IS",
+  "iso3": "ISL",
+  "name": "Iceland",
+  "aliases": [
+   "Republic of Iceland",
+   "Lýðveldið Ísland"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "IN",
+  "iso3": "IND",
+  "name": "India",
+  "aliases": [
+   "Republic of India",
+   "Bhārat",
+   "Bharat Ganrajya"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "BD",
+   "BT",
+   "CN",
+   "MM",
+   "NP",
+   "PK"
+  ]
+ },
+ {
+  "iso2": "ID",
+  "iso3": "IDN",
+  "name": "Indonesia",
+  "aliases": [
+   "Republic of Indonesia",
+   "Republik Indonesia"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "MY",
+   "PG",
+   "TL"
+  ]
+ },
+ {
+  "iso2": "IR",
+  "iso3": "IRN",
+  "name": "Iran",
+  "aliases": [
+   "Islamic Republic of Iran",
+   "Iran, Islamic Republic of",
+   "Jomhuri-ye Eslāmi-ye Irān"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AF",
+   "AM",
+   "AZ",
+   "IQ",
+   "PK",
+   "TM",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "IQ",
+  "iso3": "IRQ",
+  "name": "Iraq",
+  "aliases": [
+   "Republic of Iraq",
+   "Jumhūriyyat al-‘Irāq"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "IR",
+   "JO",
+   "KW",
+   "SA",
+   "SY",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "IE",
+  "iso3": "IRL",
+  "name": "Ireland",
+  "aliases": [
+   "Republic of Ireland",
+   "Éire",
+   "Poblacht na hÉireann"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "GB"
+  ]
+ },
+ {
+  "iso2": "IL",
+  "iso3": "ISR",
+  "name": "Israel",
+  "aliases": [
+   "State of Israel",
+   "Medīnat Yisrā'el"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "EG",
+   "JO",
+   "LB",
+   "PS",
+   "SY"
+  ]
+ },
+ {
+  "iso2": "IT",
+  "iso3": "ITA",
+  "name": "Italy",
+  "aliases": [
+   "Italian Republic",
+   "Repubblica italiana"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AT",
+   "CH",
+   "FR",
+   "SI",
+   "SM",
+   "VA"
+  ]
+ },
+ {
+  "iso2": "CI",
+  "iso3": "CIV",
+  "name": "Ivory Coast",
+  "aliases": [
+   "Republic of Côte d'Ivoire",
+   "Côte d'Ivoire",
+   "République de Côte d'Ivoire"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BF",
+   "GH",
+   "GN",
+   "LR",
+   "ML"
+  ]
+ },
+ {
+  "iso2": "JM",
+  "iso3": "JAM",
+  "name": "Jamaica",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "JP",
+  "iso3": "JPN",
+  "name": "Japan",
+  "aliases": [
+   "Nippon",
+   "Nihon"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "JO",
+  "iso3": "JOR",
+  "name": "Jordan",
+  "aliases": [
+   "Hashemite Kingdom of Jordan",
+   "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "IL",
+   "IQ",
+   "PS",
+   "SA",
+   "SY"
+  ]
+ },
+ {
+  "iso2": "KZ",
+  "iso3": "KAZ",
+  "name": "Kazakhstan",
+  "aliases": [
+   "Republic of Kazakhstan",
+   "Qazaqstan",
+   "Qazaqstan Respublïkası",
+   "Respublika Kazakhstan"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "KG",
+   "RU",
+   "TM",
+   "UZ"
+  ]
+ },
+ {
+  "iso2": "KE",
+  "iso3": "KEN",
+  "name": "Kenya",
+  "aliases": [
+   "Republic of Kenya",
+   "Jamhuri ya Kenya"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "ET",
+   "SO",
+   "SS",
+   "TZ",
+   "UG"
+  ]
+ },
+ {
+  "iso2": "KI",
+  "iso3": "KIR",
+  "name": "Kiribati",
+  "aliases": [
+   "Independent and Sovereign Republic of Kiribati",
+   "Republic of Kiribati",
+   "Ribaberiki Kiribati"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "XK",
+  "iso3": "XKX",
+  "name": "Kosovo",
+  "aliases": [
+   "Republic of Kosovo"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AL",
+   "ME",
+   "MK",
+   "RS"
+  ]
+ },
+ {
+  "iso2": "KW",
+  "iso3": "KWT",
+  "name": "Kuwait",
+  "aliases": [
+   "State of Kuwait",
+   "Dawlat al-Kuwait"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "IQ",
+   "SA"
+  ]
+ },
+ {
+  "iso2": "KG",
+  "iso3": "KGZ",
+  "name": "Kyrgyzstan",
+  "aliases": [
+   "Kyrgyz Republic",
+   "Kyrgyz Respublikasy",
+   "Kirghizia"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "KZ",
+   "TJ",
+   "UZ"
+  ]
+ },
+ {
+  "iso2": "LA",
+  "iso3": "LAO",
+  "name": "Laos",
+  "aliases": [
+   "Lao People's Democratic Republic",
+   "Sathalanalat Paxathipatai Paxaxon Lao",
+   "Lao PDR"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "KH",
+   "MM",
+   "TH",
+   "VN"
+  ]
+ },
+ {
+  "iso2": "LV",
+  "iso3": "LVA",
+  "name": "Latvia",
+  "aliases": [
+   "Republic of Latvia",
+   "Latvijas Republika"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BY",
+   "EE",
+   "LT",
+   "RU"
+  ]
+ },
+ {
+  "iso2": "LB",
+  "iso3": "LBN",
+  "name": "Lebanon",
+  "aliases": [
+   "Lebanese Republic",
+   "Al-Jumhūrīyah Al-Libnānīyah"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "IL",
+   "SY"
+  ]
+ },
+ {
+  "iso2": "LS",
+  "iso3": "LSO",
+  "name": "Lesotho",
+  "aliases": [
+   "Kingdom of Lesotho",
+   "Muso oa Lesotho"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "ZA"
+  ]
+ },
+ {
+  "iso2": "LR",
+  "iso3": "LBR",
+  "name": "Liberia",
+  "aliases": [
+   "Republic of Liberia"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CI",
+   "GN",
+   "SL"
+  ]
+ },
+ {
+  "iso2": "LY",
+  "iso3": "LBY",
+  "name": "Libya",
+  "aliases": [
+   "State of Libya",
+   "Dawlat Libya"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "DZ",
+   "EG",
+   "NE",
+   "SD",
+   "TD",
+   "TN"
+  ]
+ },
+ {
+  "iso2": "LI",
+  "iso3": "LIE",
+  "name": "Liechtenstein",
+  "aliases": [
+   "Principality of Liechtenstein",
+   "Fürstentum Liechtenstein"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AT",
+   "CH"
+  ]
+ },
+ {
+  "iso2": "LT",
+  "iso3": "LTU",
+  "name": "Lithuania",
+  "aliases": [
+   "Republic of Lithuania",
+   "Lietuvos Respublika"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BY",
+   "LV",
+   "PL",
+   "RU"
+  ]
+ },
+ {
+  "iso2": "LU",
+  "iso3": "LUX",
+  "name": "Luxembourg",
+  "aliases": [
+   "Grand Duchy of Luxembourg",
+   "Grand-Duché de Luxembourg",
+   "Großherzogtum Luxemburg",
+   "Groussherzogtum Lëtzebuerg"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "BE",
+   "DE",
+   "FR"
+  ]
+ },
+ {
+  "iso2": "MG",
+  "iso3": "MDG",
+  "name": "Madagascar",
+  "aliases": [
+   "Republic of Madagascar",
+   "Repoblikan'i Madagasikara",
+   "République de Madagascar"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "MW",
+  "iso3": "MWI",
+  "name": "Malawi",
+  "aliases": [
+   "Republic of Malawi"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "MZ",
+   "TZ",
+   "ZM"
+  ]
+ },
+ {
+  "iso2": "MY",
+  "iso3": "MYS",
+  "name": "Malaysia",
+  "aliases": [],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "BN",
+   "ID",
+   "TH"
+  ]
+ },
+ {
+  "iso2": "MV",
+  "iso3": "MDV",
+  "name": "Maldives",
+  "aliases": [
+   "Republic of the Maldives",
+   "Maldive Islands",
+   "Dhivehi Raajjeyge Jumhooriyya"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "ML",
+  "iso3": "MLI",
+  "name": "Mali",
+  "aliases": [
+   "Republic of Mali",
+   "République du Mali"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "BF",
+   "CI",
+   "DZ",
+   "GN",
+   "MR",
+   "NE",
+   "SN"
+  ]
+ },
+ {
+  "iso2": "MT",
+  "iso3": "MLT",
+  "name": "Malta",
+  "aliases": [
+   "Republic of Malta",
+   "Repubblika ta' Malta"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "MH",
+  "iso3": "MHL",
+  "name": "Marshall Islands",
+  "aliases": [
+   "Republic of the Marshall Islands",
+   "Aolepān Aorōkin M̧ajeļ"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "MR",
+  "iso3": "MRT",
+  "name": "Mauritania",
+  "aliases": [
+   "Islamic Republic of Mauritania"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "DZ",
+   "ML",
+   "SN"
+  ]
+ },
+ {
+  "iso2": "MU",
+  "iso3": "MUS",
+  "name": "Mauritius",
+  "aliases": [
+   "Republic of Mauritius",
+   "République de Maurice"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "MX",
+  "iso3": "MEX",
+  "name": "Mexico",
+  "aliases": [
+   "United Mexican States",
+   "Estados Unidos Mexicanos"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BZ",
+   "GT",
+   "US"
+  ]
+ },
+ {
+  "iso2": "FM",
+  "iso3": "FSM",
+  "name": "Micronesia",
+  "aliases": [
+   "Federated States of Micronesia",
+   "Micronesia, Federated States of",
+   "FSM"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "MD",
+  "iso3": "MDA",
+  "name": "Moldova",
+  "aliases": [
+   "Republic of Moldova",
+   "Moldova, Republic of",
+   "Republica Moldova"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "RO",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "MC",
+  "iso3": "MCO",
+  "name": "Monaco",
+  "aliases": [
+   "Principality of Monaco",
+   "Principauté de Monaco"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "FR"
+  ]
+ },
+ {
+  "iso2": "MN",
+  "iso3": "MNG",
+  "name": "Mongolia",
+  "aliases": [],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "RU"
+  ]
+ },
+ {
+  "iso2": "ME",
+  "iso3": "MNE",
+  "name": "Montenegro",
+  "aliases": [
+   "Crna Gora"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AL",
+   "BA",
+   "HR",
+   "RS",
+   "XK"
+  ]
+ },
+ {
+  "iso2": "MA",
+  "iso3": "MAR",
+  "name": "Morocco",
+  "aliases": [
+   "Kingdom of Morocco",
+   "Al-Mamlakah al-Maġribiyah"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "DZ",
+   "ES"
+  ]
+ },
+ {
+  "iso2": "MZ",
+  "iso3": "MOZ",
+  "name": "Mozambique",
+  "aliases": [
+   "Republic of Mozambique",
+   "República de Moçambique"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "MW",
+   "SZ",
+   "TZ",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ {
+  "iso2": "MM",
+  "iso3": "MMR",
+  "name": "Myanmar",
+  "aliases": [
+   "Republic of the Union of Myanmar",
+   "Burma",
+   "Pyidaunzu Thanmăda Myăma Nainngandaw"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "BD",
+   "CN",
+   "IN",
+   "LA",
+   "TH"
+  ]
+ },
+ {
+  "iso2": "NA",
+  "iso3": "NAM",
+  "name": "Namibia",
+  "aliases": [
+   "Republic of Namibia",
+   "Namibië"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "AO",
+   "BW",
+   "ZA",
+   "ZM"
+  ]
+ },
+ {
+  "iso2": "NR",
+  "iso3": "NRU",
+  "name": "Nauru",
+  "aliases": [
+   "Republic of Nauru",
+   "Naoero",
+   "Pleasant Island",
+   "Ripublik Naoero"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "NP",
+  "iso3": "NPL",
+  "name": "Nepal",
+  "aliases": [
+   "Federal Democratic Republic of Nepal",
+   "Loktāntrik Ganatantra Nepāl"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "CN",
+   "IN"
+  ]
+ },
+ {
+  "iso2": "NL",
+  "iso3": "NLD",
+  "name": "Netherlands",
+  "aliases": [
+   "Kingdom of the Netherlands",
+   "Holland",
+   "Nederland"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BE",
+   "DE"
+  ]
+ },
+ {
+  "iso2": "NZ",
+  "iso3": "NZL",
+  "name": "New Zealand",
+  "aliases": [
+   "Aotearoa"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "NI",
+  "iso3": "NIC",
+  "name": "Nicaragua",
+  "aliases": [
+   "Republic of Nicaragua",
+   "República de Nicaragua"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "CR",
+   "HN"
+  ]
+ },
+ {
+  "iso2": "NE",
+  "iso3": "NER",
+  "name": "Niger",
+  "aliases": [
+   "Republic of Niger",
+   "Nijar"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "BF",
+   "BJ",
+   "DZ",
+   "LY",
+   "ML",
+   "NG",
+   "TD"
+  ]
+ },
+ {
+  "iso2": "NG",
+  "iso3": "NGA",
+  "name": "Nigeria",
+  "aliases": [
+   "Federal Republic of Nigeria",
+   "Nijeriya",
+   "Naíjíríà"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BJ",
+   "CM",
+   "NE",
+   "TD"
+  ]
+ },
+ {
+  "iso2": "KP",
+  "iso3": "PRK",
+  "name": "North Korea",
+  "aliases": [
+   "Democratic People's Republic of Korea",
+   "DPRK",
+   "Chosŏn Minjujuŭi Inmin Konghwaguk",
+   "Korea, Democratic People's Republic of"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "CN",
+   "KR",
+   "RU"
+  ]
+ },
+ {
+  "iso2": "MK",
+  "iso3": "MKD",
+  "name": "North Macedonia",
+  "aliases": [
+   "Republic of North Macedonia",
+   "The former Yugoslav Republic of Macedonia",
+   "Macedonia, The Former Yugoslav Republic of",
+   "Macedonia",
+   "FYROM"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AL",
+   "BG",
+   "GR",
+   "RS",
+   "XK"
+  ]
+ },
+ {
+  "iso2": "NO",
+  "iso3": "NOR",
+  "name": "Norway",
+  "aliases": [
+   "Kingdom of Norway",
+   "Norge",
+   "Noreg",
+   "Kongeriket Norge",
+   "Kongeriket Noreg"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "FI",
+   "RU",
+   "SE"
+  ]
+ },
+ {
+  "iso2": "OM",
+  "iso3": "OMN",
+  "name": "Oman",
+  "aliases": [
+   "Sultanate of Oman"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AE",
+   "SA",
+   "YE"
+  ]
+ },
+ {
+  "iso2": "PK",
+  "iso3": "PAK",
+  "name": "Pakistan",
+  "aliases": [
+   "Islamic Republic of Pakistan",
+   "Islāmī Jumhūriya'eh Pākistān"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AF",
+   "CN",
+   "IN",
+   "IR"
+  ]
+ },
+ {
+  "iso2": "PW",
+  "iso3": "PLW",
+  "name": "Palau",
+  "aliases": [
+   "Republic of Palau",
+   "Beluu er a Belau"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "PS",
+  "iso3": "PSE",
+  "name": "Palestine",
+  "aliases": [
+   "State of Palestine",
+   "Palestine, State of",
+   "Dawlat Filasṭin"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "EG",
+   "IL",
+   "JO"
+  ]
+ },
+ {
+  "iso2": "PA",
+  "iso3": "PAN",
+  "name": "Panama",
+  "aliases": [
+   "Republic of Panama",
+   "República de Panamá"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "CO",
+   "CR"
+  ]
+ },
+ {
+  "iso2": "PG",
+  "iso3": "PNG",
+  "name": "Papua New Guinea",
+  "aliases": [
+   "Independent State of Papua New Guinea",
+   "Independen Stet bilong Papua Niugini",
+   "PNG"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": [
+   "ID"
+  ]
+ },
+ {
+  "iso2": "PY",
+  "iso3": "PRY",
+  "name": "Paraguay",
+  "aliases": [
+   "Republic of Paraguay",
+   "República del Paraguay",
+   "Tetã Paraguái"
+  ],
+  "region": "Americas",
+  "landlocked": true,
+  "neighbours": [
+   "AR",
+   "BO",
+   "BR"
+  ]
+ },
+ {
+  "iso2": "PE",
+  "iso3": "PER",
+  "name": "Peru",
+  "aliases": [
+   "Republic of Peru",
+   "República del Perú"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BO",
+   "BR",
+   "CL",
+   "CO",
+   "EC"
+  ]
+ },
+ {
+  "iso2": "PH",
+  "iso3": "PHL",
+  "name": "Philippines",
+  "aliases": [
+   "Republic of the Philippines",
+   "Repúblika ng Pilipinas"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "PL",
+  "iso3": "POL",
+  "name": "Poland",
+  "aliases": [
+   "Republic of Poland",
+   "Rzeczpospolita Polska"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BY",
+   "CZ",
+   "DE",
+   "LT",
+   "RU",
+   "SK",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "PT",
+  "iso3": "PRT",
+  "name": "Portugal",
+  "aliases": [
+   "Portuguese Republic",
+   "República Portuguesa"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "ES"
+  ]
+ },
+ {
+  "iso2": "QA",
+  "iso3": "QAT",
+  "name": "Qatar",
+  "aliases": [
+   "State of Qatar",
+   "Dawlat Qaṭar"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "SA"
+  ]
+ },
+ {
+  "iso2": "CG",
+  "iso3": "COG",
+  "name": "Republic of the Congo",
+  "aliases": [
+   "Congo-Brazzaville",
+   "Congo Republic"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "AO",
+   "CD",
+   "CF",
+   "CM",
+   "GA"
+  ]
+ },
+ {
+  "iso2": "RO",
+  "iso3": "ROU",
+  "name": "Romania",
+  "aliases": [
+   "Rumania",
+   "Roumania"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BG",
+   "HU",
+   "MD",
+   "RS",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "RU",
+  "iso3": "RUS",
+  "name": "Russia",
+  "aliases": [
+   "Russian Federation"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AZ",
+   "BY",
+   "CN",
+   "EE",
+   "FI",
+   "GE",
+   "KP",
+   "KZ",
+   "LT",
+   "LV",
+   "MN",
+   "NO",
+   "PL",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "RW",
+  "iso3": "RWA",
+  "name": "Rwanda",
+  "aliases": [
+   "Republic of Rwanda",
+   "Repubulika y'u Rwanda",
+   "République du Rwanda"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "BI",
+   "CD",
+   "TZ",
+   "UG"
+  ]
+ },
+ {
+  "iso2": "KN",
+  "iso3": "KNA",
+  "name": "Saint Kitts and Nevis",
+  "aliases": [
+   "Federation of Saint Christopher and Nevis",
+   "St Kitts",
+   "Saint Christopher and Nevis"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "LC",
+  "iso3": "LCA",
+  "name": "Saint Lucia",
+  "aliases": [],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "VC",
+  "iso3": "VCT",
+  "name": "Saint Vincent and the Grenadines",
+  "aliases": [
+   "St Vincent"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "WS",
+  "iso3": "WSM",
+  "name": "Samoa",
+  "aliases": [
+   "Independent State of Samoa",
+   "Western Samoa"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "SM",
+  "iso3": "SMR",
+  "name": "San Marino",
+  "aliases": [
+   "Most Serene Republic of San Marino",
+   "Republic of San Marino",
+   "Repubblica di San Marino"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "IT"
+  ]
+ },
+ {
+  "iso2": "SA",
+  "iso3": "SAU",
+  "name": "Saudi Arabia",
+  "aliases": [
+   "Kingdom of Saudi Arabia",
+   "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah",
+   "KSA"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AE",
+   "IQ",
+   "JO",
+   "KW",
+   "OM",
+   "QA",
+   "YE"
+  ]
+ },
+ {
+  "iso2": "SN",
+  "iso3": "SEN",
+  "name": "Senegal",
+  "aliases": [
+   "Republic of Senegal",
+   "République du Sénégal"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "GM",
+   "GN",
+   "GW",
+   "ML",
+   "MR"
+  ]
+ },
+ {
+  "iso2": "RS",
+  "iso3": "SRB",
+  "name": "Serbia",
+  "aliases": [
+   "Republic of Serbia",
+   "Srbija",
+   "Republika Srbija"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "BA",
+   "BG",
+   "HR",
+   "HU",
+   "ME",
+   "MK",
+   "RO",
+   "XK"
+  ]
+ },
+ {
+  "iso2": "SC",
+  "iso3": "SYC",
+  "name": "Seychelles",
+  "aliases": [
+   "Republic of Seychelles",
+   "Repiblik Sesel",
+   "République des Seychelles"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "SL",
+  "iso3": "SLE",
+  "name": "Sierra Leone",
+  "aliases": [
+   "Republic of Sierra Leone"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "GN",
+   "LR"
+  ]
+ },
+ {
+  "iso2": "SG",
+  "iso3": "SGP",
+  "name": "Singapore",
+  "aliases": [
+   "Republic of Singapore",
+   "Singapura",
+   "Republik Singapura"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "SK",
+  "iso3": "SVK",
+  "name": "Slovakia",
+  "aliases": [
+   "Slovak Republic",
+   "Slovenská republika"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AT",
+   "CZ",
+   "HU",
+   "PL",
+   "UA"
+  ]
+ },
+ {
+  "iso2": "SI",
+  "iso3": "SVN",
+  "name": "Slovenia",
+  "aliases": [
+   "Republic of Slovenia",
+   "Republika Slovenija"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AT",
+   "HR",
+   "HU",
+   "IT"
+  ]
+ },
+ {
+  "iso2": "SB",
+  "iso3": "SLB",
+  "name": "Solomon Islands",
+  "aliases": [],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "SO",
+  "iso3": "SOM",
+  "name": "Somalia",
+  "aliases": [
+   "Federal Republic of Somalia",
+   "aṣ-Ṣūmāl",
+   "Jamhuuriyadda Federaalka Soomaaliya",
+   "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "DJ",
+   "ET",
+   "KE"
+  ]
+ },
+ {
+  "iso2": "ZA",
+  "iso3": "ZAF",
+  "name": "South Africa",
+  "aliases": [
+   "Republic of South Africa",
+   "RSA",
+   "Suid-Afrika"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BW",
+   "LS",
+   "MZ",
+   "NA",
+   "SZ",
+   "ZW"
+  ]
+ },
+ {
+  "iso2": "KR",
+  "iso3": "KOR",
+  "name": "South Korea",
+  "aliases": [
+   "Republic of Korea",
+   "Korea, Republic of",
+   "ROK"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "KP"
+  ]
+ },
+ {
+  "iso2": "SS",
+  "iso3": "SSD",
+  "name": "South Sudan",
+  "aliases": [
+   "Republic of South Sudan"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "CD",
+   "CF",
+   "ET",
+   "KE",
+   "SD",
+   "UG"
+  ]
+ },
+ {
+  "iso2": "ES",
+  "iso3": "ESP",
+  "name": "Spain",
+  "aliases": [
+   "Kingdom of Spain",
+   "Reino de España"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "AD",
+   "FR",
+   "MA",
+   "PT"
+  ]
+ },
+ {
+  "iso2": "LK",
+  "iso3": "LKA",
+  "name": "Sri Lanka",
+  "aliases": [
+   "Democratic Socialist Republic of Sri Lanka",
+   "ilaṅkai",
+   "Ceylon"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "SD",
+  "iso3": "SDN",
+  "name": "Sudan",
+  "aliases": [
+   "Republic of the Sudan",
+   "Jumhūrīyat as-Sūdān"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "CF",
+   "EG",
+   "ER",
+   "ET",
+   "LY",
+   "SS",
+   "TD"
+  ]
+ },
+ {
+  "iso2": "SR",
+  "iso3": "SUR",
+  "name": "Suriname",
+  "aliases": [
+   "Republic of Suriname",
+   "Sarnam",
+   "Sranangron",
+   "Republiek Suriname"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BR",
+   "GY"
+  ]
+ },
+ {
+  "iso2": "SE",
+  "iso3": "SWE",
+  "name": "Sweden",
+  "aliases": [
+   "Kingdom of Sweden",
+   "Konungariket Sverige"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "FI",
+   "NO"
+  ]
+ },
+ {
+  "iso2": "CH",
+  "iso3": "CHE",
+  "name": "Switzerland",
+  "aliases": [
+   "Swiss Confederation",
+   "Schweiz",
+   "Suisse",
+   "Svizzera",
+   "Svizra"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "AT",
+   "DE",
+   "FR",
+   "IT",
+   "LI"
+  ]
+ },
+ {
+  "iso2": "SY",
+  "iso3": "SYR",
+  "name": "Syria",
+  "aliases": [
+   "Syrian Arab Republic"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "IL",
+   "IQ",
+   "JO",
+   "LB",
+   "TR"
+  ]
+ },
+ {
+  "iso2": "ST",
+  "iso3": "STP",
+  "name": "São Tomé and Príncipe",
+  "aliases": [
+   "Democratic Republic of São Tomé and Príncipe",
+   "República Democrática de São Tomé e Príncipe",
+   "Sao Tome"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "TW",
+  "iso3": "TWN",
+  "name": "Taiwan",
+  "aliases": [
+   "Republic of China (Taiwan)",
+   "Republic of China",
+   "Zhōnghuá Mínguó",
+   "Chinese Taipei",
+   "Formosa",
+   "ROC"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "TJ",
+  "iso3": "TJK",
+  "name": "Tajikistan",
+  "aliases": [
+   "Republic of Tajikistan",
+   "Toçikiston",
+   "Çumhuriyi Toçikiston"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "AF",
+   "CN",
+   "KG",
+   "UZ"
+  ]
+ },
+ {
+  "iso2": "TZ",
+  "iso3": "TZA",
+  "name": "Tanzania",
+  "aliases": [
+   "United Republic of Tanzania",
+   "Tanzania, United Republic of",
+   "Jamhuri ya Muungano wa Tanzania"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BI",
+   "CD",
+   "KE",
+   "MW",
+   "MZ",
+   "RW",
+   "UG",
+   "ZM"
+  ]
+ },
+ {
+  "iso2": "TH",
+  "iso3": "THA",
+  "name": "Thailand",
+  "aliases": [
+   "Kingdom of Thailand",
+   "Ratcha Anachak Thai"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "KH",
+   "LA",
+   "MM",
+   "MY"
+  ]
+ },
+ {
+  "iso2": "TL",
+  "iso3": "TLS",
+  "name": "Timor-Leste",
+  "aliases": [
+   "Democratic Republic of Timor-Leste",
+   "East Timor",
+   "Timor",
+   "República Democrática de Timor-Leste",
+   "Repúblika Demokrátika Timór-Leste",
+   "Timór Lorosa'e"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "ID"
+  ]
+ },
+ {
+  "iso2": "TG",
+  "iso3": "TGO",
+  "name": "Togo",
+  "aliases": [
+   "Togolese Republic",
+   "République Togolaise"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "BF",
+   "BJ",
+   "GH"
+  ]
+ },
+ {
+  "iso2": "TO",
+  "iso3": "TON",
+  "name": "Tonga",
+  "aliases": [
+   "Kingdom of Tonga"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "TT",
+  "iso3": "TTO",
+  "name": "Trinidad and Tobago",
+  "aliases": [
+   "Republic of Trinidad and Tobago",
+   "Trinidad"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "TN",
+  "iso3": "TUN",
+  "name": "Tunisia",
+  "aliases": [
+   "Tunisian Republic",
+   "Republic of Tunisia",
+   "al-Jumhūriyyah at-Tūnisiyyah"
+  ],
+  "region": "Africa",
+  "landlocked": false,
+  "neighbours": [
+   "DZ",
+   "LY"
+  ]
+ },
+ {
+  "iso2": "TM",
+  "iso3": "TKM",
+  "name": "Turkmenistan",
+  "aliases": [],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "AF",
+   "IR",
+   "KZ",
+   "UZ"
+  ]
+ },
+ {
+  "iso2": "TV",
+  "iso3": "TUV",
+  "name": "Tuvalu",
+  "aliases": [],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "TR",
+  "iso3": "TUR",
+  "name": "Türkiye",
+  "aliases": [
+   "Republic of Türkiye",
+   "Republic of Turkey",
+   "Türkiye Cumhuriyeti",
+   "Turkey"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "AM",
+   "AZ",
+   "BG",
+   "GE",
+   "GR",
+   "IQ",
+   "IR",
+   "SY"
+  ]
+ },
+ {
+  "iso2": "UG",
+  "iso3": "UGA",
+  "name": "Uganda",
+  "aliases": [
+   "Republic of Uganda",
+   "Jamhuri ya Uganda"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "CD",
+   "KE",
+   "RW",
+   "SS",
+   "TZ"
+  ]
+ },
+ {
+  "iso2": "UA",
+  "iso3": "UKR",
+  "name": "Ukraine",
+  "aliases": [
+   "Ukrayina"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "BY",
+   "HU",
+   "MD",
+   "PL",
+   "RO",
+   "RU",
+   "SK"
+  ]
+ },
+ {
+  "iso2": "AE",
+  "iso3": "ARE",
+  "name": "United Arab Emirates",
+  "aliases": [
+   "UAE",
+   "Emirates"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "OM",
+   "SA"
+  ]
+ },
+ {
+  "iso2": "GB",
+  "iso3": "GBR",
+  "name": "United Kingdom",
+  "aliases": [
+   "United Kingdom of Great Britain and Northern Ireland",
+   "UK",
+   "Great Britain",
+   "Britain",
+   "Northern Ireland and Great Britain"
+  ],
+  "region": "Europe",
+  "landlocked": false,
+  "neighbours": [
+   "IE"
+  ]
+ },
+ {
+  "iso2": "US",
+  "iso3": "USA",
+  "name": "United States",
+  "aliases": [
+   "United States of America",
+   "USA",
+   "U.S.",
+   "America"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "CA",
+   "MX"
+  ]
+ },
+ {
+  "iso2": "UY",
+  "iso3": "URY",
+  "name": "Uruguay",
+  "aliases": [
+   "Oriental Republic of Uruguay",
+   "República Oriental del Uruguay"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "AR",
+   "BR"
+  ]
+ },
+ {
+  "iso2": "UZ",
+  "iso3": "UZB",
+  "name": "Uzbekistan",
+  "aliases": [
+   "Republic of Uzbekistan",
+   "O‘zbekiston Respublikasi"
+  ],
+  "region": "Asia",
+  "landlocked": true,
+  "neighbours": [
+   "AF",
+   "KG",
+   "KZ",
+   "TJ",
+   "TM"
+  ]
+ },
+ {
+  "iso2": "VU",
+  "iso3": "VUT",
+  "name": "Vanuatu",
+  "aliases": [
+   "Republic of Vanuatu",
+   "Ripablik blong Vanuatu",
+   "République de Vanuatu"
+  ],
+  "region": "Oceania",
+  "landlocked": false,
+  "neighbours": []
+ },
+ {
+  "iso2": "VA",
+  "iso3": "VAT",
+  "name": "Vatican City",
+  "aliases": [
+   "Vatican City State",
+   "Holy See (Vatican City State)",
+   "Vatican",
+   "Stato della Città del Vaticano",
+   "Holy See"
+  ],
+  "region": "Europe",
+  "landlocked": true,
+  "neighbours": [
+   "IT"
+  ]
+ },
+ {
+  "iso2": "VE",
+  "iso3": "VEN",
+  "name": "Venezuela",
+  "aliases": [
+   "Bolivarian Republic of Venezuela",
+   "Venezuela, Bolivarian Republic of",
+   "República Bolivariana de Venezuela"
+  ],
+  "region": "Americas",
+  "landlocked": false,
+  "neighbours": [
+   "BR",
+   "CO",
+   "GY"
+  ]
+ },
+ {
+  "iso2": "VN",
+  "iso3": "VNM",
+  "name": "Vietnam",
+  "aliases": [
+   "Socialist Republic of Vietnam",
+   "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+   "Viet Nam"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "CN",
+   "KH",
+   "LA"
+  ]
+ },
+ {
+  "iso2": "YE",
+  "iso3": "YEM",
+  "name": "Yemen",
+  "aliases": [
+   "Republic of Yemen",
+   "Yemeni Republic",
+   "al-Jumhūriyyah al-Yamaniyyah"
+  ],
+  "region": "Asia",
+  "landlocked": false,
+  "neighbours": [
+   "OM",
+   "SA"
+  ]
+ },
+ {
+  "iso2": "ZM",
+  "iso3": "ZMB",
+  "name": "Zambia",
+  "aliases": [
+   "Republic of Zambia"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "AO",
+   "BW",
+   "CD",
+   "MW",
+   "MZ",
+   "NA",
+   "TZ",
+   "ZW"
+  ]
+ },
+ {
+  "iso2": "ZW",
+  "iso3": "ZWE",
+  "name": "Zimbabwe",
+  "aliases": [
+   "Republic of Zimbabwe"
+  ],
+  "region": "Africa",
+  "landlocked": true,
+  "neighbours": [
+   "BW",
+   "MZ",
+   "ZA",
+   "ZM"
+  ]
+ }
+]

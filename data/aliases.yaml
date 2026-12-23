@@ -1,0 +1,45 @@
+# Hand-kept names on top of the world-countries data.
+# "ambiguous" names never resolve: the player is shown every match instead.
+ambiguous: [Congo, Korea]
+
+# Names in the source data that would mislead a search box.
+drop: [SA, Island, Prathet, Thai, Lao, Togolese, Portuguesa, Mexicanos]
+
+add:
+  AE: [Emirates]
+  AG: [Antigua]
+  BA: [Bosnia, BiH]
+  CD: [Democratic Republic of the Congo, Congo DR, Congo-Kinshasa, Zaire]
+  CF: [CAR]
+  CG: [Congo Republic, Congo-Brazzaville]
+  CV: [Cabo Verde]
+  CZ: [Czech Republic]
+  FM: [FSM]
+  GB: [Britain, Great Britain, United Kingdom of Great Britain and Northern Ireland, Northern Ireland and Great Britain]
+  KG: [Kirghizia]
+  KN: [St Kitts, Saint Christopher and Nevis]
+  KP: [DPRK]
+  KR: [ROK]
+  LA: [Lao PDR]
+  MK: [FYROM]
+  MM: [Burma]
+  NL: [Holland]
+  NZ: [Aotearoa]
+  PG: [PNG]
+  RU: [Russian Federation]
+  SA: [KSA]
+  ST: [Sao Tome]
+  TR: [Turkey]
+  TT: [Trinidad]
+  US: [U.S., America]
+  VA: [Holy See]
+  VC: [St Vincent]
+  WS: [Western Samoa]
+  BY: [Byelorussia]
+  LK: [Ceylon]
+  TW: [Formosa, ROC]
+
+# Corrections to land borders in the source data.
+# Sri Lanka is an island; the source lists India on one side only.
+drop_borders:
+  LK: [IN]
