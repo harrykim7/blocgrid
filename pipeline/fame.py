@@ -7,6 +7,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 from pipeline.roster import ROOT, load_roster
 
@@ -33,8 +34,13 @@ def cell_prior(answers: set[str], views: dict[str, int]) -> dict[str, float]:
     return {i: f / total for i, f in fame.items()}
 
 
-def load_views() -> dict[str, int]:
-    return json.loads(CACHE.read_text(encoding="utf-8"))
+def load_views(path: Path = CACHE) -> dict[str, int]:
+    """Every country's views. A gap would freeze a famous country as obscure."""
+    views = json.loads(path.read_text(encoding="utf-8"))
+    if missing := sorted(set(load_roster()) - set(views)):
+        raise ValueError(f"no pageviews for {len(missing)} countries ({', '.join(missing)}); "
+                         "run python -m pipeline.fame")
+    return views
 
 
 def _get(url: str) -> dict:
@@ -56,7 +62,7 @@ def _get(url: str) -> dict:
 def fetch_views() -> dict[str, int]:
     """Download what is missing from the cache. Safe to stop and re-run."""
     CACHE.parent.mkdir(parents=True, exist_ok=True)
-    views = load_views() if CACHE.exists() else {}
+    views = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     for iso in load_roster():
         if iso in views:
             continue

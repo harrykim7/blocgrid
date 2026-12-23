@@ -1,6 +1,8 @@
+import json
+
 import pytest
 
-from pipeline.fame import cell_prior, wiki_title
+from pipeline.fame import cell_prior, load_views, wiki_title
 from pipeline.roster import load_roster
 
 
@@ -37,3 +39,14 @@ def test_titles_are_articles_not_redirects():
     assert wiki_title("BS") == "The Bahamas"
     assert wiki_title("CZ") == "Czech Republic"
     assert wiki_title("GM") == "The Gambia"
+
+
+def test_a_half_finished_download_is_refused(tmp_path):
+    path = tmp_path / "views.json"
+    views = {iso: 100 for iso in load_roster()}
+    path.write_text(json.dumps(views))
+    assert load_views(path) == views
+    del views["FR"]
+    path.write_text(json.dumps(views))
+    with pytest.raises(ValueError, match="1 countries.*FR"):
+        load_views(path)

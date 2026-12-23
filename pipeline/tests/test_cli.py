@@ -57,3 +57,20 @@ def test_approve(boards_file, capsys):
     assert [b["approved"] for b in json.loads(boards_file.read_text())] == [False, True, False]
     assert main(["approve", "99"], boards=boards_file) == 1
     assert "no board 99" in capsys.readouterr().err
+
+
+def test_full_preview_can_referee_a_paper_game(boards_file, capsys):
+    boards = json.loads(boards_file.read_text())
+    boards[0]["cells"][0]["contested"] = {"XK": {"note": "Disputed because of X.", "prior": 0.1}}
+    boards[0]["cells"][0]["unknown"] = ["VA"]
+    boards_file.write_text(json.dumps(boards))
+    assert main(["preview", "--days", "1", "--full"], boards=boards_file) == 0
+    out = capsys.readouterr().out
+    names = {i: c.name for i, c in load_roster().items()}
+    for r in range(3):
+        for c in range(3):
+            assert f"{boards[0]['rows'][r]['label']} × {boards[0]['cols'][c]['label']}" in out
+    for cell in boards[0]["cells"]:
+        assert ", ".join(sorted(names[i] for i in cell["yes"])) in out
+    assert "Contested: Kosovo (Disputed because of X.)" in out
+    assert "No data: Vatican City" in out

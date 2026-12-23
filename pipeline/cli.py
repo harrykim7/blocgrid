@@ -27,8 +27,8 @@ def check(today: date) -> int:
     return 0
 
 
-def preview(days: int, blank: bool, path: Path) -> int:
-    """Print the first boards with answers, or blank ones to play on paper."""
+def preview(days: int, blank: bool, full: bool, path: Path) -> int:
+    """Print the first boards: with example answers, blank to play, or in full to referee."""
     name = {i: c.name for i, c in load_roster().items()}
     for b in read_boards(path)[:days]:
         status = "approved" if b["approved"] else "draft"
@@ -49,6 +49,17 @@ def preview(days: int, blank: bool, path: Path) -> int:
             print()
             for c in b["rows"] + b["cols"]:
                 print(f"- **{c['label']}:** {c['rule']}")
+        if full:
+            print()
+            for n, cell in enumerate(b["cells"]):
+                row, col = b["rows"][n // 3], b["cols"][n % 3]
+                text = ", ".join(sorted(name[i] for i in cell["yes"]))
+                if cell["contested"]:
+                    text += ". Contested: " + "; ".join(
+                        f"{name[i]} ({c['note']})" for i, c in cell["contested"].items())
+                if cell["unknown"]:
+                    text += ". No data: " + ", ".join(name[i] for i in cell["unknown"])
+                print(f"- **{row['label']} × {col['label']}:** {text}")
     return 0
 
 
@@ -63,7 +74,9 @@ def main(argv: list[str] | None = None, today: date | None = None,
     p.add_argument("--seed", type=int, default=1)
     p = sub.add_parser("preview", help="print boards with answer counts and examples")
     p.add_argument("--days", type=int, default=14)
-    p.add_argument("--blank", action="store_true", help="leave the answers out")
+    how = p.add_mutually_exclusive_group()
+    how.add_argument("--blank", action="store_true", help="leave the answers out")
+    how.add_argument("--full", action="store_true", help="list every answer")
     p = sub.add_parser("approve", help="mark a board ready to ship")
     p.add_argument("id", type=int)
     args = parser.parse_args(argv)
@@ -73,7 +86,7 @@ def main(argv: list[str] | None = None, today: date | None = None,
         print(f"added {len(new)} boards to {boards}")
         return 0
     if args.command == "preview":
-        return preview(args.days, args.blank, boards)
+        return preview(args.days, args.blank, args.full, boards)
     if args.command == "approve":
         try:
             approve(args.id, boards)
