@@ -1,0 +1,76 @@
+id: unsc-never
+label: Never on the Security Council
+family: un
+headline: false
+rule: A UN member that has not yet served a term. Service by a predecessor state does not count.
+source:
+  name: UN Security Council
+  url: https://main.un.org/securitycouncil/en/content/countries-elected-members
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+notes: Saudi Arabia won a seat in 2013 and declined it, so it has never served.
+members:
+  - {iso: AD}
+  - {iso: AF}
+  - {iso: AG}
+  - {iso: AM}
+  - {iso: BB}
+  - {iso: BN}
+  - {iso: BS}
+  - {iso: BT}
+  - {iso: BZ}
+  - {iso: CF}
+  - {iso: CY}
+  - {iso: DM}
+  - {iso: ER}
+  - {iso: FJ}
+  - {iso: FM}
+  - {iso: GD}
+  - {iso: GE}
+  - {iso: HT}
+  - {iso: IL}
+  - {iso: IS}
+  - {iso: KG, to: 2027-01-01}
+  - {iso: KH}
+  - {iso: KI}
+  - {iso: KM}
+  - {iso: KN}
+  - {iso: KP}
+  - {iso: LA}
+  - {iso: LC}
+  - {iso: LI}
+  - {iso: LS}
+  - {iso: MC}
+  - {iso: MD}
+  - {iso: ME}
+  - {iso: MH}
+  - {iso: MK}
+  - {iso: MM}
+  - {iso: MN}
+  - {iso: MV}
+  - {iso: MW}
+  - {iso: NR}
+  - {iso: PG}
+  - {iso: PW}
+  - {iso: SA}
+  - {iso: SB}
+  - {iso: SC}
+  - {iso: SM}
+  - {iso: SR}
+  - {iso: SS}
+  - {iso: ST}
+  - {iso: SV}
+  - {iso: SZ}
+  - {iso: TJ}
+  - {iso: TL}
+  - {iso: TM}
+  - {iso: TO}
+  - {iso: TV}
+  - {iso: UZ}
+  - {iso: VU}
+  - {iso: WS}
+contested:
+- iso: RS
+  note: Yugoslavia served four terms, but Serbia has never served as a separate state.
+unknown: []

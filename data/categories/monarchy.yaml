@@ -1,0 +1,14 @@
+id: monarchy
+label: Monarchy
+family: regime
+headline: false
+rule: Its head of state is a monarch, including the 15 countries that share King Charles III.
+source:
+  name: Wikipedia, List of current monarchies
+  url: https://en.wikipedia.org/wiki/List_of_current_monarchies
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AD, AE, AG, AU, BE, BH, BN, BS, BT, BZ, CA, DK, ES, GB, GD, JM, JO, JP, KH, KN, KW, LC, LI, LS, LU, MA, MC, MY, NL, NO, NZ, OM, PG, QA, SA, SB, SE, SZ, TH, TO, TV, VA, VC]
+contested: []
+unknown: []

@@ -1,0 +1,14 @@
+id: asean
+label: ASEAN member
+family: bloc
+headline: true
+rule: Member state of the Association of Southeast Asian Nations.
+source:
+  name: ASEAN
+  url: https://asean.org/member-states/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [BN, ID, KH, LA, MM, MY, PH, SG, TH, TL, VN]
+contested: []
+unknown: []

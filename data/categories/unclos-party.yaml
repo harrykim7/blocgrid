@@ -6,6 +6,7 @@ rule: "Bound by the 1982 UN Convention on the Law of the Sea."
 source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en&Temp=mtdsg3", licence: "Facts from an official list", accessed: 2026-12-23}
 review_by: 2027-06-30
 notes: "Base list for unclos-nonparty; not a launch category."
+playable: false
 members:
   - {iso: AG, from: 1994-11-16}
   - {iso: AL, from: 2003-07-23}

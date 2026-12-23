@@ -1,0 +1,35 @@
+id: eurozone
+label: Eurozone member
+family: bloc
+headline: false
+rule: EU state whose currency is the euro. Countries that use it without being in the EU do not count.
+source:
+  name: European Union
+  url: https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members:
+  - {iso: AT}
+  - {iso: BE}
+  - {iso: BG, from: 2026-01-01}
+  - {iso: CY}
+  - {iso: DE}
+  - {iso: EE}
+  - {iso: ES}
+  - {iso: FI}
+  - {iso: FR}
+  - {iso: GR}
+  - {iso: HR}
+  - {iso: IE}
+  - {iso: IT}
+  - {iso: LT}
+  - {iso: LU}
+  - {iso: LV}
+  - {iso: MT}
+  - {iso: NL}
+  - {iso: PT}
+  - {iso: SI}
+  - {iso: SK}
+contested: []
+unknown: []

@@ -1,0 +1,34 @@
+id: unsc-now
+label: On the Security Council this year
+family: un
+headline: true
+rule: One of the five permanent members, or serving an elected two-year term on the day of the board.
+source:
+  name: UN Security Council
+  url: https://main.un.org/securitycouncil/en/content/countries-elected-members
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members:
+  - {iso: AT, from: 2027-01-01, to: 2029-01-01}
+  - {iso: BH, from: 2026-01-01, to: 2028-01-01}
+  - {iso: CD, from: 2026-01-01, to: 2028-01-01}
+  - {iso: CN}
+  - {iso: CO, from: 2026-01-01, to: 2028-01-01}
+  - {iso: DK, from: 2025-01-01, to: 2027-01-01}
+  - {iso: FR}
+  - {iso: GB}
+  - {iso: GR, from: 2025-01-01, to: 2027-01-01}
+  - {iso: KG, from: 2027-01-01, to: 2029-01-01}
+  - {iso: LR, from: 2026-01-01, to: 2028-01-01}
+  - {iso: LV, from: 2026-01-01, to: 2028-01-01}
+  - {iso: PA, from: 2025-01-01, to: 2027-01-01}
+  - {iso: PK, from: 2025-01-01, to: 2027-01-01}
+  - {iso: PT, from: 2027-01-01, to: 2029-01-01}
+  - {iso: RU}
+  - {iso: SO, from: 2025-01-01, to: 2027-01-01}
+  - {iso: TT, from: 2027-01-01, to: 2029-01-01}
+  - {iso: US}
+  - {iso: ZW, from: 2027-01-01, to: 2029-01-01}
+contested: []
+unknown: []

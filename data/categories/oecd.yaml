@@ -1,0 +1,14 @@
+id: oecd
+label: OECD member
+family: bloc
+headline: false
+rule: Member country of the OECD. Accession candidates and key partners do not count.
+source:
+  name: OECD
+  url: https://www.oecd.org/en/about/members-partners.html
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AT, AU, BE, CA, CH, CL, CO, CR, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HU, IE, IL, IS, IT, JP, KR, LT, LU, LV, MX, NL, NO, NZ, PL, PT, SE, SI, SK, TR, US]
+contested: []
+unknown: []

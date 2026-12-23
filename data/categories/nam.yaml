@@ -1,0 +1,15 @@
+id: nam
+label: Non-Aligned Movement member
+family: history
+headline: false
+rule: Full member of the Non-Aligned Movement. Observers do not count.
+source:
+  name: Wikipedia, Non-Aligned Movement
+  url: https://en.wikipedia.org/wiki/Non-Aligned_Movement
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: The chair's own member page (nam.go.ug) refuses access.
+members: [AE, AF, AG, AO, AZ, BB, BD, BF, BH, BI, BJ, BN, BO, BS, BT, BW, BY, BZ, CD, CF, CG, CI, CM, CO, CU, CV, DJ, DM, DO, DZ, EC, EG, ER, ET, FJ, GA, GD, GH, GM, GN, GQ, GT, GW, GY, HN, HT, ID, IN, IQ, IR, JM, JO, KE, KH, KM, KN, KP, KW, LA, LB, LC, LK, LR, LS, LY, MA, MG, ML, MM, MN, MR, MU, MV, MW, MY, MZ, NA, NE, NG, NI, NP, OM, PA, PE, PG, PH, PK, PS, QA, RW, SA, SC, SD, SG, SL, SN, SO, SR, SS, ST, SY, SZ, TD, TG, TH, TL, TM, TN, TT, TZ, UG, UZ, VC, VE, VN, VU, YE, ZA, ZM, ZW]
+contested: []
+unknown: []

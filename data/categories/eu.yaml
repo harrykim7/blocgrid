@@ -1,0 +1,14 @@
+id: eu
+label: EU member
+family: bloc
+headline: true
+rule: Member state of the European Union. Candidates do not count.
+source:
+  name: European Union
+  url: https://european-union.europa.eu/principles-countries-history/eu-countries_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IE, IT, LT, LU, LV, MT, NL, PL, PT, RO, SE, SI, SK]
+contested: []
+unknown: []

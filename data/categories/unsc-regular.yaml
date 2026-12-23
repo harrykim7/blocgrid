@@ -1,0 +1,14 @@
+id: unsc-regular
+label: 'Security Council: permanent, or elected 5+ times'
+family: un
+headline: false
+rule: A permanent member, or a country the UN lists with five or more elected terms, including current ones.
+source:
+  name: UN Security Council
+  url: https://main.un.org/securitycouncil/en/content/countries-elected-members
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [AR, AU, BE, BR, CA, CL, CN, CO, DE, DK, EG, ES, FR, GB, IN, IT, JP, MX, NG, NL, NO, PA, PE, PK, PL, RU, US, VE]
+contested: []
+unknown: []

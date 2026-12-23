@@ -13,7 +13,8 @@ CATEGORY_DIR = ROOT / "data/categories"
 FAMILIES = {"bloc", "law", "un", "security", "regime", "diplomacy", "history",
             "economy", "geography"}
 REQUIRED = {"id", "label", "family", "rule", "source", "review_by"}
-OPTIONAL = {"headline", "members", "contested", "unknown", "complement_of", "notes"}
+OPTIONAL = {"headline", "members", "contested", "unknown", "complement_of", "notes",
+            "playable"}
 State = Literal["yes", "no", "contested", "unknown"]
 
 
@@ -46,6 +47,7 @@ class Category:
     unknown: frozenset[str]
     complement_of: str | None = None
     notes: str = ""
+    playable: bool = True  # False for lists that only feed a complement
 
 
 class _Loader(yaml.SafeLoader):
@@ -110,7 +112,7 @@ def load_category(path: Path) -> Category:
     common = dict(id=raw["id"], label=raw["label"], family=raw["family"],
                   headline=raw.get("headline", False), rule=raw["rule"],
                   source=source, review_by=raw["review_by"],
-                  notes=raw.get("notes", ""))
+                  notes=raw.get("notes", ""), playable=raw.get("playable", True))
     if base_id := raw.get("complement_of"):
         if any(k in raw for k in ("members", "contested", "unknown")):
             fail("a complement takes its countries from the base category")

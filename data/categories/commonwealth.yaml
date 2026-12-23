@@ -1,0 +1,14 @@
+id: commonwealth
+label: Commonwealth member
+family: bloc
+headline: true
+rule: Member of the Commonwealth of Nations.
+source:
+  name: The Commonwealth
+  url: https://thecommonwealth.org/our-member-countries
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AG, AU, BB, BD, BN, BS, BW, BZ, CA, CM, CY, DM, FJ, GA, GB, GD, GH, GM, GY, IN, JM, KE, KI, KN, LC, LK, LS, MT, MU, MV, MW, MY, MZ, NA, NG, NR, NZ, PG, PK, RW, SB, SC, SG, SL, SZ, TG, TO, TT, TV, TZ, UG, VC, VU, WS, ZA, ZM]
+contested: []
+unknown: []

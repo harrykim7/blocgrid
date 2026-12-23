@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: electoral-autocracy
+label: Electoral autocracy
+family: regime
+headline: false
+rule: 'V-Dem classed it as an electoral autocracy: elections are held but are not free or fair in 2025.'
+source:
+  name: V-Dem v16, Regimes of the World, via Our World in Data
+  url: https://ourworldindata.org/grapher/political-regime
+  licence: CC BY-SA 4.0
+  accessed: 2026-12-23
+review_by: 2027-04-30
+members: [AL, AO, AZ, BA, BI, BJ, CD, CF, CG, CI, CM, DJ, DZ, EG, ET, GA, GE, GQ, HU, ID, IN, IQ, IR, KG, KH, KM, KZ, LB, MR, MX, MZ, NI, PG, PH, PK, RS, RU, RW, SG, SL, SV, TD, TG, TH, TJ, TN, TR, TZ, UA, UG, UZ, VE, ZM, ZW]
+contested: []
+unknown: [AD, AG, BN, BS, BZ, DM, FM, GD, KI, KN, LC, LI, MC, MH, NR, PS, PW, SM, TO, TV, VA, VC, WS]

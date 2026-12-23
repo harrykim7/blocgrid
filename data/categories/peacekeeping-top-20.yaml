@@ -1,0 +1,15 @@
+id: peacekeeping-top-20
+label: Top 20 UN peacekeeping contributor
+family: un
+headline: false
+rule: Among the 20 countries with the most uniformed personnel in UN operations on 31 October 2026.
+source:
+  name: UN Peacekeeping
+  url: https://peacekeeping.un.org/en/document-library/contributions-by-country-ranking-october-2026
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+notes: Zambia was 20th with 639; France was 21st with 624.
+members: [BD, CM, CN, EG, ES, ET, GH, ID, IN, IT, MA, MW, NP, PK, RW, SN, TN, TZ, UY, ZM]
+contested: []
+unknown: []

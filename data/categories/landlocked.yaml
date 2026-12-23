@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: landlocked
+label: Landlocked
+family: geography
+headline: false
+rule: Has no coast on the open sea.
+source:
+  name: world-countries 5.1.0
+  licence: ODbL 1.0
+  url: https://github.com/mledoze/countries
+  accessed: 2026-12-23
+review_by: 2028-01-31
+members: [AD, AF, AM, AT, AZ, BF, BI, BO, BT, BW, BY, CF, CH, CZ, ET, HU, KG, KZ, LA, LI, LS, LU, MD, MK, ML, MN, MW, NE, NP, PY, RS, RW, SK, SM, SS, SZ, TD, TJ, TM, UG, UZ, VA, XK, ZM, ZW]
+contested: []
+unknown: []

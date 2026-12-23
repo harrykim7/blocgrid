@@ -69,7 +69,8 @@ def load_roster() -> dict[str, Country]:
         neighbours = sorted(iso2[b] for b in r["borders"]
                             if b in iso2 and iso2[b] not in dropped)
         iso3 = "XKX" if code == "XK" else r["cca3"]
-        roster[code] = Country(code, iso3, name, aliases, r["region"],
+        roster[code] = Country(code, iso3, name, aliases,
+                               over["regions"].get(code, r["region"]),
                                r["landlocked"], neighbours)
     return roster
 

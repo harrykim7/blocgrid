@@ -1,0 +1,14 @@
+id: recognises-taiwan
+label: Recognises Taiwan (ROC)
+family: diplomacy
+headline: true
+rule: Has formal diplomatic relations with the Republic of China (Taiwan).
+source:
+  name: Taiwan Ministry of Foreign Affairs
+  url: https://en.mofa.gov.tw/AlliesIndex.aspx?n=1294&sms=1007
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-03-31
+members: [BZ, GT, HT, KN, LC, MH, PW, PY, SZ, TV, VA, VC]
+contested: []
+unknown: []

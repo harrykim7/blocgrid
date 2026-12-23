@@ -1,0 +1,19 @@
+id: g20
+label: G20 member
+family: bloc
+headline: true
+rule: A country that is a member in its own right. The EU, the African Union and guests do not count.
+source:
+  name: G20 Miami 2026
+  url: https://g20.org/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-01-31
+notes: 'https://en.wikipedia.org/wiki/2026_G20_Miami_summit ; https://www.engineeringnews.co.za/article/poland-to-join-us-hosted-g20-summit-as-south-africa-is-shunned-2025-12-04 . The UK holds the 2027 presidency: re-check in January.'
+members: [AR, AU, BR, CA, CN, DE, FR, GB, ID, IN, IT, JP, KR, MX, RU, SA, TR, US]
+contested:
+- iso: PL
+  note: The US listed Poland among the 2026 participants, but other members never agreed to admit it.
+- iso: ZA
+  note: The US left South Africa out of the 2026 G20, but it says it is still a member.
+unknown: []

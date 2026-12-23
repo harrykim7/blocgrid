@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: borders-russia-china
+label: Borders Russia or China
+family: geography
+headline: false
+rule: Shares a land border with Russia, China or both. Kaliningrad counts.
+source:
+  name: world-countries 5.1.0
+  licence: ODbL 1.0
+  url: https://github.com/mledoze/countries
+  accessed: 2026-12-23
+review_by: 2028-01-31
+members: [AF, AZ, BT, BY, CN, EE, FI, GE, IN, KG, KP, KZ, LA, LT, LV, MM, MN, NO, NP, PK, PL, RU, TJ, UA, VN]
+contested: []
+unknown: []

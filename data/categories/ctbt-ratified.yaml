@@ -6,6 +6,7 @@ rule: "Has ratified the 1996 Comprehensive Nuclear-Test-Ban Treaty."
 source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-4&chapter=26&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
 review_by: 2027-06-30
 notes: "Base list for ctbt-not-ratified; not a launch category."
+playable: false
 members:
   - {iso: AD, from: 2006-07-12}
   - {iso: AE, from: 2000-09-18}

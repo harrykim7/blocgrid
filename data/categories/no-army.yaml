@@ -1,0 +1,16 @@
+id: no-army
+label: No standing army
+family: security
+headline: false
+rule: Has no standing army. Police, coast guards and small paramilitary units do not count as one.
+source:
+  name: Wikipedia, List of sovereign states without armed forces
+  url: https://en.wikipedia.org/wiki/List_of_sovereign_states_without_armed_forces
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AD, CR, DM, FM, GD, IS, KI, LC, LI, MH, MU, NR, PA, PW, SB, TV, VA, VC, VU, WS]
+contested:
+- iso: MC
+  note: Monaco has two small military units but leaves its defence to France.
+unknown: []

@@ -1,0 +1,14 @@
+id: sco
+label: SCO member
+family: bloc
+headline: true
+rule: Full member of the Shanghai Cooperation Organisation. Observers and dialogue partners do not count.
+source:
+  name: SCO Secretariat
+  url: https://eng.sectsco.org/20170109/192193.html
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-09-30
+members: [BY, CN, IN, IR, KG, KZ, PK, RU, TJ, UZ]
+contested: []
+unknown: []

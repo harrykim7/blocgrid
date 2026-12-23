@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: five-neighbours
+label: 5+ land neighbours
+family: geography
+headline: false
+rule: Shares a land border with five or more of the 197 countries. Borders of overseas territories do not count.
+source:
+  name: world-countries 5.1.0
+  licence: ODbL 1.0
+  url: https://github.com/mledoze/countries
+  accessed: 2026-12-23
+review_by: 2028-01-31
+members: [AF, AR, AT, AZ, BF, BG, BO, BR, BY, CD, CF, CG, CH, CI, CM, CN, CO, DE, DZ, ET, FR, GN, HR, HU, IL, IN, IQ, IR, IT, JO, KE, KZ, LA, LY, ME, MK, ML, MM, MZ, NE, PE, PL, RO, RS, RU, SA, SD, SK, SN, SS, SY, TD, TR, TZ, UA, UG, UZ, ZA, ZM]
+contested: []
+unknown: []

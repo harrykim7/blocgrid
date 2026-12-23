@@ -6,6 +6,7 @@ rule: "Bound by the 1997 Ottawa Convention on anti-personnel mines today."
 source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
 review_by: 2027-03-31
 notes: "Base list for mine-ban-nonparty; not a launch category. The UN counts 162 parties, two of which (Cook Islands, Niue) are outside the roster. Ukraine's suspension: C.N.385.2025.TREATIES-XXVI.5."
+playable: false
 members:
   - {iso: AD, from: 1999-03-01}
   - {iso: AF, from: 2003-03-01}

@@ -1,0 +1,14 @@
+id: former-soviet
+label: Former Soviet republic
+family: history
+headline: true
+rule: Was one of the 15 union republics of the USSR, by its own choice or not.
+source:
+  name: Wikipedia, Republics of the Soviet Union
+  url: https://en.wikipedia.org/wiki/Republics_of_the_Soviet_Union
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2028-12-31
+members: [AM, AZ, BY, EE, GE, KG, KZ, LT, LV, MD, RU, TJ, TM, UA, UZ]
+contested: []
+unknown: []

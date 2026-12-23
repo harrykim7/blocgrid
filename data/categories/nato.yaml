@@ -1,0 +1,14 @@
+id: nato
+label: NATO member
+family: bloc
+headline: true
+rule: Party to the North Atlantic Treaty.
+source:
+  name: NATO
+  url: https://www.nato.int/en/about-us/organization/nato-member-countries
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AL, BE, BG, CA, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IS, IT, LT, LU, LV, ME, MK, NL, NO, PL, PT, RO, SE, SI, SK, TR, US]
+contested: []
+unknown: []

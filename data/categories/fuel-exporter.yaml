@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: fuel-exporter
+label: Fuels over half of goods exports
+family: economy
+headline: false
+rule: Fuels made up more than 50% of goods exports in the latest year reported since 2021.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AE, AO, AZ, BN, CG, CM, CY, DZ, GA, GY, IQ, IR, KW, KZ, MN, MZ, NE, NG, NO, OM, QA, SA, TL, WS]
+contested: []
+unknown: [AF, BD, BY, ER, FM, GN, GQ, GW, HT, KN, KP, LC, LI, LY, MC, MH, NR, PW, RS, SB, SD, SL, SM, SO, SS, SY, TD, TM, TV, TW, VA, VE, VU, XK]

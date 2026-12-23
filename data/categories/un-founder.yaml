@@ -1,0 +1,17 @@
+id: un-founder
+label: Founding UN member
+family: history
+headline: false
+rule: One of the 51 original members of the UN in 1945, or the same state under a newer name.
+source:
+  name: United Nations
+  url: https://www.un.org/en/about-us/growth-in-un-membership
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2028-12-31
+notes: Czechoslovakia and Yugoslavia were founders and no longer exist. Their successors joined as new members, so they do not count.
+members: [AR, AU, BE, BO, BR, BY, CA, CL, CN, CO, CR, CU, DK, DO, EC, EG, ET, FR, GB, GR, GT, HN, HT, IN, IQ, IR, LB, LR, LU, MX, NI, NL, NO, NZ, PA, PE, PH, PL, PY, RU, SA, SV, SY, TR, UA, US, UY, VE, ZA]
+contested:
+- iso: TW
+  note: The Republic of China signed in 1945 and held China's seat until 1971.
+unknown: []

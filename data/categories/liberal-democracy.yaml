@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: liberal-democracy
+label: Liberal democracy
+family: regime
+headline: false
+rule: V-Dem classed it as a liberal democracy in 2025.
+source:
+  name: V-Dem v16, Regimes of the World, via Our World in Data
+  url: https://ourworldindata.org/grapher/political-regime
+  licence: CC BY-SA 4.0
+  accessed: 2026-12-23
+review_by: 2027-04-30
+members: [AT, AU, BB, BE, CH, CL, CR, CY, CZ, DE, DK, EE, ES, FI, FR, IE, IS, IT, JP, KR, LT, LU, LV, NL, NO, NZ, SC, SE, TT, TW, UY]
+contested: []
+unknown: [AD, AG, BN, BS, BZ, DM, FM, GD, KI, KN, LC, LI, MC, MH, NR, PS, PW, SM, TO, TV, VA, VC, WS]

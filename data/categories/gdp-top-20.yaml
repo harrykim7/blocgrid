@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: gdp-top-20
+label: Top 20 GDP
+family: economy
+headline: false
+rule: Among the 20 largest economies in 2025, by GDP in current US dollars.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AU, BR, CA, CH, CN, DE, ES, FR, GB, ID, IN, IT, JP, KR, MX, NL, RU, SA, TR, US]
+contested: []
+unknown: [AF, CU, ER, KP, LI, SM, SS, SY, TW, VA, YE]

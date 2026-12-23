@@ -1,0 +1,14 @@
+id: nuclear-armed
+label: Nuclear-armed
+family: security
+headline: true
+rule: Has its own nuclear weapons. Hosting another country's weapons does not count.
+source:
+  name: Federation of American Scientists
+  url: https://fas.org/initiative/status-world-nuclear-forces/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [CN, FR, GB, IL, IN, KP, PK, RU, US]
+contested: []
+unknown: []

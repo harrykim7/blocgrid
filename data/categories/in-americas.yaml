@@ -1,0 +1,16 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: in-americas
+label: In the Americas
+family: geography
+headline: false
+rule: In the Americas in the UN's standard regions (M49).
+source:
+  name: UN M49
+  url: https://unstats.un.org/unsd/methodology/m49/overview/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2028-01-31
+notes: 'M49 leaves out Kosovo and Taiwan; they follow world-countries. Straddling countries: https://en.wikipedia.org/wiki/Boundaries_between_the_continents'
+members: [AG, AR, BB, BO, BR, BS, BZ, CA, CL, CO, CR, CU, DM, DO, EC, GD, GT, GY, HN, HT, JM, KN, LC, MX, NI, PA, PE, PY, SR, SV, TT, US, UY, VC, VE]
+contested: []
+unknown: []

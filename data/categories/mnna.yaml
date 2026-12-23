@@ -1,0 +1,16 @@
+id: mnna
+label: Major non-NATO ally of the US
+family: security
+headline: true
+rule: Designated a major non-NATO ally under US law.
+source:
+  name: US State Department
+  url: https://www.state.gov/major-non-nato-ally-status/
+  licence: US government work, public domain
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [AR, AU, BH, BR, CO, EG, IL, JO, JP, KE, KR, KW, MA, NZ, PE, PH, PK, QA, SA, TH, TN]
+contested:
+- iso: TW
+  note: US law treats Taiwan as a major non-NATO ally without formally naming it one.
+unknown: []

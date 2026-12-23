@@ -1,0 +1,16 @@
+id: palestine-not-recognised
+label: Does not recognise Palestine
+family: diplomacy
+headline: false
+rule: Has not recognised the State of Palestine.
+source:
+  name: Wikipedia, International recognition of Palestine
+  url: https://en.wikipedia.org/wiki/International_recognition_of_Palestine
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-03-31
+members: [AT, CH, CM, DE, DK, EE, ER, FI, FJ, FM, GR, HR, IL, IT, JP, KI, KR, LI, LT, LV, MD, MH, MK, MM, NL, NR, NZ, PA, PW, SB, SG, TO, TV, TW, US, WS, XK]
+contested:
+- iso: BE
+  note: Belgium announced recognition in September 2025 but tied it to conditions that have not been met.
+unknown: []

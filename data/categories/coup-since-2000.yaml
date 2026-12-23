@@ -1,0 +1,17 @@
+id: coup-since-2000
+label: Successful coup since 2000
+family: regime
+headline: true
+rule: 'Powell and Thyne record at least one successful coup from 2000 on: an illegal seizure of power from within the state that lasted seven days or more.'
+source:
+  name: Powell & Thyne, version of 29 August 2026
+  url: https://jonathanmpowell.com/coups/
+  licence: No licence stated; free public download, cite Powell & Thyne (2011)
+  accessed: 2026-12-23
+review_by: 2027-02-28
+notes: The authors say large revisions are coming.
+members: [BD, BF, CF, EG, FJ, GA, GN, GW, HN, MG, ML, MM, MR, MV, NE, SD, ST, TD, TG, TH, ZW]
+contested:
+- iso: UA
+  note: The dataset counts the 2014 removal of President Yanukovych. Ukraine's parliament voted him out, and Kyiv rejects the word coup.
+unknown: []

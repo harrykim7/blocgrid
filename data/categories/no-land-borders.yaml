@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: no-land-borders
+label: No land borders
+family: geography
+headline: false
+rule: Shares no land border with any of the 197 countries.
+source:
+  name: world-countries 5.1.0
+  licence: ODbL 1.0
+  url: https://github.com/mledoze/countries
+  accessed: 2026-12-23
+review_by: 2028-01-31
+members: [AG, AU, BB, BH, BS, CU, CV, CY, DM, FJ, FM, GD, IS, JM, JP, KI, KM, KN, LC, LK, MG, MH, MT, MU, MV, NR, NZ, PH, PW, SB, SC, SG, ST, TO, TT, TV, TW, VC, VU, WS]
+contested: []
+unknown: []

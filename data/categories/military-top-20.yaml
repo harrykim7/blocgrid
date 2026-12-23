@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: military-top-20
+label: Top 20 military spender
+family: security
+headline: false
+rule: Among the 20 largest military budgets in 2025, in constant US dollars, of countries SIPRI has a figure for.
+source:
+  name: SIPRI Military Expenditure Database, via Our World in Data
+  licence: 'SIPRI terms: free for non-commercial use with credit'
+  url: https://ourworldindata.org/grapher/military-spending-sipri
+  accessed: 2026-12-23
+review_by: 2027-05-31
+members: [AU, CA, CN, DE, DZ, ES, FR, GB, IL, IN, IT, JP, KR, NL, PL, RU, SA, TR, UA, US]
+contested: []
+unknown: [AD, AE, AF, AG, BB, BN, BS, BT, CU, DJ, DM, ER, FM, GD, KI, KM, KN, KP, LA, LC, LI, LY, MC, MH, MM, MV, NR, PS, PW, QA, SB, SD, SM, SR, ST, SY, TM, TO, TV, UZ, VA, VC, VE, VU, WS, YE]

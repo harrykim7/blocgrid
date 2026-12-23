@@ -1,0 +1,37 @@
+id: former-british
+label: Former British rule
+family: history
+headline: false
+rule: Britain was its main colonial ruler or the power it became independent from.
+source:
+  name: Issue Correlates of War Colonial History 1.1, checked against Wikipedia
+  url: https://www.paulhensel.org/icowcol.html
+  licence: No licence stated; free academic download, cite Hensel (2018)
+  accessed: 2026-12-23
+review_by: 2028-12-31
+notes: 'Second source: https://en.wikipedia.org/wiki/List_of_countries_that_have_gained_independence_from_the_United_Kingdom . In both lists = yes; in only one = contested.'
+members: [AE, AF, AG, AU, BB, BH, BN, BS, BW, BZ, CA, CY, DM, FJ, GD, GH, GM, GY, IE, IL, IN, IQ, JM, JO, KE, KI, KN, KW, LC, LK, LS, LY, MM, MT, MU, MV, MW, MY, NG, NZ, PK, QA, SB, SC, SD, SG, SL, SZ, TO, TT, TV, TZ, UG, US, VC, VU, YE, ZA, ZM, ZW]
+contested:
+- iso: BD
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: BT
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: CM
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: EG
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: NA
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: NR
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: OM
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: PG
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: PS
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: SO
+  note: Sources differ on whether Britain was its main colonial ruler.
+- iso: SS
+  note: Sources differ on whether Britain was its main colonial ruler.
+unknown: []

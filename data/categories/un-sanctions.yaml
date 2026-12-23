@@ -1,0 +1,17 @@
+id: un-sanctions
+label: Under a UN sanctions regime
+family: diplomacy
+headline: false
+rule: A Security Council sanctions committee deals with the country or with an armed group in it.
+source:
+  name: UN Security Council
+  url: https://main.un.org/securitycouncil/en/sanctions/information
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+notes: 'Iran: https://www.aljazeera.com/news/2026/9/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions . The ISIL and Al-Qaida regime is not tied to one country. Lebanon: 1636 committee. Afghanistan: 1988 committee (Taliban).'
+members: [AF, CD, CF, GW, HT, IQ, KP, LB, LY, SD, SO, SS, YE]
+contested:
+- iso: IR
+  note: UN sanctions were restored in September 2025. Russia, China and Iran say that was invalid.
+unknown: []

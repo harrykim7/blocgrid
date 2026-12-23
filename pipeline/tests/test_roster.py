@@ -54,3 +54,8 @@ def test_written_file_matches_roster(tmp_path):
     assert len(data) == 197
     assert set(data[0]) == {"iso2", "iso3", "name", "aliases", "region",
                             "landlocked", "neighbours"}
+
+
+def test_regions_follow_un_m49():
+    r = load_roster()
+    assert (r["CY"].region, r["TR"].region, r["RU"].region) == ("Asia", "Asia", "Europe")

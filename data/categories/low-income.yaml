@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: low-income
+label: Low-income country
+family: economy
+headline: false
+rule: In the World Bank's low-income group in its current classification.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://datahelpdesk.worldbank.org/knowledgebase/articles/906519
+  accessed: 2026-12-23
+review_by: 2027-07-15
+members: [AF, BF, BI, CD, CF, ER, ET, GM, GW, KP, LR, MG, ML, MW, MZ, NE, RW, SD, SL, SO, SS, SY, TD, UG, YE]
+contested: []
+unknown: [TW, VA]

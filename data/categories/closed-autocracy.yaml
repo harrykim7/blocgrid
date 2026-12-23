@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: closed-autocracy
+label: Closed autocracy
+family: regime
+headline: false
+rule: 'V-Dem classed it as a closed autocracy: no multi-party election for the executive or the legislature in 2025.'
+source:
+  name: V-Dem v16, Regimes of the World, via Our World in Data
+  url: https://ourworldindata.org/grapher/political-regime
+  licence: CC BY-SA 4.0
+  accessed: 2026-12-23
+review_by: 2027-04-30
+members: [AE, AF, BD, BF, BH, BY, CN, CU, ER, GN, GW, HT, JO, KP, KW, LA, LY, MA, MG, ML, MM, NE, OM, QA, SA, SD, SO, SS, SY, SZ, TM, VN, YE]
+contested: []
+unknown: [AD, AG, BN, BS, BZ, DM, FM, GD, KI, KN, LC, LI, MC, MH, NR, PS, PW, SM, TO, TV, VA, VC, WS]

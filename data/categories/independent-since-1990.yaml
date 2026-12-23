@@ -1,0 +1,23 @@
+id: independent-since-1990
+label: Independent since 1990
+family: history
+headline: false
+rule: Became independent in 1990 or later. Russia and Serbia, as successor states, do not count.
+source:
+  name: Issue Correlates of War Colonial History 1.1, checked against Wikipedia
+  url: https://www.paulhensel.org/icowcol.html
+  licence: No licence stated; free academic download, cite Hensel (2018)
+  accessed: 2026-12-23
+review_by: 2028-12-31
+notes: 'Second source: https://en.wikipedia.org/wiki/List_of_national_independence_days'
+members: [AM, AZ, BA, BY, CZ, ER, GE, HR, KG, KZ, MD, ME, MK, NA, PW, SI, SK, SS, TJ, TL, TM, UA, UZ, XK]
+contested:
+- iso: EE
+  note: Estonia regained the independence it had before 1940. Whether that counts as new independence is disputed.
+- iso: LT
+  note: Lithuania regained the independence it had before 1940. Whether that counts as new independence is disputed.
+- iso: LV
+  note: Latvia regained the independence it had before 1940. Whether that counts as new independence is disputed.
+- iso: YE
+  note: Yemen dates from the union of North and South in 1990. Both were already independent.
+unknown: []

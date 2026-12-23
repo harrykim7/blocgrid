@@ -1,0 +1,19 @@
+id: former-french
+label: Former French rule
+family: history
+headline: false
+rule: France was its main colonial ruler or the power it became independent from.
+source:
+  name: Issue Correlates of War Colonial History 1.1, checked against Wikipedia
+  url: https://www.paulhensel.org/icowcol.html
+  licence: No licence stated; free academic download, cite Hensel (2018)
+  accessed: 2026-12-23
+review_by: 2028-12-31
+notes: 'Second source: https://en.wikipedia.org/wiki/List_of_national_independence_days . In both lists = yes; in only one = contested. Two exceptions, both yes: ICOW files Tunisia under the Ottomans but records French rule in 1881-1956; the second source leaves out Laos.'
+members: [BF, BJ, CF, CG, CI, CM, DJ, DZ, GA, GN, HT, KH, KM, LA, LB, MA, MG, ML, MR, NE, SN, SY, TD, TG, TN, VN, VU]
+contested:
+- iso: LY
+  note: Sources differ on whether France was its main colonial ruler.
+- iso: MU
+  note: Sources differ on whether France was its main colonial ruler.
+unknown: []

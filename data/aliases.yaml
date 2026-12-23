@@ -43,3 +43,7 @@ add:
 # Sri Lanka is an island; the source lists India on one side only.
 drop_borders:
   LK: [IN]
+
+# Regions follow UN M49. The source puts Cyprus in Europe; M49 says Western Asia.
+regions:
+  CY: Asia

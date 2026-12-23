@@ -1,0 +1,17 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: conflict-2025
+label: State-based conflict on its territory in 2025
+family: security
+headline: false
+rule: At least 25 battle deaths on its territory in 2025 in fighting that involved a government.
+source:
+  name: UCDP Georeferenced Event Dataset 26.1
+  url: https://ucdp.uu.se/downloads/
+  licence: CC BY 4.0
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AF, AO, BF, BJ, CD, CF, CM, CO, ET, HT, ID, IL, IN, IQ, IR, KE, KH, LB, ML, MM, MZ, NE, NG, PH, PK, RU, SD, SO, SS, SY, TG, TH, UA, YE]
+contested:
+- iso: PS
+  note: UCDP counts fighting in Gaza and the West Bank under Israel.
+unknown: []

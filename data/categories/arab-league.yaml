@@ -1,0 +1,15 @@
+id: arab-league
+label: Arab League member
+family: bloc
+headline: true
+rule: Member state of the League of Arab States.
+source:
+  name: Wikipedia, Member states of the Arab League
+  url: https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: The League's own site is behind a CAPTCHA, so this list comes from Wikipedia.
+members: [AE, BH, DJ, DZ, EG, IQ, JO, KM, KW, LB, LY, MA, MR, OM, PS, QA, SA, SD, SO, SY, TN, YE]
+contested: []
+unknown: []

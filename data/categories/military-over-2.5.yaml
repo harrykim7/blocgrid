@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: military-over-2.5
+label: Military spending over 2.5% of GDP
+family: security
+headline: false
+rule: SIPRI puts military spending above 2.5% of GDP in 2025.
+source:
+  name: SIPRI Military Expenditure Database, via Our World in Data
+  licence: 'SIPRI terms: free for non-commercial use with credit'
+  url: https://ourworldindata.org/grapher/military-spending-as-a-share-of-gdp-sipri
+  accessed: 2026-12-23
+review_by: 2027-05-31
+members: [AM, AZ, BF, BH, BI, BW, CO, DK, DZ, EE, FI, GR, IL, JO, KG, KR, KW, LB, LT, LV, MA, ML, MR, NA, NO, OM, PK, PL, RS, RU, SA, SG, SS, TD, UA, US]
+contested: []
+unknown: [AD, AE, AF, AG, BB, BN, BS, BT, CU, DJ, DM, ER, FM, GD, KI, KM, KN, KP, LA, LC, LI, LY, MC, MH, MM, MV, NR, PS, PW, QA, SB, SD, SM, SR, ST, SY, TM, TO, TV, UZ, VA, VC, VE, VU, WS, YE]

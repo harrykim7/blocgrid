@@ -1,0 +1,15 @@
+id: unga-es11-1
+label: Did not vote for the 2022 UN resolution on Ukraine
+family: un
+headline: false
+rule: A UN member that voted against, abstained or did not vote on UNGA resolution ES-11/1 on 2 March 2022, which demanded that Russia withdraw from Ukraine.
+source:
+  name: UN Digital Library
+  url: https://digitallibrary.un.org/record/3959039
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2028-01-31
+notes: 141 for, 5 against, 35 abstentions, 12 not voting.
+members: [AM, AO, AZ, BD, BF, BI, BO, BY, CF, CG, CM, CN, CU, DZ, ER, ET, GN, GQ, GW, IN, IQ, IR, KG, KP, KZ, LA, LK, MA, MG, ML, MN, MZ, NA, NI, PK, RU, SD, SN, SS, SV, SY, SZ, TG, TJ, TM, TZ, UG, UZ, VE, VN, ZA, ZW]
+contested: []
+unknown: []

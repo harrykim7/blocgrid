@@ -1,0 +1,15 @@
+id: african-union
+label: African Union member
+family: bloc
+headline: true
+rule: Member state of the African Union. States suspended after a coup are still members.
+source:
+  name: African Union
+  url: https://au.int/en/member_states/countryprofiles2
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: The AU counts 55 members. The 55th is the Sahrawi Republic, outside the 197-country roster.
+members: [AO, BF, BI, BJ, BW, CD, CF, CG, CI, CM, CV, DJ, DZ, EG, ER, ET, GA, GH, GM, GN, GQ, GW, KE, KM, LR, LS, LY, MA, MG, ML, MR, MU, MW, MZ, NA, NE, NG, RW, SC, SD, SL, SN, SO, SS, ST, SZ, TD, TG, TN, TZ, UG, ZA, ZM, ZW]
+contested: []
+unknown: []

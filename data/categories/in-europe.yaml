@@ -1,0 +1,26 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: in-europe
+label: In Europe
+family: geography
+headline: false
+rule: In Europe in the UN's standard regions (M49).
+source:
+  name: UN M49
+  url: https://unstats.un.org/unsd/methodology/m49/overview/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2028-01-31
+notes: 'M49 leaves out Kosovo and Taiwan; they follow world-countries. Straddling countries: https://en.wikipedia.org/wiki/Boundaries_between_the_continents'
+members: [AD, AL, AT, BA, BE, BG, BY, CH, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, RU, SE, SI, SK, SM, UA, VA, XK]
+contested:
+- iso: TR
+  note: Part of Türkiye is in Europe, but the UN counts it in Asia.
+- iso: CY
+  note: Cyprus is in the EU, but the UN counts it in Asia.
+- iso: KZ
+  note: Part of Kazakhstan is in Europe, but the UN counts it in Asia.
+- iso: AZ
+  note: Whether Azerbaijan is partly in Europe depends on where the line is drawn. The UN counts it in Asia.
+- iso: GE
+  note: Whether Georgia is partly in Europe depends on where the line is drawn. The UN counts it in Asia.
+unknown: []
