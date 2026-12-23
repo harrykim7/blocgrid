@@ -5,6 +5,7 @@ from datetime import date
 from pathlib import Path
 
 from pipeline.categories import load_all, state
+from pipeline.export import export, pack
 from pipeline.fame import load_views
 from pipeline.roster import load_roster
 from pipeline.schedule import BOARDS, approve, build, read_boards
@@ -79,11 +80,16 @@ def main(argv: list[str] | None = None, today: date | None = None,
     how.add_argument("--full", action="store_true", help="list every answer")
     p = sub.add_parser("approve", help="mark a board ready to ship")
     p.add_argument("id", type=int)
+    sub.add_parser("export", help="rebuild the playable page, play/blocgrid.html")
     args = parser.parse_args(argv)
 
     if args.command == "build":
         new = build(load_all(), load_views(), args.start, args.days, args.seed, boards)
         print(f"added {len(new)} boards to {boards}")
+        return 0
+    if args.command == "export":
+        export(load_views())
+        print(f"wrote {pack()}")
         return 0
     if args.command == "preview":
         return preview(args.days, args.blank, args.full, boards)

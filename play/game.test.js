@@ -1,0 +1,121 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const Game = require("./game.js");
+const DATA = require("./data.js");
+
+const DAY = "2027-01-04";
+const world = Game.prepare(DATA, DAY);
+const grids = Array.from({ length: 300 }, (_, n) => Game.makeGrid(world, Game.seeded(n)));
+const ids = g => [...g.rows, ...g.cols];
+
+test("every grid follows the plan's board rules", () => {
+  for (const g of grids) {
+    assert.equal(new Set(ids(g)).size, 6);
+    assert.ok(ids(g).includes(g.headline) && world.cats[g.headline].headline);
+    const families = ids(g).map(i => world.cats[i].family);
+    for (const f of families) assert.ok(families.filter(x => x === f).length <= 2);
+    const yes = g.cells.map(c => Object.keys(c.yes));
+    assert.ok(yes.every(c => c.length >= 3));
+    assert.ok(Game.canFill(yes));
+    for (const a of ids(g)) for (const b of ids(g)) if (a !== b) {
+      const [x, y] = [world.cats[a], world.cats[b]];
+      assert.notEqual(x.base, y.base);
+      const both = [...x.yes].filter(i => y.yes.has(i)).length;
+      assert.ok(both < 0.95 * Math.min(x.yes.size, y.yes.size), `${a} sits inside ${b}`);
+    }
+  }
+});
+
+test("refreshing gives a different grid each time", () => {
+  assert.equal(new Set(grids.map(g => [...ids(g)].sort().join())).size, 300);
+});
+
+test("every headline and nearly every category turns up", () => {
+  const heads = Object.values(world.cats).filter(c => c.headline).map(c => c.id);
+  assert.deepEqual(new Set(grids.map(g => g.headline)), new Set(heads));
+  const seen = new Set(grids.flatMap(ids));
+  assert.deepEqual(Object.keys(world.cats).filter(i => !seen.has(i)), []);
+});
+
+test("categories from the last grid are kept out of the next", () => {
+  let last = [];
+  for (let n = 0; n < 100; n++) {
+    const g = Game.makeGrid(world, Game.seeded(1000 + n), last);
+    assert.ok(!ids(g).some(i => last.includes(i)));
+    last = ids(g);
+  }
+});
+
+test("a cell's shares add up to 100", () => {
+  for (const c of grids[0].cells) {
+    const sum = [...Object.values(c.yes), ...Object.values(c.contested).map(x => x.share)]
+      .reduce((a, b) => a + b, 0);
+    assert.ok(Math.abs(sum - 100) < 1e-6);
+  }
+});
+
+// A small grid with known answers, to test the rules of play.
+const cell = { yes: { FR: 60, DE: 5.5 }, contested: { PL: { share: 34.5, note: "Disputed." } }, unknown: ["TW"] };
+const toy = { rows: [], cols: [], headline: "", cells: Array(9).fill(cell) };
+
+test("right, contested, wrong, no data and repeated guesses", () => {
+  let s = Game.start(toy), r;
+  assert.equal(s.guesses, 10);
+  [s, r] = Game.guess(s, 0, "DE");
+  assert.deepEqual([r.result, s.guesses, Game.score(s)], ["correct", 9, 805.5]);
+  [s, r] = Game.guess(s, 1, "PL");
+  assert.deepEqual([r.result, r.note, s.guesses], ["contested", "Disputed.", 8]);
+  [s, r] = Game.guess(s, 2, "US");
+  assert.deepEqual([r.result, s.guesses, s.cells[2]], ["wrong", 7, null]);
+  [s, r] = Game.guess(s, 2, "US");
+  assert.deepEqual([r.result, s.guesses], ["tried", 7]);
+  [s, r] = Game.guess(s, 2, "TW");
+  assert.deepEqual([r.result, s.guesses], ["unknown", 7]);
+  [s, r] = Game.guess(s, 2, "DE");
+  assert.deepEqual([r.result, s.guesses], ["used", 7]);
+  [s, r] = Game.guess(s, 0, "FR");
+  assert.deepEqual([r.result, s.guesses], ["filled", 7]);
+});
+
+test("the game ends after ten guesses unless unlimited is on", () => {
+  const wrong = ["US", "GB", "IT", "ES", "PT", "NL", "BE", "LU", "IE", "DK", "SE"];
+  let s = Game.start(toy), u = Game.start(toy, true);
+  for (const iso of wrong) { [s] = Game.guess(s, 0, iso); [u] = Game.guess(u, 0, iso); }
+  assert.deepEqual([s.guesses, s.over, u.over], [0, true, false]);
+  assert.equal(Game.guess(s, 0, "FR")[1].result, "over");
+});
+
+test("filling all nine ends the game", () => {
+  const isos = ["AA", "AB", "AC", "AD", "AE", "AF", "AG", "AH", "AI"];
+  const yes = Object.fromEntries(isos.map(i => [i, 100 / 9]));
+  let s = Game.start({ ...toy, cells: Array(9).fill({ yes, contested: {}, unknown: [] }) });
+  isos.forEach((iso, n) => { [s] = Game.guess(s, n, iso); });
+  assert.equal(s.over, true);
+  assert.ok(Math.abs(Game.score(s) - 100) < 1e-6);
+});
+
+test("tier edges fall in the more common tier", () => {
+  assert.deepEqual([25, 24.9, 10, 5, 2, 0.5, 0.49].map(x => Game.tier(x).name),
+    ["Headline", "Briefing", "Briefing", "Cable", "Backchannel", "Classified", "Top Secret"]);
+});
+
+test("search finds countries by the names people type", () => {
+  const find = q => Game.search(world.countries, q).map(x => x.iso);
+  for (const [q, iso] of [["burma", "MM"], ["ivory coast", "CI"], ["turkey", "TR"], ["DRC", "CD"],
+    ["holland", "NL"], ["cote d'ivoire", "CI"], ["usa", "US"], ["uk", "GB"], ["niger", "NE"]])
+    assert.equal(find(q)[0], iso, q);
+  assert.deepEqual(new Set(find("congo")), new Set(["CG", "CD"]));
+  assert.ok(find("korea").includes("KP") && find("korea").includes("KR"));
+  assert.deepEqual(find(""), []);
+});
+
+test("share text", () => {
+  let s = Game.start(toy);
+  [s] = Game.guess(s, 0, "FR"); [s] = Game.guess(s, 4, "DE");
+  assert.equal(Game.shareText(s), "BlocGrid · 766\n🟦⬛⬛\n⬛📨⬛\n⬛⬛⬛");
+});
+
+test("a displayed share never contradicts its tier", () => {
+  assert.deepEqual([24.96, 10, 9.99, 4.97, 0.49, 0.04].map(Game.percent),
+    ["24%", "10%", "9.9%", "4.9%", "0.4%", "under 0.1%"]);
+});

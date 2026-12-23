@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlocGrid</title>
+<style>
+:root{color-scheme:dark;--page:#0F1F24;--tile:#1B333A;--cell:#132A30;--line:#2C4A52;--ink:#EAF2F1;--soft:#A9BFC1;--accent:#F2B544;--bad:#FF8A75;
+  --body:"IBM Plex Sans","Avenir Next",system-ui,sans-serif;--narrow:"IBM Plex Sans Condensed","Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font:16px/1.5 var(--body)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header,main,footer{width:min(1060px,100%);margin-inline:auto;padding-inline:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:16px 12px}
+h1{margin:0;font:700 30px/1 var(--narrow)}
+h2{margin:0 0 8px;font:600 20px/1.25 var(--body)}
+.btn{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--tile);font-weight:600}
+.btn:hover{border-color:var(--accent)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#1a1405}
+.btn:disabled{opacity:.45;cursor:default;border-color:var(--line)}
+header div{display:flex;gap:8px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:20px;align-items:start}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#grid>*{aspect-ratio:1/.8;border-radius:8px;overflow:hidden}
+#grid>:nth-child(-n+4){aspect-ratio:1/.52}
+.cat{background:var(--tile);padding:8px;font:600 clamp(12px,2.1vw,18px)/1.15 var(--narrow);display:grid;place-items:center;text-align:center;position:relative}
+.cat:hover{background:#24434b}
+.cat span{overflow-wrap:break-word;hyphens:auto;max-width:100%}
+.cat i{position:absolute;right:8px;bottom:2px;font-style:normal;color:var(--soft)}
+.corner{display:grid;place-items:center;color:var(--soft);font:600 clamp(12px,1.8vw,15px)/1.2 var(--narrow);text-align:center}
+.cell{background:var(--cell);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px;text-align:center;font:600 clamp(12px,2vw,17px)/1.15 var(--narrow)}
+.cell:hover:not(:disabled){border-color:var(--accent);background:#183640}
+.cell .plus{font-size:30px;font-weight:400;color:var(--soft)}
+.cell .flag{font-size:clamp(26px,5.6vw,48px);line-height:1.05}
+.cell small{font:500 clamp(12px,1.6vw,14px)/1.2 var(--body);color:var(--soft)}
+.cell.done{border-color:var(--accent)}
+.cell.missed{border-style:dashed}
+aside{display:grid;gap:12px}
+.box{background:var(--cell);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nums b{display:block;font:700 32px/1.1 var(--narrow);font-variant-numeric:tabular-nums}
+.nums span,.hint{color:var(--soft);font-size:14px}
+.switch{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:6px}
+.switch input{width:22px;height:22px;accent-color:var(--accent)}
+aside .btn{width:100%}
+#key{list-style:none;margin:8px 0 0;padding:0;font-size:14px}
+#key li{display:flex;justify-content:space-between;gap:8px;padding-block:2px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+#say{min-height:48px;margin:0 0 8px;padding:10px 14px;border-radius:8px;background:var(--cell);border:1px solid var(--line)}
+#say.bad{border-color:var(--bad)}#say.good{border-color:var(--accent)}
+dialog{width:min(480px,calc(100vw - 24px));max-height:min(80vh,640px);border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--ink);padding:18px;overflow:auto}
+dialog::backdrop{background:rgba(3,10,12,.72)}
+dialog p{margin:0 0 10px}dialog a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.x{min-width:44px;min-height:44px;margin:-10px -10px 0 0;font-size:22px;border-radius:8px}
+#q{width:100%;min-height:48px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--cell);font-size:17px}
+#hits{list-style:none;margin:8px 0 0;padding:0}
+#hits li{display:flex;gap:10px;align-items:center;min-height:46px;padding:6px 12px;border-radius:8px;cursor:pointer}
+#hits li[aria-selected=true]{background:var(--tile);box-shadow:inset 0 0 0 2px var(--accent)}
+#hits li[aria-disabled=true]{opacity:.5;cursor:default}
+#hits small{color:var(--soft)}
+.list{margin:0 0 12px;padding:0;list-style:none}
+.list li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}
+.list li.mine{color:var(--accent);font-weight:600}
+.list .note{display:block;color:var(--soft);font-size:14px;font-weight:400}
+footer{color:var(--soft);font-size:14px;padding-block:24px}
+[hidden]{display:none!important}
+@media(max-width:719px){main{grid-template-columns:minmax(0,1fr)}#grid{gap:4px}.cat{padding:4px}.cell{padding:3px}h1{font-size:26px}#grid>*{aspect-ratio:1/1.05}#grid>:nth-child(-n+4){aspect-ratio:1/.9}}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="name"></h1>
+  <div><button class="btn" id="help">How to play</button><button class="btn main" id="new">New grid</button></div>
+</header>
+<main>
+  <section aria-label="Grid">
+    <p id="say" role="status" aria-live="polite"></p>
+    <div id="grid"></div>
+  </section>
+  <aside>
+    <div class="box">
+      <div class="nums"><div><span>Score</span><b id="score"></b></div><div><span>Guesses left</span><b id="left"></b></div></div>
+      <label class="switch"><input type="checkbox" id="unlimited"> Unlimited guesses</label>
+    </div>
+    <button class="btn" id="finish">Finish and show answers</button>
+    <button class="btn" id="share">Copy result</button>
+    <details class="box" open><summary>Rarity key</summary><ul id="key"></ul></details>
+  </aside>
+</main>
+<footer>Rarity is an estimate from Wikipedia page views, until there are real players to count. Country data: world-countries, ODbL. Every category links to its source.</footer>
+
+<dialog id="pick" aria-labelledby="pickTitle">
+  <div class="top"><h2 id="pickTitle"></h2><button class="x" data-close aria-label="Close">✕</button></div>
+  <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="hits" aria-label="Country" placeholder="Type a country" autocomplete="off" autocorrect="off" spellcheck="false">
+  <ul id="hits" role="listbox" aria-label="Matching countries"></ul>
+  <p id="tried" class="hint" style="margin-top:10px"></p>
+</dialog>
+<dialog id="info" aria-labelledby="infoTitle">
+  <div class="top"><h2 id="infoTitle"></h2><button class="x" data-close aria-label="Close">✕</button></div>
+  <div id="infoBody"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="game.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
