@@ -1,0 +1,84 @@
+id: tpnw-party
+label: "Party to the nuclear ban treaty"
+family: law
+headline: false
+rule: "Bound by the 2017 Treaty on the Prohibition of Nuclear Weapons (TPNW). Signing without ratifying does not count."
+source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-06-30
+notes: "The UN counts 75 parties; Cook Islands and Niue are outside the roster."
+members:
+  - {iso: AG, from: 2021-01-22}
+  - {iso: AT, from: 2021-01-22}
+  - {iso: BD, from: 2021-01-22}
+  - {iso: BJ, from: 2021-03-11}
+  - {iso: BO, from: 2021-01-22}
+  - {iso: BW, from: 2021-01-22}
+  - {iso: BZ, from: 2021-01-22}
+  - {iso: CD, from: 2022-12-21}
+  - {iso: CG, from: 2022-08-15}
+  - {iso: CI, from: 2022-06-21}
+  - {iso: CL, from: 2021-12-22}
+  - {iso: CR, from: 2021-01-22}
+  - {iso: CU, from: 2021-01-22}
+  - {iso: CV, from: 2022-09-18}
+  - {iso: DM, from: 2021-01-22}
+  - {iso: DO, from: 2022-12-21}
+  - {iso: EC, from: 2021-01-22}
+  - {iso: FJ, from: 2021-01-22}
+  - {iso: GD, from: 2022-09-18}
+  - {iso: GH, from: 2025-12-25}
+  - {iso: GM, from: 2021-01-22}
+  - {iso: GT, from: 2022-09-11}
+  - {iso: GW, from: 2022-03-15}
+  - {iso: GY, from: 2021-01-22}
+  - {iso: HN, from: 2021-01-22}
+  - {iso: ID, from: 2024-12-23}
+  - {iso: IE, from: 2021-01-22}
+  - {iso: JM, from: 2021-01-22}
+  - {iso: KH, from: 2021-04-22}
+  - {iso: KI, from: 2021-01-22}
+  - {iso: KM, from: 2021-05-20}
+  - {iso: KN, from: 2021-01-22}
+  - {iso: KZ, from: 2021-01-22}
+  - {iso: LA, from: 2021-01-22}
+  - {iso: LC, from: 2021-01-22}
+  - {iso: LK, from: 2023-12-18}
+  - {iso: LS, from: 2021-01-22}
+  - {iso: MN, from: 2022-03-10}
+  - {iso: MT, from: 2021-01-22}
+  - {iso: MV, from: 2021-01-22}
+  - {iso: MW, from: 2022-09-27}
+  - {iso: MX, from: 2021-01-22}
+  - {iso: MY, from: 2021-01-22}
+  - {iso: NA, from: 2021-01-22}
+  - {iso: NG, from: 2021-01-22}
+  - {iso: NI, from: 2021-01-22}
+  - {iso: NR, from: 2021-01-22}
+  - {iso: NZ, from: 2021-01-22}
+  - {iso: PA, from: 2021-01-22}
+  - {iso: PE, from: 2022-03-23}
+  - {iso: PH, from: 2021-05-19}
+  - {iso: PS, from: 2021-01-22}
+  - {iso: PW, from: 2021-01-22}
+  - {iso: PY, from: 2021-01-22}
+  - {iso: SB, from: 2024-12-23}
+  - {iso: SC, from: 2021-10-07}
+  - {iso: SL, from: 2024-12-23}
+  - {iso: SM, from: 2021-01-22}
+  - {iso: ST, from: 2024-04-14}
+  - {iso: SV, from: 2021-01-22}
+  - {iso: TH, from: 2021-01-22}
+  - {iso: TL, from: 2022-09-18}
+  - {iso: TO, from: 2026-10-05}
+  - {iso: TT, from: 2021-01-22}
+  - {iso: TV, from: 2021-01-22}
+  - {iso: UY, from: 2021-01-22}
+  - {iso: VA, from: 2021-01-22}
+  - {iso: VC, from: 2021-01-22}
+  - {iso: VE, from: 2021-01-22}
+  - {iso: VN, from: 2021-01-22}
+  - {iso: VU, from: 2021-01-22}
+  - {iso: WS, from: 2021-01-22}
+  - {iso: ZA, from: 2021-01-22}
+contested: []
+unknown: []

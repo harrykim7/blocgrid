@@ -1,0 +1,177 @@
+id: mine-ban-party
+label: "Party to the Mine Ban Treaty"
+family: law
+headline: false
+rule: "Bound by the 1997 Ottawa Convention on anti-personnel mines today."
+source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-03-31
+notes: "Base list for mine-ban-nonparty; not a launch category. The UN counts 162 parties, two of which (Cook Islands, Niue) are outside the roster. Ukraine's suspension: C.N.385.2025.TREATIES-XXVI.5."
+members:
+  - {iso: AD, from: 1999-03-01}
+  - {iso: AF, from: 2003-03-01}
+  - {iso: AG, from: 1999-11-01}
+  - {iso: AL, from: 2000-08-01}
+  - {iso: AO, from: 2003-01-01}
+  - {iso: AR, from: 2000-03-01}
+  - {iso: AT, from: 1999-03-01}
+  - {iso: AU, from: 1999-07-01}
+  - {iso: BA, from: 1999-03-01}
+  - {iso: BB, from: 1999-07-01}
+  - {iso: BD, from: 2001-03-01}
+  - {iso: BE, from: 1999-03-01}
+  - {iso: BF, from: 1999-03-01}
+  - {iso: BG, from: 1999-03-01}
+  - {iso: BI, from: 2004-04-01}
+  - {iso: BJ, from: 1999-03-01}
+  - {iso: BN, from: 2006-10-01}
+  - {iso: BO, from: 1999-03-01}
+  - {iso: BR, from: 1999-10-01}
+  - {iso: BS, from: 1999-03-01}
+  - {iso: BT, from: 2006-02-01}
+  - {iso: BW, from: 2000-09-01}
+  - {iso: BY, from: 2004-03-01}
+  - {iso: BZ, from: 1999-03-01}
+  - {iso: CA, from: 1999-03-01}
+  - {iso: CD, from: 2002-11-01}
+  - {iso: CF, from: 2003-05-01}
+  - {iso: CG, from: 2001-11-01}
+  - {iso: CH, from: 1999-03-01}
+  - {iso: CI, from: 2000-12-01}
+  - {iso: CL, from: 2002-03-01}
+  - {iso: CM, from: 2003-03-01}
+  - {iso: CO, from: 2001-03-01}
+  - {iso: CR, from: 1999-09-01}
+  - {iso: CV, from: 2001-11-01}
+  - {iso: CY, from: 2003-07-01}
+  - {iso: CZ, from: 2000-04-01}
+  - {iso: DE, from: 1999-03-01}
+  - {iso: DJ, from: 1999-03-01}
+  - {iso: DK, from: 1999-03-01}
+  - {iso: DM, from: 1999-09-01}
+  - {iso: DO, from: 2000-12-01}
+  - {iso: DZ, from: 2002-04-01}
+  - {iso: EC, from: 1999-10-01}
+  - {iso: EE, from: 2004-11-01, to: 2025-12-27}
+  - {iso: ER, from: 2002-02-01}
+  - {iso: ES, from: 1999-07-01}
+  - {iso: ET, from: 2005-06-01}
+  - {iso: FI, from: 2012-07-01, to: 2026-01-10}
+  - {iso: FJ, from: 1999-03-01}
+  - {iso: FR, from: 1999-03-01}
+  - {iso: GA, from: 2001-03-01}
+  - {iso: GB, from: 1999-03-01}
+  - {iso: GD, from: 1999-03-01}
+  - {iso: GH, from: 2000-12-01}
+  - {iso: GM, from: 2003-03-01}
+  - {iso: GN, from: 1999-04-01}
+  - {iso: GQ, from: 1999-03-01}
+  - {iso: GR, from: 2004-03-01}
+  - {iso: GT, from: 1999-09-01}
+  - {iso: GW, from: 2001-11-01}
+  - {iso: GY, from: 2004-02-01}
+  - {iso: HN, from: 1999-03-01}
+  - {iso: HR, from: 1999-03-01}
+  - {iso: HT, from: 2006-08-01}
+  - {iso: HU, from: 1999-03-01}
+  - {iso: ID, from: 2007-08-01}
+  - {iso: IE, from: 1999-03-01}
+  - {iso: IQ, from: 2008-02-01}
+  - {iso: IS, from: 1999-11-01}
+  - {iso: IT, from: 1999-10-01}
+  - {iso: JM, from: 1999-03-01}
+  - {iso: JO, from: 1999-05-01}
+  - {iso: JP, from: 1999-03-01}
+  - {iso: KE, from: 2001-07-01}
+  - {iso: KH, from: 2000-01-01}
+  - {iso: KI, from: 2001-03-01}
+  - {iso: KM, from: 2003-03-01}
+  - {iso: KN, from: 1999-06-01}
+  - {iso: KW, from: 2008-01-01}
+  - {iso: LB, from: 2026-11-01}
+  - {iso: LC, from: 1999-10-01}
+  - {iso: LI, from: 2000-04-01}
+  - {iso: LK, from: 2018-06-01}
+  - {iso: LR, from: 2000-06-01}
+  - {iso: LS, from: 1999-06-01}
+  - {iso: LT, from: 2003-11-01, to: 2025-12-27}
+  - {iso: LU, from: 1999-12-01}
+  - {iso: LV, from: 2006-01-01, to: 2025-12-27}
+  - {iso: MC, from: 1999-05-01}
+  - {iso: MD, from: 2001-03-01}
+  - {iso: ME, from: 2007-04-01}
+  - {iso: MG, from: 2000-03-01}
+  - {iso: MH, from: 2025-09-01}
+  - {iso: MK, from: 1999-03-01}
+  - {iso: ML, from: 1999-03-01}
+  - {iso: MR, from: 2001-01-01}
+  - {iso: MT, from: 2001-11-01}
+  - {iso: MU, from: 1999-03-01}
+  - {iso: MV, from: 2001-03-01}
+  - {iso: MW, from: 1999-03-01}
+  - {iso: MX, from: 1999-03-01}
+  - {iso: MY, from: 1999-10-01}
+  - {iso: MZ, from: 1999-03-01}
+  - {iso: NA, from: 1999-03-01}
+  - {iso: NE, from: 1999-09-01}
+  - {iso: NG, from: 2002-03-01}
+  - {iso: NI, from: 1999-05-01}
+  - {iso: NL, from: 1999-10-01}
+  - {iso: NO, from: 1999-03-01}
+  - {iso: NR, from: 2001-02-01}
+  - {iso: NZ, from: 1999-07-01}
+  - {iso: OM, from: 2015-02-01}
+  - {iso: PA, from: 1999-04-01}
+  - {iso: PE, from: 1999-03-01}
+  - {iso: PG, from: 2004-12-01}
+  - {iso: PH, from: 2000-08-01}
+  - {iso: PL, from: 2013-06-01, to: 2026-02-20}
+  - {iso: PS, from: 2018-06-01}
+  - {iso: PT, from: 1999-08-01}
+  - {iso: PW, from: 2008-05-01}
+  - {iso: PY, from: 1999-05-01}
+  - {iso: QA, from: 1999-04-01}
+  - {iso: RO, from: 2001-05-01}
+  - {iso: RS, from: 2004-03-01}
+  - {iso: RW, from: 2000-12-01}
+  - {iso: SB, from: 1999-07-01}
+  - {iso: SC, from: 2000-12-01}
+  - {iso: SD, from: 2004-04-01}
+  - {iso: SE, from: 1999-05-01}
+  - {iso: SI, from: 1999-04-01}
+  - {iso: SK, from: 1999-08-01}
+  - {iso: SL, from: 2001-10-01}
+  - {iso: SM, from: 1999-03-01}
+  - {iso: SN, from: 1999-03-01}
+  - {iso: SO, from: 2012-10-01}
+  - {iso: SR, from: 2002-11-01}
+  - {iso: SS, from: 2012-05-01}
+  - {iso: ST, from: 2003-09-01}
+  - {iso: SV, from: 1999-07-01}
+  - {iso: SZ, from: 1999-06-01}
+  - {iso: TD, from: 1999-11-01}
+  - {iso: TG, from: 2000-09-01}
+  - {iso: TH, from: 1999-05-01}
+  - {iso: TJ, from: 2000-04-01}
+  - {iso: TL, from: 2003-11-01}
+  - {iso: TM, from: 1999-03-01}
+  - {iso: TN, from: 2000-01-01}
+  - {iso: TO, from: 2025-12-01}
+  - {iso: TR, from: 2004-03-01}
+  - {iso: TT, from: 1999-03-01}
+  - {iso: TV, from: 2012-03-01}
+  - {iso: TZ, from: 2001-05-01}
+  - {iso: UG, from: 1999-08-01}
+  - {iso: UY, from: 2001-12-01}
+  - {iso: VA, from: 1999-03-01}
+  - {iso: VC, from: 2002-02-01}
+  - {iso: VE, from: 1999-10-01}
+  - {iso: VU, from: 2006-03-01}
+  - {iso: WS, from: 1999-03-01}
+  - {iso: YE, from: 1999-03-01}
+  - {iso: ZA, from: 1999-03-01}
+  - {iso: ZM, from: 2001-08-01}
+  - {iso: ZW, from: 1999-03-01}
+  - {iso: UA, from: 2006-06-01, to: 2025-07-18}
+contested:
+  - {iso: UA, from: 2025-07-18, note: "Ukraine says it suspended the treaty in July 2025. Other parties reply that the treaty does not allow suspension."}
+unknown: []

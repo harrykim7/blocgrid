@@ -1,0 +1,121 @@
+id: ccm-party
+label: "Party to the cluster munitions ban"
+family: law
+headline: false
+rule: "Bound by the 2008 Convention on Cluster Munitions today. Signing without ratifying does not count."
+source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-6&chapter=26&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-06-30
+members:
+  - {iso: AD, from: 2013-10-01}
+  - {iso: AF, from: 2012-03-01}
+  - {iso: AG, from: 2011-02-01}
+  - {iso: AL, from: 2010-08-01}
+  - {iso: AT, from: 2010-08-01}
+  - {iso: AU, from: 2013-04-01}
+  - {iso: BA, from: 2011-03-01}
+  - {iso: BE, from: 2010-08-01}
+  - {iso: BF, from: 2010-08-01}
+  - {iso: BG, from: 2011-10-01}
+  - {iso: BI, from: 2010-08-01}
+  - {iso: BJ, from: 2018-01-01}
+  - {iso: BO, from: 2013-10-01}
+  - {iso: BW, from: 2011-12-01}
+  - {iso: BZ, from: 2015-03-01}
+  - {iso: CA, from: 2015-09-01}
+  - {iso: CG, from: 2015-03-01}
+  - {iso: CH, from: 2013-01-01}
+  - {iso: CI, from: 2012-09-01}
+  - {iso: CL, from: 2011-06-01}
+  - {iso: CM, from: 2013-01-01}
+  - {iso: CO, from: 2016-03-01}
+  - {iso: CR, from: 2011-10-01}
+  - {iso: CU, from: 2016-10-01}
+  - {iso: CV, from: 2011-04-01}
+  - {iso: CZ, from: 2012-03-01}
+  - {iso: DE, from: 2010-08-01}
+  - {iso: DK, from: 2010-08-01}
+  - {iso: DO, from: 2012-06-01}
+  - {iso: EC, from: 2010-11-01}
+  - {iso: ES, from: 2010-08-01}
+  - {iso: FJ, from: 2010-11-01}
+  - {iso: FR, from: 2010-08-01}
+  - {iso: GB, from: 2010-11-01}
+  - {iso: GD, from: 2011-12-01}
+  - {iso: GH, from: 2011-08-01}
+  - {iso: GM, from: 2019-06-01}
+  - {iso: GN, from: 2015-04-01}
+  - {iso: GT, from: 2011-05-01}
+  - {iso: GW, from: 2011-05-01}
+  - {iso: GY, from: 2015-04-01}
+  - {iso: HN, from: 2012-09-01}
+  - {iso: HR, from: 2010-08-01}
+  - {iso: HU, from: 2013-01-01}
+  - {iso: IE, from: 2010-08-01}
+  - {iso: IQ, from: 2013-11-01}
+  - {iso: IS, from: 2016-02-01}
+  - {iso: IT, from: 2012-03-01}
+  - {iso: JP, from: 2010-08-01}
+  - {iso: KM, from: 2011-01-01}
+  - {iso: KN, from: 2014-03-01}
+  - {iso: LA, from: 2010-08-01}
+  - {iso: LB, from: 2011-05-01}
+  - {iso: LC, from: 2021-03-01}
+  - {iso: LI, from: 2013-09-01}
+  - {iso: LK, from: 2018-09-01}
+  - {iso: LS, from: 2010-11-01}
+  - {iso: LT, from: 2011-09-01, to: 2025-03-06}
+  - {iso: LU, from: 2010-08-01}
+  - {iso: MC, from: 2011-03-01}
+  - {iso: MD, from: 2010-08-01}
+  - {iso: ME, from: 2010-08-01}
+  - {iso: MG, from: 2017-11-01}
+  - {iso: MK, from: 2010-08-01}
+  - {iso: ML, from: 2010-12-01}
+  - {iso: MR, from: 2012-08-01}
+  - {iso: MT, from: 2010-08-01}
+  - {iso: MU, from: 2016-04-01}
+  - {iso: MV, from: 2020-03-01}
+  - {iso: MW, from: 2010-08-01}
+  - {iso: MX, from: 2010-08-01}
+  - {iso: MZ, from: 2011-09-01}
+  - {iso: NA, from: 2019-02-01}
+  - {iso: NE, from: 2010-08-01}
+  - {iso: NG, from: 2023-08-01}
+  - {iso: NI, from: 2010-08-01}
+  - {iso: NL, from: 2011-08-01}
+  - {iso: NO, from: 2010-08-01}
+  - {iso: NR, from: 2013-08-01}
+  - {iso: NZ, from: 2010-08-01}
+  - {iso: PA, from: 2011-05-01}
+  - {iso: PE, from: 2013-03-01}
+  - {iso: PH, from: 2019-07-01}
+  - {iso: PS, from: 2015-07-01}
+  - {iso: PT, from: 2011-09-01}
+  - {iso: PW, from: 2016-10-01}
+  - {iso: PY, from: 2015-09-01}
+  - {iso: RW, from: 2016-02-01}
+  - {iso: SC, from: 2010-11-01}
+  - {iso: SE, from: 2012-10-01}
+  - {iso: SI, from: 2010-08-01}
+  - {iso: SK, from: 2016-01-01}
+  - {iso: SL, from: 2010-08-01}
+  - {iso: SM, from: 2010-08-01}
+  - {iso: SN, from: 2012-02-01}
+  - {iso: SO, from: 2016-03-01}
+  - {iso: SS, from: 2024-02-01}
+  - {iso: ST, from: 2020-07-01}
+  - {iso: SV, from: 2011-07-01}
+  - {iso: SZ, from: 2012-03-01}
+  - {iso: TD, from: 2013-09-01}
+  - {iso: TG, from: 2012-12-01}
+  - {iso: TN, from: 2011-03-01}
+  - {iso: TT, from: 2012-03-01}
+  - {iso: UY, from: 2010-08-01}
+  - {iso: VA, from: 2010-08-01}
+  - {iso: VC, from: 2011-04-01}
+  - {iso: VU, from: 2026-03-01}
+  - {iso: WS, from: 2010-10-01}
+  - {iso: ZA, from: 2015-11-01}
+  - {iso: ZM, from: 2010-08-01}
+contested: []
+unknown: []

@@ -1,0 +1,8 @@
+id: unclos-nonparty
+label: "Not party to the Law of the Sea convention"
+family: law
+headline: false
+rule: "Not bound by the 1982 UN Convention on the Law of the Sea (UNCLOS), whether or not it signed."
+source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XXI-6&chapter=21&clang=_en&Temp=mtdsg3", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-06-30
+complement_of: unclos-party

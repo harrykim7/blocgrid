@@ -1,0 +1,26 @@
+id: opec
+label: "OPEC member"
+family: bloc
+headline: true
+rule: "Full members only. OPEC+ partners do not count."
+source: {name: "OPEC", url: "https://www.opec.org/member-countries.html", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-06-30
+notes: "On 2026-12-23 OPEC's page still listed the UAE. The UAE announced its exit on 28 April 2026, effective 1 May 2026: https://www.dw.com/en/uae-quits-opec-in-shock-move-amid-energy-turmoil/a-76968579. Harry chose to follow the announcement. Where the page gives only a year, dates start on 1 January. Earlier spells of Indonesia, Ecuador and Gabon are left out."
+members:
+  - {iso: IR, from: 1960-09-14}
+  - {iso: IQ, from: 1960-09-14}
+  - {iso: KW, from: 1960-09-14}
+  - {iso: SA, from: 1960-09-14}
+  - {iso: VE, from: 1960-09-14}
+  - {iso: LY, from: 1962-01-01}
+  - {iso: DZ, from: 1969-01-01}
+  - {iso: NG, from: 1971-01-01}
+  - {iso: GA, from: 2016-07-01}
+  - {iso: GQ, from: 2017-01-01}
+  - {iso: CG, from: 2018-01-01}
+  - {iso: AE, from: 1967-01-01, to: 2026-05-01}
+  - {iso: QA, from: 1961-01-01, to: 2019-01-01}
+  - {iso: EC, from: 2007-10-01, to: 2020-01-01}
+  - {iso: AO, from: 2007-01-01, to: 2024-01-01}
+contested: []
+unknown: []

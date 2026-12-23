@@ -1,0 +1,8 @@
+id: ctbt-not-ratified
+label: "Has not ratified the test ban treaty"
+family: law
+headline: false
+rule: "Has not ratified the 1996 Comprehensive Nuclear-Test-Ban Treaty (CTBT), whether or not it signed, or has withdrawn its ratification."
+source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-4&chapter=26&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-06-30
+complement_of: ctbt-ratified

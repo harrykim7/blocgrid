@@ -1,0 +1,22 @@
+id: brics
+label: "BRICS member"
+family: bloc
+headline: true
+rule: "Full members only. BRICS partner countries do not count."
+source: {name: "BRICS India 2026", url: "https://www.brics2026.gov.in/about-us/", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-06-30
+notes: "Saudi Arabia: https://www.businesstoday.in/latest/trends/photo/brics-quietly-grew-from-5-countries-to-11-heres-exactly-who-joined-when-and-the-one-holdout-554989-2026-09-11"
+members:
+  - {iso: BR, from: 2009-06-16}
+  - {iso: RU, from: 2009-06-16}
+  - {iso: IN, from: 2009-06-16}
+  - {iso: CN, from: 2009-06-16}
+  - {iso: ZA, from: 2011-04-14}
+  - {iso: EG, from: 2024-01-01}
+  - {iso: ET, from: 2024-01-01}
+  - {iso: IR, from: 2024-01-01}
+  - {iso: AE, from: 2024-01-01}
+  - {iso: ID, from: 2025-01-01}
+contested:
+  - {iso: SA, from: 2024-01-01, note: "BRICS lists Saudi Arabia as a member, but Riyadh has never confirmed that it joined."}
+unknown: []

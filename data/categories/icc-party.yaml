@@ -1,0 +1,135 @@
+id: icc-party
+label: "Party to the ICC"
+family: law
+headline: false
+rule: "Bound by the Rome Statute today. A state that has given notice of withdrawal stays a party until the notice takes effect, one year later."
+source: {name: "UN Treaty Collection", url: "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en", licence: "Facts from an official list", accessed: 2026-12-23}
+review_by: 2027-03-31
+notes: "The UN counts 125 parties; the 125th is the Cook Islands, which is outside the 197-country roster."
+members:
+  - {iso: AD, from: 2002-07-01}
+  - {iso: AF, from: 2003-05-01}
+  - {iso: AG, from: 2002-07-01}
+  - {iso: AL, from: 2003-05-01}
+  - {iso: AM, from: 2024-02-01}
+  - {iso: AR, from: 2002-07-01}
+  - {iso: AT, from: 2002-07-01}
+  - {iso: AU, from: 2002-09-01}
+  - {iso: BA, from: 2002-07-01}
+  - {iso: BB, from: 2003-03-01}
+  - {iso: BD, from: 2010-06-01}
+  - {iso: BE, from: 2002-07-01}
+  - {iso: BF, from: 2004-07-01, to: 2027-06-24}
+  - {iso: BG, from: 2002-07-01}
+  - {iso: BI, from: 2004-12-01, to: 2017-10-27}
+  - {iso: BJ, from: 2002-07-01}
+  - {iso: BO, from: 2002-09-01}
+  - {iso: BR, from: 2002-09-01}
+  - {iso: BW, from: 2002-07-01}
+  - {iso: BZ, from: 2002-07-01}
+  - {iso: CA, from: 2002-07-01}
+  - {iso: CD, from: 2002-07-01}
+  - {iso: CF, from: 2002-07-01}
+  - {iso: CG, from: 2004-08-01}
+  - {iso: CH, from: 2002-07-01}
+  - {iso: CI, from: 2013-05-01}
+  - {iso: CL, from: 2009-09-01}
+  - {iso: CO, from: 2002-11-01}
+  - {iso: CR, from: 2002-07-01}
+  - {iso: CV, from: 2012-01-01}
+  - {iso: CY, from: 2002-07-01}
+  - {iso: CZ, from: 2009-10-01}
+  - {iso: DE, from: 2002-07-01}
+  - {iso: DJ, from: 2003-02-01}
+  - {iso: DK, from: 2002-07-01}
+  - {iso: DM, from: 2002-07-01}
+  - {iso: DO, from: 2005-08-01}
+  - {iso: EC, from: 2002-07-01}
+  - {iso: EE, from: 2002-07-01}
+  - {iso: ES, from: 2002-07-01}
+  - {iso: FI, from: 2002-07-01}
+  - {iso: FJ, from: 2002-07-01}
+  - {iso: FR, from: 2002-07-01}
+  - {iso: GA, from: 2002-07-01}
+  - {iso: GB, from: 2002-07-01}
+  - {iso: GD, from: 2011-08-01}
+  - {iso: GE, from: 2003-12-01}
+  - {iso: GH, from: 2002-07-01}
+  - {iso: GM, from: 2002-09-01}
+  - {iso: GN, from: 2003-10-01}
+  - {iso: GR, from: 2002-08-01}
+  - {iso: GT, from: 2012-07-01}
+  - {iso: GY, from: 2004-12-01}
+  - {iso: HN, from: 2002-09-01}
+  - {iso: HR, from: 2002-07-01}
+  - {iso: HU, from: 2002-07-01}
+  - {iso: IE, from: 2002-07-01}
+  - {iso: IS, from: 2002-07-01}
+  - {iso: IT, from: 2002-07-01}
+  - {iso: JO, from: 2002-07-01}
+  - {iso: JP, from: 2007-10-01}
+  - {iso: KE, from: 2005-06-01}
+  - {iso: KH, from: 2002-07-01}
+  - {iso: KI, from: 2020-02-01}
+  - {iso: KM, from: 2006-11-01}
+  - {iso: KN, from: 2006-11-01}
+  - {iso: KR, from: 2003-02-01}
+  - {iso: LC, from: 2010-11-01}
+  - {iso: LI, from: 2002-07-01}
+  - {iso: LR, from: 2004-12-01}
+  - {iso: LS, from: 2002-07-01}
+  - {iso: LT, from: 2003-08-01}
+  - {iso: LU, from: 2002-07-01}
+  - {iso: LV, from: 2002-09-01}
+  - {iso: MD, from: 2011-01-01}
+  - {iso: ME, from: 2007-01-01}
+  - {iso: MG, from: 2008-06-01}
+  - {iso: MH, from: 2002-07-01}
+  - {iso: MK, from: 2002-07-01}
+  - {iso: ML, from: 2002-07-01, to: 2027-06-24}
+  - {iso: MN, from: 2002-07-01}
+  - {iso: MT, from: 2003-02-01}
+  - {iso: MU, from: 2002-07-01}
+  - {iso: MV, from: 2011-12-01}
+  - {iso: MW, from: 2002-12-01}
+  - {iso: MX, from: 2006-01-01}
+  - {iso: NA, from: 2002-09-01}
+  - {iso: NE, from: 2002-07-01, to: 2027-06-18}
+  - {iso: NG, from: 2002-07-01}
+  - {iso: NL, from: 2002-07-01}
+  - {iso: NO, from: 2002-07-01}
+  - {iso: NR, from: 2002-07-01, to: 2027-09-23}
+  - {iso: NZ, from: 2002-07-01}
+  - {iso: PA, from: 2002-07-01}
+  - {iso: PE, from: 2002-07-01}
+  - {iso: PH, from: 2011-11-01, to: 2019-03-17}
+  - {iso: PL, from: 2002-07-01}
+  - {iso: PS, from: 2015-04-01}
+  - {iso: PT, from: 2002-07-01}
+  - {iso: PY, from: 2002-07-01}
+  - {iso: RO, from: 2002-07-01}
+  - {iso: RS, from: 2002-07-01}
+  - {iso: SC, from: 2010-11-01}
+  - {iso: SE, from: 2002-07-01}
+  - {iso: SI, from: 2002-07-01}
+  - {iso: SK, from: 2002-07-01}
+  - {iso: SL, from: 2002-07-01}
+  - {iso: SM, from: 2002-07-01}
+  - {iso: SN, from: 2002-07-01}
+  - {iso: SR, from: 2008-10-01}
+  - {iso: SV, from: 2016-06-01}
+  - {iso: TD, from: 2007-01-01, to: 2027-07-27}
+  - {iso: TJ, from: 2002-07-01, to: 2027-11-20}
+  - {iso: TL, from: 2002-12-01}
+  - {iso: TN, from: 2011-09-01}
+  - {iso: TT, from: 2002-07-01}
+  - {iso: TZ, from: 2002-11-01}
+  - {iso: UA, from: 2025-01-01}
+  - {iso: UG, from: 2002-09-01}
+  - {iso: UY, from: 2002-09-01}
+  - {iso: VC, from: 2003-03-01}
+  - {iso: VE, from: 2002-07-01, to: 2027-07-24}
+  - {iso: VU, from: 2012-02-01}
+  - {iso: WS, from: 2002-12-01}
+  - {iso: ZA, from: 2002-07-01}
+  - {iso: ZM, from: 2003-02-01}
