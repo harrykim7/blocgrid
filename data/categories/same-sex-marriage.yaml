@@ -1,0 +1,16 @@
+id: same-sex-marriage
+label: Same-sex marriage is legal
+family: society
+headline: true
+rule: Same-sex couples can marry under national law.
+source:
+  name: 'Wikipedia: Same-sex marriage'
+  url: https://en.wikipedia.org/wiki/Same-sex_marriage
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [AD, AR, AT, AU, BE, BR, CA, CH, CL, CO, CR, CU, DE, DK, EC, EE, ES, FI, FR, GB, GR, IE, IS, LI, LU, MT, MX, NL, NO, NZ, PT, SE, SI, TH, TW, US, UY, ZA]
+contested:
+- iso: NP
+  note: Nepal's courts have ordered it, but the law has not been fully changed.
+unknown: []

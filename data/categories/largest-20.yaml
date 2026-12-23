@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: largest-20
+label: Top 20 by area
+family: geography
+headline: false
+rule: Among the 20 largest countries by total area.
+source:
+  name: world-countries 5.1.0
+  licence: ODbL 1.0
+  url: https://github.com/mledoze/countries
+  accessed: 2026-12-23
+review_by: 2028-01-31
+members: [AR, AU, BR, CA, CD, CN, DZ, ID, IN, IR, KZ, LY, MN, MX, PE, RU, SA, SD, TD, US]
+contested: []
+unknown: []

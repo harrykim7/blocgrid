@@ -1,0 +1,16 @@
+id: wto-member
+label: WTO member
+family: law
+headline: false
+playable: false
+rule: Member of the World Trade Organization.
+source:
+  name: 'Wikipedia: Member states of the World Trade Organization'
+  url: https://en.wikipedia.org/wiki/Member_states_of_the_World_Trade_Organization
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: The WTO has 166 members; the EU, Hong Kong and Macao are outside the 197-country roster. Base list for wto-nonmember; not played.
+members: [AE, AF, AG, AL, AM, AO, AR, AT, AU, BB, BD, BE, BF, BG, BH, BI, BJ, BN, BO, BR, BW, BZ, CA, CD, CF, CG, CH, CI, CL, CM, CN, CO, CR, CU, CV, CY, CZ, DE, DJ, DK, DM, DO, EC, EE, EG, ES, FI, FJ, FR, GA, GB, GD, GE, GH, GM, GN, GR, GT, GW, GY, HN, HR, HT, HU, ID, IE, IL, IN, IS, IT, JM, JO, JP, KE, KG, KH, KM, KN, KR, KW, KZ, LA, LC, LI, LK, LR, LS, LT, LU, LV, MA, MD, ME, MG, MK, ML, MM, MN, MR, MT, MU, MV, MW, MX, MY, MZ, NA, NE, NG, NI, NL, NO, NP, NZ, OM, PA, PE, PG, PH, PK, PL, PT, PY, QA, RO, RU, RW, SA, SB, SC, SE, SG, SI, SK, SL, SN, SR, SV, SZ, TD, TG, TH, TJ, TL, TN, TO, TR, TT, TW, TZ, UA, UG, US, UY, VC, VE, VN, VU, WS, YE, ZA, ZM, ZW]
+contested: []
+unknown: []

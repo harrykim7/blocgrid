@@ -69,6 +69,52 @@ FACTS = [
     ("in-africa", 54, "MU", "YE"),
     ("in-americas", 35, "SR", "FM"),
     ("in-europe", 45, "RU", "TR"),
+    # Added after the first release.
+    ("g7", 7, "IT", "ES"),
+    ("gcc", 6, "OM", "YE"),
+    ("mercosur", 5, "BO", "CL"),  # Venezuela suspended
+    ("ecowas", 12, "GN", "ML"),  # Mali, Burkina Faso and Niger left in 2025
+    ("sadc", 16, "KM", "UG"),
+    ("eac", 8, "SO", "ET"),
+    ("caricom", 14, "HT", "DO"),  # 15 with Montserrat
+    ("pacific-islands-forum", 14, "AU", "TL"),  # 18 with four territories
+    ("apec", 20, "PE", "IN"),  # 21 with Hong Kong
+    ("cptpp", 12, "GB", "KR"),
+    ("cis", 9, "MD", "GE"),
+    ("council-of-europe", 46, "AZ", "RU"),
+    ("oic", 57, "GY", "ET"),
+    ("francophonie", 53, "GR", "DZ"),
+    ("schengen", 29, "BG", "IE"),
+    ("artemis-accords", 79, "RS", "CN"),
+    ("wto-nonmember", 34, "DZ", "KM"),
+    ("att-party", 117, "GB", "US"),  # 118 with Niue
+    ("refugee-nonparty", 48, "IN", "TR"),
+    ("genocide-nonparty", 43, "JP", "US"),
+    ("death-penalty-treaty", 92, "MZ", "US"),
+    ("death-penalty", 77, "JP", "BR"),
+    ("same-sex-marriage", 38, "TH", "IT"),
+    ("drives-on-left", 54, "TH", "MM"),
+    ("nuclear-power", 32, "AM", "DE"),
+    ("federation", 26, "NP", "CN"),
+    ("olympic-host", 22, "BE", "PT"),
+    ("world-cup-host", 19, "CL", "PT"),
+    ("female-leader", 88, "PK", "US"),
+    ("english-official", 56, "RW", "IL"),
+    ("french-official", 26, "VU", "DZ"),
+    ("spanish-official", 20, "GQ", "PH"),
+    ("arabic-official", 22, "TD", "IR"),
+    ("portuguese-official", 9, "GQ", "UY"),
+    ("population-over-100m", 16, "CD", "IR"),
+    ("population-under-1m", 37, "FJ", "CY"),
+    ("population-shrinking", 39, "TH", "DE"),
+    ("life-expectancy-over-80", 40, "CR", "US"),
+    ("fertility-over-4", 25, "ZM", "ET"),
+    ("women-in-parliament", 29, "RW", "DE"),
+    ("forest-over-half", 52, "BO", "EC"),
+    ("remittances-over-10", 23, "EG", "PK"),
+    ("gdp-per-person-over-50k", 23, "AE", "NZ"),
+    ("refugee-host", 18, "TD", "US"),
+    ("largest-20", 20, "TD", "NE"),
 ]
 
 
@@ -90,7 +136,8 @@ def test_every_playable_category_has_a_fact(cats):
 
 def test_base_lists_are_not_playable(cats):
     assert {i for i, c in cats.items() if not c.playable} == {
-        "ctbt-ratified", "mine-ban-party", "unclos-party"}
+        "ctbt-ratified", "mine-ban-party", "unclos-party", "refugee-party",
+        "genocide-party", "wto-member"}
 
 
 def test_security_council_changes_on_1_january(cats):

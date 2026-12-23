@@ -1,0 +1,14 @@
+id: sadc
+label: SADC member
+family: bloc
+headline: true
+rule: Member state of the Southern African Development Community.
+source:
+  name: SADC
+  url: https://www.sadc.int/member-states
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AO, BW, CD, KM, LS, MG, MU, MW, MZ, NA, SC, SZ, TZ, ZA, ZM, ZW]
+contested: []
+unknown: []

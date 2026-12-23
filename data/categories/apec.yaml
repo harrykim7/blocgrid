@@ -1,0 +1,15 @@
+id: apec
+label: APEC member
+family: bloc
+headline: true
+rule: Member economy of Asia-Pacific Economic Cooperation. Taiwan takes part as Chinese Taipei.
+source:
+  name: 'Wikipedia: Asia-Pacific Economic Cooperation'
+  url: https://en.wikipedia.org/wiki/Asia-Pacific_Economic_Cooperation
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: APEC has 21 members; the 21st is Hong Kong.
+members: [AU, BN, CA, CL, CN, ID, JP, KR, MX, MY, NZ, PE, PG, PH, RU, SG, TH, TW, US, VN]
+contested: []
+unknown: []

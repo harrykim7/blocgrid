@@ -1,0 +1,16 @@
+id: olympic-host
+label: Has hosted the Olympics
+family: society
+headline: true
+rule: Has already hosted a Summer or Winter Olympic Games, up to Milan-Cortina 2026.
+source:
+  name: 'Wikipedia: List of Olympic Games host cities'
+  url: https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2028-07-14
+members: [AT, AU, BE, BR, CA, CH, CN, DE, ES, FI, FR, GB, GR, IT, JP, KR, MX, NL, NO, RU, SE, US]
+contested:
+- iso: BA
+  note: Sarajevo hosted in 1984, when it was part of Yugoslavia.
+unknown: []

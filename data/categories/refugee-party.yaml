@@ -1,0 +1,22 @@
+id: refugee-party
+label: Party to the Refugee Convention
+family: law
+headline: false
+playable: false
+rule: Bound by the 1951 Refugee Convention.
+source:
+  name: UN Treaty Collection
+  url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=V-2&chapter=5&clang=_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: Base list for refugee-nonparty; not played.
+members: [AF, AG, AL, AM, AO, AR, AT, AU, AZ, BA, BE, BF, BG, BI, BJ, BO, BR, BS, BW, BY, BZ, CA, CD, CF, CG, CH, CI, CL, CM, CN, CO, CR, CY, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, ES, ET, FI, FJ, FR, GA, GB, GE, GH, GM, GN, GQ, GR, GT, GW, HN, HR, HT, HU, IE, IL, IR, IS, IT, JM, JP, KE, KG, KH, KN, KR, KZ, LI, LR, LS, LT, LU, LV, MA, MC, MD, ME, MG, MK, ML, MR, MT, MW, MX, MZ, NA, NE, NG, NI, NL, NO, NR, NZ, PA, PE, PG, PH, PL, PT, PY, RO, RS, RU, RW, SB, SC, SD, SE, SI, SK, SL, SN, SO, SR, SS, ST, SV, SZ, TD, TG, TJ, TL, TM, TN, TR, TT, TV, TZ, UA, UG, UY, VA, VC, WS, YE, ZA, ZM, ZW]
+contested:
+- iso: CV
+  note: Joined the 1967 Protocol, which applies the Convention's terms, but not the Convention itself.
+- iso: US
+  note: Joined the 1967 Protocol, which applies the Convention's terms, but not the Convention itself.
+- iso: VE
+  note: Joined the 1967 Protocol, which applies the Convention's terms, but not the Convention itself.
+unknown: []

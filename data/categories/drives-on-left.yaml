@@ -1,0 +1,14 @@
+id: drives-on-left
+label: Drives on the left
+family: society
+headline: true
+rule: Traffic keeps to the left.
+source:
+  name: 'Wikipedia: Left- and right-hand traffic'
+  url: https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AG, AU, BB, BD, BN, BS, BT, BW, CY, DM, FJ, GB, GD, GY, ID, IE, IN, JM, JP, KE, KI, KN, LC, LK, LS, MT, MU, MV, MW, MY, MZ, NA, NP, NR, NZ, PG, PK, SB, SC, SG, SR, SZ, TH, TL, TO, TT, TV, TZ, UG, VC, WS, ZA, ZM, ZW]
+contested: []
+unknown: []

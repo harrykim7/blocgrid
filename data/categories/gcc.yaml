@@ -1,0 +1,14 @@
+id: gcc
+label: Gulf Cooperation Council member
+family: bloc
+headline: true
+rule: Member state of the Gulf Cooperation Council.
+source:
+  name: 'Wikipedia: Gulf Cooperation Council'
+  url: https://en.wikipedia.org/wiki/Gulf_Cooperation_Council
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AE, BH, KW, OM, QA, SA]
+contested: []
+unknown: []

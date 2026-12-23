@@ -1,0 +1,15 @@
+id: caricom
+label: CARICOM member
+family: bloc
+headline: true
+rule: Full member of the Caribbean Community. Associate members do not count.
+source:
+  name: CARICOM
+  url: https://caricom.org/member-states-and-associate-members/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: CARICOM has 15 full members; the 15th is Montserrat, a UK territory outside the 197-country roster.
+members: [AG, BB, BS, BZ, DM, GD, GY, HT, JM, KN, LC, SR, TT, VC]
+contested: []
+unknown: []

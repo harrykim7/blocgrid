@@ -1,0 +1,132 @@
+id: att-party
+label: Party to the Arms Trade Treaty
+family: law
+headline: false
+rule: Bound by the 2014 Arms Trade Treaty today. Signing without ratifying does not count.
+source:
+  name: UN Treaty Collection
+  url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-8&chapter=26&clang=_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+notes: The UN counts 118 parties; the 118th is Niue.
+members:
+  - {iso: AD}
+  - {iso: AF}
+  - {iso: AG}
+  - {iso: AL}
+  - {iso: AR}
+  - {iso: AT}
+  - {iso: AU}
+  - {iso: BA}
+  - {iso: BB}
+  - {iso: BE}
+  - {iso: BF}
+  - {iso: BG}
+  - {iso: BJ}
+  - {iso: BR}
+  - {iso: BS}
+  - {iso: BW}
+  - {iso: BZ}
+  - {iso: CA}
+  - {iso: CF}
+  - {iso: CH}
+  - {iso: CI}
+  - {iso: CL}
+  - {iso: CM}
+  - {iso: CN}
+  - {iso: CO}
+  - {iso: CR}
+  - {iso: CV}
+  - {iso: CY}
+  - {iso: CZ}
+  - {iso: DE}
+  - {iso: DK}
+  - {iso: DM}
+  - {iso: DO}
+  - {iso: EC, from: 2026-05-26}
+  - {iso: EE}
+  - {iso: ES}
+  - {iso: FI}
+  - {iso: FR}
+  - {iso: GA}
+  - {iso: GB}
+  - {iso: GD}
+  - {iso: GE}
+  - {iso: GH}
+  - {iso: GM}
+  - {iso: GN}
+  - {iso: GR}
+  - {iso: GT}
+  - {iso: GW}
+  - {iso: GY}
+  - {iso: HN}
+  - {iso: HR}
+  - {iso: HU}
+  - {iso: IE}
+  - {iso: IS}
+  - {iso: IT}
+  - {iso: JM}
+  - {iso: JP}
+  - {iso: KN}
+  - {iso: KR}
+  - {iso: KZ}
+  - {iso: LB}
+  - {iso: LC}
+  - {iso: LI}
+  - {iso: LR}
+  - {iso: LS}
+  - {iso: LT}
+  - {iso: LU}
+  - {iso: LV}
+  - {iso: MC}
+  - {iso: MD}
+  - {iso: ME}
+  - {iso: MG}
+  - {iso: MK}
+  - {iso: ML}
+  - {iso: MR}
+  - {iso: MT}
+  - {iso: MU}
+  - {iso: MV}
+  - {iso: MW}
+  - {iso: MX}
+  - {iso: MZ}
+  - {iso: NA}
+  - {iso: NE}
+  - {iso: NG}
+  - {iso: NL}
+  - {iso: NO}
+  - {iso: NZ}
+  - {iso: PA}
+  - {iso: PE}
+  - {iso: PH}
+  - {iso: PL}
+  - {iso: PS}
+  - {iso: PT}
+  - {iso: PW}
+  - {iso: PY}
+  - {iso: RO}
+  - {iso: RS}
+  - {iso: SC}
+  - {iso: SE}
+  - {iso: SI}
+  - {iso: SK}
+  - {iso: SL}
+  - {iso: SM}
+  - {iso: SN}
+  - {iso: SR}
+  - {iso: ST}
+  - {iso: SV}
+  - {iso: TD}
+  - {iso: TG}
+  - {iso: TT}
+  - {iso: TV}
+  - {iso: UY}
+  - {iso: VC}
+  - {iso: VU}
+  - {iso: WS}
+  - {iso: ZA}
+  - {iso: ZM}
+contested: []
+unknown: []

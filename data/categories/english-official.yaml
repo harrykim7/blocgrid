@@ -1,0 +1,23 @@
+id: english-official
+label: English is an official language
+family: language
+headline: true
+rule: English is an official or national language of the whole country.
+source:
+  name: 'Wikipedia: List of countries and territories where English is an official language'
+  url: https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: Yes means both Wikipedia and world-countries 5.1.0 list it. In only one of them is contested.
+members: [AG, AU, BB, BS, BW, BZ, CA, CM, DM, FJ, FM, GB, GD, GH, GM, GY, IE, IN, JM, KE, KI, KN, LC, LR, LS, MH, MT, MW, NA, NG, NR, NZ, PG, PH, PK, PW, RW, SB, SC, SD, SG, SL, SS, SZ, TO, TT, TV, TZ, UG, US, VC, VU, WS, ZA, ZM, ZW]
+contested:
+- iso: BI
+  note: Sources differ on whether English is official here.
+- iso: ER
+  note: Sources differ on whether English is official here.
+- iso: MU
+  note: Sources differ on whether English is official here.
+- iso: MY
+  note: Sources differ on whether English is official here.
+unknown: []

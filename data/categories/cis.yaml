@@ -1,0 +1,23 @@
+id: cis
+label: CIS member
+family: bloc
+headline: true
+rule: Member state of the Commonwealth of Independent States. Associate states do not count.
+source:
+  name: 'Wikipedia: Commonwealth of Independent States'
+  url: https://en.wikipedia.org/wiki/Commonwealth_of_Independent_States
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-04-08
+members:
+  - {iso: AM}
+  - {iso: AZ}
+  - {iso: BY}
+  - {iso: KG}
+  - {iso: KZ}
+  - {iso: MD, to: 2027-04-08}
+  - {iso: RU}
+  - {iso: TJ}
+  - {iso: UZ}
+contested: []
+unknown: []

@@ -1,0 +1,18 @@
+id: federation
+label: Federal state
+family: regime
+headline: false
+rule: A federation, where states or regions hold constitutional powers of their own.
+source:
+  name: 'Wikipedia: Federation'
+  url: https://en.wikipedia.org/wiki/Federation
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AE, AR, AT, AU, BA, BE, BR, CA, CH, DE, ET, FM, IN, IQ, KN, MX, MY, NG, NP, PK, RU, SD, SO, SS, US, VE]
+contested:
+- iso: ES
+  note: Spain's regions have wide powers, but its constitution does not call it a federation.
+- iso: ZA
+  note: South Africa has provinces with their own powers, but does not call itself a federation.
+unknown: []

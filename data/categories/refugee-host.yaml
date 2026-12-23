@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: refugee-host
+label: Hosts over 500,000 refugees
+family: people
+headline: false
+rule: Hosts more than 500,000 refugees under the UN refugee agency, in the latest year reported since 2024. Palestine refugees under UNRWA are not counted.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SM.POP.RHCR.EA
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [BD, CD, DE, ES, ET, FR, GB, IR, KE, LB, LY, PK, PL, SD, SS, TD, TR, UG]
+contested: []
+unknown: [AD, BT, FM, GD, JM, KI, KP, LA, MH, MM, MV, NI, PS, SC, SM, ST, TL, TO, TV, TW, VA, VC, WS, XK]

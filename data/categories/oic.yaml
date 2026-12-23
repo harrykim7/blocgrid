@@ -1,0 +1,14 @@
+id: oic
+label: Organisation of Islamic Cooperation member
+family: bloc
+headline: true
+rule: Member state of the Organisation of Islamic Cooperation. Observers do not count.
+source:
+  name: 'Wikipedia: Member states of the Organisation of Islamic Cooperation'
+  url: https://en.wikipedia.org/wiki/Member_states_of_the_Organisation_of_Islamic_Cooperation
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AE, AF, AL, AZ, BD, BF, BH, BJ, BN, CI, CM, DJ, DZ, EG, GA, GM, GN, GW, GY, ID, IQ, IR, JO, KG, KM, KW, KZ, LB, LY, MA, ML, MR, MV, MY, MZ, NE, NG, OM, PK, PS, QA, SA, SD, SL, SN, SO, SR, SY, TD, TG, TJ, TM, TN, TR, UG, UZ, YE]
+contested: []
+unknown: []

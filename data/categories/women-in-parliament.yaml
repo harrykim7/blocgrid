@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: women-in-parliament
+label: Women hold over 40% of parliament
+family: society
+headline: false
+rule: Women held more than 40% of seats in the lower or only house of parliament in 2025.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SG.GEN.PARL.ZS
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AD, AE, AR, AU, BE, BO, CR, CU, CV, DK, DM, EC, ES, ET, FI, GB, IS, MC, MX, NA, NI, NL, NO, NZ, PE, RW, SE, SN, ZA]
+contested: []
+unknown: [AF, BD, ER, GW, HT, KW, MM, NP, PS, SD, TW, VA, XK]

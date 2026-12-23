@@ -1,0 +1,14 @@
+id: artemis-accords
+label: Signed the Artemis Accords
+family: diplomacy
+headline: false
+rule: Has signed the US-led Artemis Accords on exploring space.
+source:
+  name: 'Wikipedia: Artemis Accords'
+  url: https://en.wikipedia.org/wiki/Artemis_Accords
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [AE, AL, AM, AO, AR, AT, AU, BD, BE, BG, BH, BR, BW, CA, CH, CI, CL, CO, CY, CZ, DE, DJ, DK, DO, EC, EE, ES, FI, FR, GB, GR, HR, HU, IE, IL, IN, IS, IT, JO, JP, KR, KZ, LI, LT, LU, LV, MA, MT, MU, MX, MY, NG, NL, NO, NZ, OM, PA, PE, PH, PL, PT, PY, RO, RS, RW, SA, SE, SG, SI, SK, SM, SN, TH, TR, UA, US, UY, UZ, VN]
+contested: []
+unknown: []

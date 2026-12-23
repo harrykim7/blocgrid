@@ -1,0 +1,14 @@
+id: cptpp
+label: CPTPP member
+family: bloc
+headline: false
+rule: Party to the trans-Pacific trade pact (CPTPP) with the agreement in force.
+source:
+  name: 'Wikipedia: Comprehensive and Progressive Agreement for Trans-Pacific Partnership'
+  url: https://en.wikipedia.org/wiki/Comprehensive_and_Progressive_Agreement_for_Trans-Pacific_Partnership
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AU, BN, CA, CL, GB, JP, MX, MY, NZ, PE, SG, VN]
+contested: []
+unknown: []

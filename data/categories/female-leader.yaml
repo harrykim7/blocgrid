@@ -1,0 +1,20 @@
+id: female-leader
+label: Has had a woman as president or prime minister
+family: society
+headline: true
+rule: A woman has been elected or appointed head of state or government. Queens, governors-general and acting leaders do not count.
+source:
+  name: 'Wikipedia: List of elected or appointed female heads of state or government'
+  url: https://en.wikipedia.org/wiki/List_of_elected_or_appointed_female_heads_of_state_or_government
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [AR, AT, AU, BA, BB, BD, BE, BG, BI, BO, BR, CA, CD, CF, CL, CR, DE, DK, DM, EC, EE, ET, FI, FR, GA, GB, GE, GR, GY, HN, HR, HT, HU, ID, IE, IL, IN, IS, IT, JM, JP, KG, KR, LI, LK, LR, LT, LV, MA, MD, MH, MK, ML, MT, MU, MW, MX, NA, NI, NO, NP, NZ, PA, PE, PH, PK, PL, PT, RO, RS, RW, SE, SG, SI, SK, SN, SR, ST, TG, TH, TN, TR, TT, TW, TZ, UA, WS, XK]
+contested:
+- iso: CN
+  note: Soong Ching-ling was named honorary president for her last 12 days in 1981.
+- iso: MM
+  note: Aung San Suu Kyi led the government from 2016 to 2021 as State Counsellor, not as president or prime minister.
+- iso: VA
+  note: A nun has headed the city state's government since 2025, but the Pope holds all executive power.
+unknown: []

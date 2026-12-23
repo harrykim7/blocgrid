@@ -1,0 +1,12 @@
+id: genocide-nonparty
+label: Not party to the Genocide Convention
+family: law
+headline: false
+rule: Has not joined the 1948 Genocide Convention.
+source:
+  name: UN Treaty Collection
+  url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-1&chapter=4&clang=_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+complement_of: genocide-party

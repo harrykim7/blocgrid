@@ -1,0 +1,23 @@
+id: arabic-official
+label: Arabic is an official language
+family: language
+headline: true
+rule: Arabic is an official or national language of the whole country.
+source:
+  name: 'Wikipedia: List of countries and territories where Arabic is an official language'
+  url: https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_Arabic_is_an_official_language
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: Yes means both Wikipedia and world-countries 5.1.0 list it. In only one of them is contested.
+members: [AE, BH, DJ, DZ, EG, IQ, JO, KM, KW, LB, LY, MA, MR, OM, QA, SA, SD, SO, SY, TD, TN, YE]
+contested:
+- iso: ER
+  note: Sources differ on whether Arabic is official here.
+- iso: IL
+  note: Sources differ on whether Arabic is official here.
+- iso: ML
+  note: Sources differ on whether Arabic is official here.
+- iso: PS
+  note: Sources differ on whether Arabic is official here.
+unknown: []

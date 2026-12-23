@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: life-expectancy-over-80
+label: Life expectancy over 80
+family: people
+headline: false
+rule: Life expectancy at birth was above 80 years in 2024.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AD, AE, AT, AU, BE, BH, CA, CH, CL, CR, CY, DE, DK, ES, FI, FR, GB, GR, IE, IL, IS, IT, JP, KR, KW, LI, LU, MC, MT, MV, NL, NO, NZ, OM, PT, QA, SE, SG, SI, SM]
+contested: []
+unknown: [TW, VA]

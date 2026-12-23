@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: population-shrinking
+label: Shrinking population
+family: people
+headline: false
+rule: Its population fell in 2025, counting migration.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SP.POP.GROW
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AL, BA, BG, BY, CN, CU, DM, EE, GR, HU, IT, JM, JO, JP, KR, KW, LK, LV, MC, MD, ME, MH, MK, MU, NP, PL, PW, QA, RO, RS, RU, SK, TH, TO, TT, TV, UY, VC, XK]
+contested: []
+unknown: [TW, VA]

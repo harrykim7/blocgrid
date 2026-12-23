@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: remittances-over-10
+label: Remittances over 10% of GDP
+family: economy
+headline: false
+rule: Money sent home from abroad was worth more than 10% of GDP, in the latest year reported since 2023.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [BA, CV, EG, GE, GM, GT, HN, HT, JM, KG, KM, LB, LR, LS, MH, NI, NP, SV, TJ, TO, UZ, WS, XK]
+contested: []
+unknown: [AE, AF, BB, BH, BN, CF, CG, CU, ER, FM, GA, GQ, IR, KP, LI, LY, MC, MM, NZ, SG, SO, SS, SY, TD, TG, TM, TW, VA, VN, VU, YE]

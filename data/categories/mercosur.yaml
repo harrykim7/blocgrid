@@ -1,0 +1,16 @@
+id: mercosur
+label: Mercosur member
+family: bloc
+headline: true
+rule: Full member of Mercosur. Associate members do not count.
+source:
+  name: 'Wikipedia: Mercosur'
+  url: https://en.wikipedia.org/wiki/Mercosur
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AR, BO, BR, PY, UY]
+contested:
+- iso: VE
+  note: Venezuela is a member but has been suspended.
+unknown: []

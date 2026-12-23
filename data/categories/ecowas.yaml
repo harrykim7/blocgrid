@@ -1,0 +1,15 @@
+id: ecowas
+label: ECOWAS member
+family: bloc
+headline: true
+rule: Member state of the Economic Community of West African States.
+source:
+  name: ECOWAS
+  url: https://www.ecowas.int/member-states/
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: Read from the ECOWAS page, which matches Wikipedia. Guinea-Bissau is suspended but is still a member.
+members: [BJ, CI, CV, GH, GM, GN, GW, LR, NG, SL, SN, TG]
+contested: []
+unknown: []

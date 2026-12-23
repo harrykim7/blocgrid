@@ -1,0 +1,14 @@
+id: francophonie
+label: Francophonie member
+family: bloc
+headline: true
+rule: Full member of the Organisation internationale de la Francophonie. Associates and observers do not count.
+source:
+  name: 'Wikipedia: Member states of the Organisation internationale de la Francophonie'
+  url: https://en.wikipedia.org/wiki/Member_states_of_the_Organisation_internationale_de_la_Francophonie
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AD, AL, AM, BE, BF, BG, BI, BJ, CA, CD, CF, CG, CH, CI, CM, CV, CY, DJ, DM, EG, FR, GA, GH, GN, GQ, GR, GW, HT, KH, KM, LA, LB, LC, LU, MA, MC, MD, MG, MK, ML, MR, MU, NE, RO, RW, SC, SN, ST, TD, TG, TN, VN, VU]
+contested: []
+unknown: []

@@ -11,7 +11,7 @@ from pipeline.roster import ROOT, load_roster
 
 CATEGORY_DIR = ROOT / "data/categories"
 FAMILIES = {"bloc", "law", "un", "security", "regime", "diplomacy", "history",
-            "economy", "geography"}
+            "economy", "geography", "society", "people", "language"}
 REQUIRED = {"id", "label", "family", "rule", "source", "review_by"}
 OPTIONAL = {"headline", "members", "contested", "unknown", "complement_of", "notes",
             "playable"}

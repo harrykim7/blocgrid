@@ -15,7 +15,7 @@ def test_check_lists_every_category(capsys):
     assert "brics" in out and "10 yes" in out
     assert "contested: Saudi Arabia" in out
     assert "review by 2027-06-30" in out
-    assert "59 categories" in out
+    assert "107 categories" in out
 
 
 def test_check_flags_categories_past_review(capsys):

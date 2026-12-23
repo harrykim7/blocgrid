@@ -2,7 +2,7 @@
 var Game = (() => {
   const SITE_NAME = "BlocGrid";
   const GUESSES = 10, MIN_ANSWERS = 3, MAX_PER_FAMILY = 2, SUBSET_LIMIT = 0.95;
-  const CANDIDATES = 40; // valid grids to compare before keeping the best one
+  const CANDIDATES = 12; // valid grids to compare before keeping the best one
   const TIERS = [
     { min: 25, name: "Headline", icon: "🟦" },
     { min: 10, name: "Briefing", icon: "📄" },

@@ -1,0 +1,14 @@
+id: eac
+label: East African Community member
+family: bloc
+headline: true
+rule: Partner state of the East African Community.
+source:
+  name: 'Wikipedia: East African Community'
+  url: https://en.wikipedia.org/wiki/East_African_Community
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [BI, CD, KE, RW, SO, SS, TZ, UG]
+contested: []
+unknown: []

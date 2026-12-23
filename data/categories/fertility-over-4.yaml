@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: fertility-over-4
+label: More than 4 births per woman
+family: people
+headline: false
+rule: The fertility rate was above 4 births per woman in 2024.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AF, AO, BF, BI, BJ, CD, CF, CG, CI, CM, GN, GQ, ML, MR, MZ, NE, NG, SD, SO, TD, TG, TZ, UG, YE, ZM]
+contested: []
+unknown: [TW, VA]

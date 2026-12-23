@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: gdp-per-person-over-50k
+label: GDP per person over $50,000
+family: economy
+headline: false
+rule: GDP per person was above 50,000 current US dollars, in the latest year reported since 2024.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AD, AE, AT, AU, BE, CA, CH, DE, DK, FI, GB, IE, IL, IS, LI, LU, MC, NL, NO, QA, SE, SG, US]
+contested: []
+unknown: [CU, ER, KP, SM, SS, SY, TW, VA, YE]

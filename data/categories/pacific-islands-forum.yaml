@@ -1,0 +1,15 @@
+id: pacific-islands-forum
+label: Pacific Islands Forum member
+family: bloc
+headline: false
+rule: Member of the Pacific Islands Forum.
+source:
+  name: 'Wikipedia: Pacific Islands Forum'
+  url: https://en.wikipedia.org/wiki/Pacific_Islands_Forum
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: The Forum has 18 members; Cook Islands, Niue, French Polynesia and New Caledonia are outside the 197-country roster.
+members: [AU, FJ, FM, KI, MH, NR, NZ, PG, PW, SB, TO, TV, VU, WS]
+contested: []
+unknown: []

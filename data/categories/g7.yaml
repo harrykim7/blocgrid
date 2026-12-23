@@ -1,0 +1,14 @@
+id: g7
+label: G7 member
+family: bloc
+headline: true
+rule: One of the seven member countries of the G7. The EU takes part but is not counted.
+source:
+  name: 'Wikipedia: G7'
+  url: https://en.wikipedia.org/wiki/G7
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [CA, DE, FR, GB, IT, JP, US]
+contested: []
+unknown: []

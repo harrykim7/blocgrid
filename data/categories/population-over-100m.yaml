@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: population-over-100m
+label: Over 100 million people
+family: people
+headline: false
+rule: Had more than 100 million people in 2025.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SP.POP.TOTL
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [BD, BR, CD, CN, EG, ET, ID, IN, JP, MX, NG, PH, PK, RU, US, VN]
+contested: []
+unknown: [TW, VA]

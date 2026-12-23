@@ -1,0 +1,25 @@
+id: french-official
+label: French is an official language
+family: language
+headline: true
+rule: French is an official or national language of the whole country.
+source:
+  name: 'Wikipedia: List of countries and territories where French is an official language'
+  url: https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_French_is_an_official_language
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: Yes means both Wikipedia and world-countries 5.1.0 list it. In only one of them is contested.
+members: [BE, BI, BJ, CA, CD, CF, CG, CH, CI, CM, DJ, FR, GA, GN, GQ, HT, KM, LU, MC, MG, RW, SC, SN, TD, TG, VU]
+contested:
+- iso: BF
+  note: Sources differ on whether French is official here.
+- iso: LB
+  note: Sources differ on whether French is official here.
+- iso: ML
+  note: Sources differ on whether French is official here.
+- iso: MU
+  note: Sources differ on whether French is official here.
+- iso: NE
+  note: Sources differ on whether French is official here.
+unknown: []

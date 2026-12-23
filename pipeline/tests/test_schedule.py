@@ -43,10 +43,11 @@ def test_no_pair_twice_within_60_days(days):
     assert max(pairs.values()) == 1
 
 
-def test_every_headline_at_least_twice(cats, days):
+def test_every_headline_turns_up(cats, days):
+    # More than 30 headlines cannot each appear twice in 60 days.
     heads = Counter(b.headline for b in days)
     assert set(heads) == {c.id for c in cats.values() if c.headline}
-    assert min(heads.values()) >= 2
+    assert max(heads.values()) - min(heads.values()) <= 1
 
 
 def test_same_seed_same_schedule(cats, days):

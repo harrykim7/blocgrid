@@ -1,0 +1,14 @@
+id: world-cup-host
+label: Has hosted the men's World Cup
+family: society
+headline: true
+rule: Has already hosted the men's football World Cup, up to 2026. England counts for the United Kingdom.
+source:
+  name: 'Wikipedia: List of FIFA World Cup hosts'
+  url: https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_hosts
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2030-06-01
+members: [AR, BR, CA, CH, CL, DE, ES, FR, GB, IT, JP, KR, MX, QA, RU, SE, US, UY, ZA]
+contested: []
+unknown: []

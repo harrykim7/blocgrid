@@ -1,0 +1,170 @@
+id: genocide-party
+label: Party to the Genocide Convention
+family: law
+headline: false
+playable: false
+rule: Bound by the 1948 Genocide Convention.
+source:
+  name: UN Treaty Collection
+  url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-1&chapter=4&clang=_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-12-31
+notes: Base list for genocide-nonparty; not played.
+members:
+  - {iso: AD}
+  - {iso: AE}
+  - {iso: AF}
+  - {iso: AG}
+  - {iso: AL}
+  - {iso: AM}
+  - {iso: AR}
+  - {iso: AT}
+  - {iso: AU}
+  - {iso: AZ}
+  - {iso: BA}
+  - {iso: BB}
+  - {iso: BD}
+  - {iso: BE}
+  - {iso: BF}
+  - {iso: BG}
+  - {iso: BH}
+  - {iso: BI}
+  - {iso: BJ}
+  - {iso: BO}
+  - {iso: BR}
+  - {iso: BS}
+  - {iso: BY}
+  - {iso: BZ}
+  - {iso: CA}
+  - {iso: CD}
+  - {iso: CH}
+  - {iso: CI}
+  - {iso: CL}
+  - {iso: CN}
+  - {iso: CO}
+  - {iso: CR}
+  - {iso: CU}
+  - {iso: CV}
+  - {iso: CY}
+  - {iso: CZ}
+  - {iso: DE}
+  - {iso: DJ, from: 2026-05-26}
+  - {iso: DK}
+  - {iso: DM}
+  - {iso: DZ}
+  - {iso: EC}
+  - {iso: EE}
+  - {iso: EG}
+  - {iso: ES}
+  - {iso: ET}
+  - {iso: FI}
+  - {iso: FJ}
+  - {iso: FR}
+  - {iso: GA}
+  - {iso: GB}
+  - {iso: GE}
+  - {iso: GH}
+  - {iso: GM}
+  - {iso: GN}
+  - {iso: GR}
+  - {iso: GT}
+  - {iso: GW}
+  - {iso: HN}
+  - {iso: HR}
+  - {iso: HT}
+  - {iso: HU}
+  - {iso: IE}
+  - {iso: IL}
+  - {iso: IN}
+  - {iso: IQ}
+  - {iso: IR}
+  - {iso: IS}
+  - {iso: IT}
+  - {iso: JM}
+  - {iso: JO}
+  - {iso: KG}
+  - {iso: KH}
+  - {iso: KM}
+  - {iso: KP}
+  - {iso: KR}
+  - {iso: KW}
+  - {iso: KZ}
+  - {iso: LA}
+  - {iso: LB}
+  - {iso: LI}
+  - {iso: LK}
+  - {iso: LR}
+  - {iso: LS}
+  - {iso: LT}
+  - {iso: LU}
+  - {iso: LV}
+  - {iso: LY}
+  - {iso: MA}
+  - {iso: MC}
+  - {iso: MD}
+  - {iso: ME}
+  - {iso: MK}
+  - {iso: ML}
+  - {iso: MM}
+  - {iso: MN}
+  - {iso: MT}
+  - {iso: MU}
+  - {iso: MV}
+  - {iso: MW}
+  - {iso: MX}
+  - {iso: MY}
+  - {iso: MZ}
+  - {iso: NA}
+  - {iso: NG}
+  - {iso: NI}
+  - {iso: NL}
+  - {iso: NO}
+  - {iso: NP}
+  - {iso: NZ}
+  - {iso: PA}
+  - {iso: PE}
+  - {iso: PG}
+  - {iso: PH}
+  - {iso: PK}
+  - {iso: PL}
+  - {iso: PS}
+  - {iso: PT}
+  - {iso: PY}
+  - {iso: RO}
+  - {iso: RS}
+  - {iso: RU}
+  - {iso: RW}
+  - {iso: SA}
+  - {iso: SC}
+  - {iso: SD}
+  - {iso: SE}
+  - {iso: SG}
+  - {iso: SI}
+  - {iso: SK}
+  - {iso: SM}
+  - {iso: SN}
+  - {iso: SV}
+  - {iso: SY}
+  - {iso: TG}
+  - {iso: TJ}
+  - {iso: TM}
+  - {iso: TN}
+  - {iso: TO}
+  - {iso: TR}
+  - {iso: TT}
+  - {iso: TZ}
+  - {iso: UA}
+  - {iso: UG}
+  - {iso: US}
+  - {iso: UY}
+  - {iso: UZ}
+  - {iso: VC}
+  - {iso: VE}
+  - {iso: VN}
+  - {iso: YE}
+  - {iso: ZA}
+  - {iso: ZM}
+  - {iso: ZW}
+contested: []
+unknown: []

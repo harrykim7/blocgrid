@@ -1,0 +1,15 @@
+id: death-penalty
+label: Death penalty still in law
+family: society
+headline: true
+rule: Its law allows the death penalty for ordinary crimes, even if no one has been executed for years.
+source:
+  name: 'Wikipedia: Capital punishment by country'
+  url: https://en.wikipedia.org/wiki/Capital_punishment_by_country
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-06-30
+notes: Counts countries that execute and those that keep the penalty but have stopped using it. Eight that keep it only for exceptional crimes such as in wartime are a no.
+members: [AE, AF, AG, BB, BD, BH, BN, BS, BW, BY, BZ, CD, CM, CN, CU, DM, DZ, EG, ER, ET, GD, GH, GM, GY, ID, IL, IN, IQ, IR, JM, JO, JP, KE, KM, KN, KP, KR, KW, LA, LC, LK, LR, LS, LY, MA, ML, MM, MR, MV, MW, MY, NE, NG, OM, PK, PS, QA, RU, SA, SD, SG, SO, SS, SY, SZ, TH, TJ, TN, TO, TT, TW, TZ, UG, US, VC, VN, YE]
+contested: []
+unknown: []

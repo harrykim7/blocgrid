@@ -1,0 +1,12 @@
+id: wto-nonmember
+label: Not in the WTO
+family: law
+headline: false
+rule: Not a member of the World Trade Organization. Observers and applicants count as outside it.
+source:
+  name: 'Wikipedia: Member states of the World Trade Organization'
+  url: https://en.wikipedia.org/wiki/Member_states_of_the_World_Trade_Organization
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+complement_of: wto-member

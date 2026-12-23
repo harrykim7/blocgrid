@@ -1,0 +1,107 @@
+id: death-penalty-treaty
+label: Party to the UN treaty against the death penalty
+family: law
+headline: false
+rule: Bound by the Second Optional Protocol to the UN's civil and political rights covenant, which abolishes the death penalty.
+source:
+  name: UN Treaty Collection
+  url: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-12&chapter=4&clang=_en
+  licence: Facts from an official list
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members:
+  - {iso: AD}
+  - {iso: AL}
+  - {iso: AM}
+  - {iso: AO}
+  - {iso: AR}
+  - {iso: AT}
+  - {iso: AU}
+  - {iso: AZ}
+  - {iso: BA}
+  - {iso: BE}
+  - {iso: BG}
+  - {iso: BJ}
+  - {iso: BO}
+  - {iso: BR}
+  - {iso: CA}
+  - {iso: CH}
+  - {iso: CI}
+  - {iso: CL}
+  - {iso: CO}
+  - {iso: CR}
+  - {iso: CV}
+  - {iso: CY}
+  - {iso: CZ}
+  - {iso: DE}
+  - {iso: DJ}
+  - {iso: DK}
+  - {iso: DO}
+  - {iso: EC}
+  - {iso: EE}
+  - {iso: ES}
+  - {iso: FI}
+  - {iso: FR}
+  - {iso: GA}
+  - {iso: GB}
+  - {iso: GE}
+  - {iso: GM}
+  - {iso: GR}
+  - {iso: GW}
+  - {iso: HN}
+  - {iso: HR}
+  - {iso: HU}
+  - {iso: IE}
+  - {iso: IS}
+  - {iso: IT}
+  - {iso: KG}
+  - {iso: KZ}
+  - {iso: LI}
+  - {iso: LR}
+  - {iso: LT}
+  - {iso: LU}
+  - {iso: LV}
+  - {iso: MC}
+  - {iso: MD}
+  - {iso: ME}
+  - {iso: MG}
+  - {iso: MK}
+  - {iso: MN}
+  - {iso: MT}
+  - {iso: MX}
+  - {iso: MZ}
+  - {iso: NA}
+  - {iso: NI}
+  - {iso: NL}
+  - {iso: NO}
+  - {iso: NP}
+  - {iso: NZ}
+  - {iso: PA}
+  - {iso: PH}
+  - {iso: PL}
+  - {iso: PS}
+  - {iso: PT}
+  - {iso: PY}
+  - {iso: RO}
+  - {iso: RS}
+  - {iso: RW}
+  - {iso: SC}
+  - {iso: SE}
+  - {iso: SI}
+  - {iso: SK}
+  - {iso: SL, from: 2027-02-22}
+  - {iso: SM}
+  - {iso: ST}
+  - {iso: SV}
+  - {iso: TG}
+  - {iso: TL}
+  - {iso: TM}
+  - {iso: TR}
+  - {iso: UA}
+  - {iso: UY}
+  - {iso: UZ}
+  - {iso: VE}
+  - {iso: ZA}
+  - {iso: ZM}
+contested: []
+unknown: []

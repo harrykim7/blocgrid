@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: population-under-1m
+label: Under 1 million people
+family: people
+headline: false
+rule: Had fewer than 1 million people in 2025.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/SP.POP.TOTL
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AD, AG, BB, BN, BS, BT, BZ, CV, DM, FJ, FM, GD, GY, IS, KI, KM, KN, LC, LI, LU, MC, ME, MH, MT, MV, NR, PW, SB, SC, SM, SR, ST, TO, TV, VC, VU, WS]
+contested: []
+unknown: [TW, VA]

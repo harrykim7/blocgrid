@@ -1,0 +1,14 @@
+id: nuclear-power
+label: Has a working nuclear power reactor
+family: economy
+headline: true
+rule: Has at least one nuclear power reactor in use. Reactors being built or suspended do not count.
+source:
+  name: 'Wikipedia: Nuclear power by country'
+  url: https://en.wikipedia.org/wiki/Nuclear_power_by_country
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-06-30
+members: [AE, AM, AR, BD, BE, BG, BR, BY, CA, CH, CN, CZ, ES, FI, FR, GB, HU, IN, IR, JP, KR, MX, NL, PK, RO, RU, SE, SI, SK, UA, US, ZA]
+contested: []
+unknown: []

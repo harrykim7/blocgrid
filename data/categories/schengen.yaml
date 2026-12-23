@@ -1,0 +1,14 @@
+id: schengen
+label: In the Schengen Area
+family: bloc
+headline: true
+rule: Full member of the Schengen Area. Microstates with open borders that have not joined do not count.
+source:
+  name: 'Wikipedia: Schengen Area'
+  url: https://en.wikipedia.org/wiki/Schengen_Area
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AT, BE, BG, CH, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK]
+contested: []
+unknown: []

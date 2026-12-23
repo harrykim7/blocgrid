@@ -5,7 +5,7 @@ const DATA = require("./data.js");
 
 const DAY = "2027-01-04";
 const world = Game.prepare(DATA, DAY);
-const grids = Array.from({ length: 300 }, (_, n) => Game.makeGrid(world, Game.seeded(n)));
+const grids = Array.from({ length: 1000 }, (_, n) => Game.makeGrid(world, Game.seeded(n)));
 const ids = g => [...g.rows, ...g.cols];
 
 test("every grid follows the plan's board rules", () => {
@@ -27,10 +27,10 @@ test("every grid follows the plan's board rules", () => {
 });
 
 test("refreshing gives a different grid each time", () => {
-  assert.equal(new Set(grids.map(g => [...ids(g)].sort().join())).size, 300);
+  assert.equal(new Set(grids.map(g => [...ids(g)].sort().join())).size, 1000);
 });
 
-test("every headline and nearly every category turns up", () => {
+test("every headline and every category turns up", () => {
   const heads = Object.values(world.cats).filter(c => c.headline).map(c => c.id);
   assert.deepEqual(new Set(grids.map(g => g.headline)), new Set(heads));
   const seen = new Set(grids.flatMap(ids));

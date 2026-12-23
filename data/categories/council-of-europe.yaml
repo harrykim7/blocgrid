@@ -1,0 +1,14 @@
+id: council-of-europe
+label: Council of Europe member
+family: bloc
+headline: true
+rule: Member state of the Council of Europe, the human rights body in Strasbourg. It is separate from the EU.
+source:
+  name: 'Wikipedia: Member states of the Council of Europe'
+  url: https://en.wikipedia.org/wiki/Member_states_of_the_Council_of_Europe
+  licence: CC BY-SA 4.0 (facts only)
+  accessed: 2026-12-23
+review_by: 2027-12-31
+members: [AD, AL, AM, AT, AZ, BA, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GE, GR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MC, MD, ME, MK, MT, NL, NO, PL, PT, RO, RS, SE, SI, SK, SM, TR, UA]
+contested: []
+unknown: []

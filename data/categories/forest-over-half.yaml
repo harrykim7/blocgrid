@@ -1,0 +1,15 @@
+# Written by pipeline/derive.py. Do not edit by hand.
+id: forest-over-half
+label: More than half forest
+family: geography
+headline: false
+rule: Forest covers more than 50% of its land, in the latest year reported since 2023.
+source:
+  name: World Bank, World Development Indicators
+  licence: CC BY 4.0
+  url: https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+  accessed: 2026-12-23
+review_by: 2027-07-31
+members: [AO, BN, BO, BR, BS, BT, BZ, CD, CF, CG, CO, CR, DM, EE, FI, FJ, FM, GA, GD, GQ, GW, GY, HN, ID, JM, JP, KP, KR, LA, LC, LR, LV, ME, MH, MY, PA, PE, PG, PW, RU, SB, SC, SE, SI, SR, ST, TL, VC, VE, VU, WS, ZM]
+contested: []
+unknown: [TW, VA, XK]

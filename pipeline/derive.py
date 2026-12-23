@@ -18,7 +18,7 @@ from datetime import date
 import yaml
 
 from pipeline.categories import CATEGORY_DIR, State
-from pipeline.roster import ROOT, load_roster, resolve
+from pipeline.roster import ROOT, SOURCE, load_roster, resolve
 
 RAW = ROOT / "data/raw"
 OWID = "https://ourworldindata.org/grapher/{}.csv?v=1&csvType=full&useColumnShortNames=true"
@@ -34,7 +34,16 @@ RAW_FILES = {
 } | {f"html/fuel{y}.json":
      f"{WB}/all/indicator/TX.VAL.FUEL.ZS.UN?format=json&date={y}&per_page=400"
      for y in FUEL_YEARS}
-OPS = {">": operator.gt, ">=": operator.ge, "==": operator.eq}
+# name -> (World Bank indicator, years to ask for)
+INDICATORS = {
+    "pop": ("SP.POP.TOTL", "2023:2025"), "growth": ("SP.POP.GROW", "2023:2025"),
+    "life": ("SP.DYN.LE00.IN", "2022:2025"), "fert": ("SP.DYN.TFRT.IN", "2022:2025"),
+    "women": ("SG.GEN.PARL.ZS", "2023:2025"), "forest": ("AG.LND.FRST.ZS", "2020:2025"),
+    "remit": ("BX.TRF.PWKR.DT.GD.ZS", "2022:2025"), "gdppc": ("NY.GDP.PCAP.CD", "2023:2025"),
+    "refg": ("SM.POP.RHCR.EA", "2022:2025")}
+RAW_FILES |= {f"html/{n}.json": f"{WB}/all/indicator/{code}?format=json&date={years}&per_page=2000"
+              for n, (code, years) in INDICATORS.items()}
+OPS = {">": operator.gt, ">=": operator.ge, "<": operator.lt, "==": operator.eq}
 
 
 def _values(rows: list[dict], column: str) -> dict[str, object]:
@@ -219,6 +228,35 @@ def datasets() -> list[dict]:
         WDI | {"url": "https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN"},
         derive_threshold(fuel, "v", ">", 50), date(2027, 7, 31),
         closest(fuel, "v", 50))
+    for id, label, family, name, since, op, cut, rule in [
+            ("population-over-100m", "Over 100 million people", "people", "pop", 2025, ">", 1e8,
+             "Had more than 100 million people in 2025."),
+            ("population-under-1m", "Under 1 million people", "people", "pop", 2025, "<", 1e6,
+             "Had fewer than 1 million people in 2025."),
+            ("population-shrinking", "Shrinking population", "people", "growth", 2025, "<", 0,
+             "Its population fell in 2025, counting migration."),
+            ("life-expectancy-over-80", "Life expectancy over 80", "people", "life", 2024, ">", 80,
+             "Life expectancy at birth was above 80 years in 2024."),
+            ("fertility-over-4", "More than 4 births per woman", "people", "fert", 2024, ">", 4,
+             "The fertility rate was above 4 births per woman in 2024."),
+            ("women-in-parliament", "Women hold over 40% of parliament", "society", "women", 2025, ">", 40,
+             "Women held more than 40% of seats in the lower or only house of parliament in 2025."),
+            ("forest-over-half", "More than half forest", "geography", "forest", 2023, ">", 50,
+             "Forest covers more than 50% of its land, in the latest year reported since 2023."),
+            ("remittances-over-10", "Remittances over 10% of GDP", "economy", "remit", 2023, ">", 10,
+             "Money sent home from abroad was worth more than 10% of GDP, in the latest year reported since 2023."),
+            ("gdp-per-person-over-50k", "GDP per person over $50,000", "economy", "gdppc", 2024, ">", 50000,
+             "GDP per person was above 50,000 current US dollars, in the latest year reported since 2024."),
+            ("refugee-host", "Hosts over 500,000 refugees", "people", "refg", 2024, ">", 500000,
+             "Hosts more than 500,000 refugees under the UN refugee agency, in the latest year reported since 2024. Palestine refugees under UNRWA are not counted.")]:
+        have = world_bank([name], since)
+        add(id, label, family, rule,
+            WDI | {"url": f"https://data.worldbank.org/indicator/{INDICATORS[name][0]}"},
+            derive_threshold(have, "v", op, cut), date(2027, 7, 31), closest(have, "v", cut))
+    area = [{"iso": r_["cca2"], "v": r_["area"]} for r_ in json.loads(SOURCE.read_text(encoding="utf-8"))
+            if r_["cca2"] in r]
+    add("largest-20", "Top 20 by area", "geography", "Among the 20 largest countries by total area.",
+        BORDERS, derive_top_n(area, "v", 20), date(2028, 1, 31))
     borders = _borders()
     add("landlocked", "Landlocked", "geography", "Has no coast on the open sea.", BORDERS,
         {i: "yes" if c.landlocked else "no" for i, c in r.items()}, date(2028, 1, 31))
