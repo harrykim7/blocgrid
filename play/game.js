@@ -3,13 +3,14 @@ var Game = (() => {
   const SITE_NAME = "BlocGrid";
   const GUESSES = 10, MIN_ANSWERS = 3, MAX_PER_FAMILY = 2, SUBSET_LIMIT = 0.95;
   const CANDIDATES = 12; // valid grids to compare before keeping the best one
+  const PRIOR_WEIGHT = 50; // the estimate counts as much as this many players
   const TIERS = [
-    { min: 25, name: "Headline", icon: "🟦" },
-    { min: 10, name: "Briefing", icon: "📄" },
-    { min: 5, name: "Cable", icon: "📨" },
-    { min: 2, name: "Backchannel", icon: "🤝" },
-    { min: 0.5, name: "Classified", icon: "🗝️" },
-    { min: 0, name: "Top Secret", icon: "🕶️" },
+    { min: 25, name: "Headline", icon: "🟦", colour: "#3b6fe0" },
+    { min: 10, name: "Briefing", icon: "🟩", colour: "#2e9e6b" },
+    { min: 5, name: "Cable", icon: "🟨", colour: "#e0b100" },
+    { min: 2, name: "Backchannel", icon: "🟧", colour: "#ee7d22" },
+    { min: 0.5, name: "Classified", icon: "🟥", colour: "#dc3b3b" },
+    { min: 0, name: "Top Secret", icon: "🟪", colour: "#8a4fd0" },
   ];
 
   /** Every category as it stands on one day (YYYY-MM-DD). */
@@ -114,11 +115,11 @@ var Game = (() => {
     }
     const fame = iso => world.countries[iso].views ** 0.75;
     const total = [...yes, ...Object.keys(notes)].reduce((sum, iso) => sum + fame(iso), 0);
-    const share = iso => 100 * fame(iso) / total;
+    const estimate = iso => 100 * fame(iso) / total;
     return {
-      yes: Object.fromEntries(yes.map(iso => [iso, share(iso)])),
+      yes: Object.fromEntries(yes.map(iso => [iso, estimate(iso)])),
       contested: Object.fromEntries(Object.entries(notes)
-        .map(([iso, note]) => [iso, { share: share(iso), note }])),
+        .map(([iso, note]) => [iso, { share: estimate(iso), note }])),
       unknown,
     };
   }
@@ -156,18 +157,47 @@ var Game = (() => {
     if (cell.unknown.includes(iso)) return say("unknown");
     const next = { ...state, guesses: state.guesses - 1 };
     const disputed = cell.contested[iso];
-    const share = disputed ? disputed.share : cell.yes[iso];
+    const part = disputed ? disputed.share : cell.yes[iso];
     let out;
-    if (share === undefined) {
+    if (part === undefined) {
       next.wrong = state.wrong.map((w, i) => i === n ? [...w, iso] : w);
       out = { result: "wrong" };
     } else {
       const note = disputed ? disputed.note : "";
-      next.cells = state.cells.map((c, i) => i === n ? { iso, share, note } : c);
-      out = { result: disputed ? "contested" : "correct", share, note };
+      next.cells = state.cells.map((c, i) => i === n ? { iso, share: part, note } : c);
+      out = { result: disputed ? "contested" : "correct", share: part, note };
     }
     next.over = next.cells.every(Boolean) || (!state.unlimited && next.guesses <= 0);
     return [next, out];
+  }
+
+  const pairKey = (a, b) => [a, b].sort().join("~");
+
+  /** Of `total` players, `n` said this; the estimate (out of 100) fills in for too few. */
+  const share = (n, total, prior) =>
+    (100 * n + PRIOR_WEIGHT * prior) / (total + PRIOR_WEIGHT);
+
+  /** A cell with its estimated shares updated by real counts, {iso: players}. */
+  function live(cell, counts) {
+    const all = [...Object.keys(cell.yes), ...Object.keys(cell.contested)];
+    const players = all.reduce((sum, iso) => sum + (counts[iso] || 0), 0);
+    const now = (iso, prior) => share(counts[iso] || 0, players, prior);
+    return {
+      ...cell, players,
+      yes: Object.fromEntries(Object.entries(cell.yes).map(([iso, p]) => [iso, now(iso, p)])),
+      contested: Object.fromEntries(Object.entries(cell.contested)
+        .map(([iso, c]) => [iso, { ...c, share: now(iso, c.share) }])),
+    };
+  }
+
+  /** Swap a filled square's estimate for its share among real players. */
+  function reshare(state, n, counts) {
+    const got = state.cells[n];
+    if (!got) return state;
+    const cell = live(state.grid.cells[n], counts);
+    const now = cell.yes[got.iso] ?? cell.contested[got.iso].share;
+    return { ...state, cells: state.cells.map((c, i) =>
+      i === n ? { ...c, share: now, players: cell.players } : c) };
   }
 
   /** Starts at 900. Each filled cell swaps 100 for its share. Lower is better. */
@@ -206,12 +236,12 @@ var Game = (() => {
   }
 
   function shareText(state) {
-    const icons = state.cells.map(c => c ? tier(c.share).icon : "⬛");
+    const icons = state.cells.map(c => c ? tier(c.share).icon : "⬜");
     const rows = [0, 3, 6].map(i => icons.slice(i, i + 3).join(""));
     return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...rows].join("\n");
   }
 
   return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, start, guess,
-    score, tier, percent, normalise, search, shareText };
+    score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
 })();
 if (typeof module !== "undefined") module.exports = Game;

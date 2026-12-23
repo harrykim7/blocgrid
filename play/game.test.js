@@ -112,10 +112,38 @@ test("search finds countries by the names people type", () => {
 test("share text", () => {
   let s = Game.start(toy);
   [s] = Game.guess(s, 0, "FR"); [s] = Game.guess(s, 4, "DE");
-  assert.equal(Game.shareText(s), "BlocGrid · 766\n🟦⬛⬛\n⬛📨⬛\n⬛⬛⬛");
+  assert.equal(Game.shareText(s), "BlocGrid · 766\n🟦⬜⬜\n⬜🟨⬜\n⬜⬜⬜");
 });
 
 test("a displayed share never contradicts its tier", () => {
   assert.deepEqual([24.96, 10, 9.99, 4.97, 0.49, 0.04].map(Game.percent),
     ["24%", "10%", "9.9%", "4.9%", "0.4%", "under 0.1%"]);
+});
+
+test("share blends real answers with the estimate", () => {
+  assert.equal(Game.share(0, 0, 20), 20);
+  assert.equal(Game.share(10, 50, 20), 20);
+  assert.equal(Game.share(50, 950, 10), 5.5);
+});
+
+test("live counts change a cell's shares, which still add up to 100", () => {
+  const live = Game.live(cell, { FR: 5, DE: 40, PL: 5, US: 900 });
+  assert.equal(live.players, 50); // US is not an answer here, so it is ignored
+  assert.equal(live.yes.DE, 42.75); // (40 + 50 x 0.055) / 100
+  assert.equal(live.contested.PL.note, "Disputed.");
+  assert.ok(Math.abs(live.yes.FR + live.yes.DE + live.contested.PL.share - 100) < 1e-9);
+  assert.deepEqual(Game.live(cell, {}).yes, cell.yes);
+});
+
+test("a filled square takes the live share it had when it was guessed", () => {
+  let [s] = Game.guess(Game.start(toy), 0, "DE");
+  s = Game.reshare(s, 0, { DE: 50 });
+  assert.equal(s.cells[0].share, 52.75);
+  assert.equal(s.cells[0].players, 50);
+  assert.equal(Game.reshare(s, 3, { DE: 50 }), s);
+});
+
+test("a pair has one name whichever way round it is", () => {
+  assert.equal(Game.pairKey("nato", "g7"), "g7~nato");
+  assert.equal(Game.pairKey("g7", "nato"), "g7~nato");
 });

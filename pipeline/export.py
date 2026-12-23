@@ -1,4 +1,5 @@
 """Write the data the playable page needs, and pack the game into one file."""
+import base64
 import json
 import re
 from pathlib import Path
@@ -7,6 +8,7 @@ from pipeline.categories import Span, load_all
 from pipeline.roster import ROOT, load_roster
 
 PLAY = ROOT / "play"
+SITE = ROOT / "site"
 PAGE_DATA = PLAY / "data.js"
 
 
@@ -37,6 +39,10 @@ def pack() -> Path:
     page = re.sub(r'<script src="(.+?)"></script>',
                   lambda m: f"<script>\n{(PLAY / m[1]).read_text(encoding='utf-8')}</script>",
                   (PLAY / "template.html").read_text(encoding="utf-8"))
+    font = base64.b64encode((PLAY / "font.woff2").read_bytes()).decode()
+    page = page.replace("url(font.woff2)", f"url(data:font/woff2;base64,{font})")
     out = PLAY / "blocgrid.html"
     out.write_text(page, encoding="utf-8")
+    SITE.mkdir(exist_ok=True)
+    (SITE / "index.html").write_text(page, encoding="utf-8")  # what the server serves
     return out

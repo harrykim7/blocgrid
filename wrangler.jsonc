@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "blocgrid",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "site", "run_worker_first": ["/api/*"] },
+  "d1_databases": [
+    // Replaced by the real ID when the database is created at the first deploy.
+    { "binding": "DB", "database_name": "blocgrid", "database_id": "local", "migrations_dir": "worker/migrations" }
+  ],
+  "ratelimits": [
+    { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }
+  ]
+}

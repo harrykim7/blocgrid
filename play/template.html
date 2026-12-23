@@ -3,107 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A 3 by 3 geopolitics puzzle. Name a country for every square. A new grid each time.">
 <title>BlocGrid</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141414'/%3E%3Cpath d='M12 7v18M20 7v18M7 12h18M7 20h18' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--page:#0F1F24;--tile:#1B333A;--cell:#132A30;--line:#2C4A52;--ink:#EAF2F1;--soft:#A9BFC1;--accent:#F2B544;--bad:#FF8A75;
-  --body:"IBM Plex Sans","Avenir Next",system-ui,sans-serif;--narrow:"IBM Plex Sans Condensed","Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif}
+@font-face{font-family:"Instrument Sans";src:url(font.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light dark;
+  --page:light-dark(#fff,#121212);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#666,#a3a3a3);
+  --line:light-dark(#dedede,#333);--hover:light-dark(#f5f5f5,#1d1d1d);--bad:light-dark(#b3261e,#ff8a80);
+  --s:8px;--r:8px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font:16px/1.5 var(--body)}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.5 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 button,input{font:inherit;color:inherit}
-button{cursor:pointer;border:0;background:none;padding:0}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-header,main,footer{width:min(1060px,100%);margin-inline:auto;padding-inline:16px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:16px 12px}
-h1{margin:0;font:700 30px/1 var(--narrow)}
-h2{margin:0 0 8px;font:600 20px/1.25 var(--body)}
-.btn{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--tile);font-weight:600}
-.btn:hover{border-color:var(--accent)}
-.btn.main{background:var(--accent);border-color:var(--accent);color:#1a1405}
-.btn:disabled{opacity:.45;cursor:default;border-color:var(--line)}
-header div{display:flex;gap:8px}
-main{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:20px;align-items:start}
-#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-#grid>*{aspect-ratio:1/.8;border-radius:8px;overflow:hidden}
-#grid>:nth-child(-n+4){aspect-ratio:1/.52}
-.cat{background:var(--tile);padding:8px;font:600 clamp(12px,2.1vw,18px)/1.15 var(--narrow);display:grid;place-items:center;text-align:center;position:relative}
-.cat:hover{background:#24434b}
-.cat span{overflow-wrap:break-word;hyphens:auto;max-width:100%}
-.cat i{position:absolute;right:8px;bottom:2px;font-style:normal;color:var(--soft)}
-.corner{display:grid;place-items:center;color:var(--soft);font:600 clamp(12px,1.8vw,15px)/1.2 var(--narrow);text-align:center}
-.cell{background:var(--cell);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px;text-align:center;font:600 clamp(12px,2vw,17px)/1.15 var(--narrow)}
-.cell:hover:not(:disabled){border-color:var(--accent);background:#183640}
-.cell .plus{font-size:30px;font-weight:400;color:var(--soft)}
-.cell .flag{font-size:clamp(26px,5.6vw,48px);line-height:1.05}
-.cell small{font:500 clamp(12px,1.6vw,14px)/1.2 var(--body);color:var(--soft)}
-.cell.done{border-color:var(--accent)}
-.cell.missed{border-style:dashed}
-aside{display:grid;gap:12px}
-.box{background:var(--cell);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.nums b{display:block;font:700 32px/1.1 var(--narrow);font-variant-numeric:tabular-nums}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{width:min(1000px,100%);margin-inline:auto;padding-inline:calc(var(--s)*3)}
+header{display:flex;align-items:center;justify-content:space-between;padding-block:calc(var(--s)*3)}
+h1{margin:0;font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1}
+h2{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+header div{display:flex;gap:var(--s)}
+.btn{min-height:44px;padding:0 calc(var(--s)*2);border-radius:var(--r);border:1px solid var(--line);font-size:15px;font-weight:500;text-align:center}
+.btn:hover:not(:disabled){background:var(--hover)}
+.btn.main{background:var(--ink);border-color:var(--ink);color:var(--page)}
+.btn.main:hover{background:var(--ink);opacity:.85}
+.btn:disabled{color:var(--soft);cursor:default;opacity:.6}
+main{display:grid;grid-template-columns:minmax(0,1fr) 216px;gap:calc(var(--s)*5);align-items:start}
+#say{margin:0 0 calc(var(--s)*2);min-height:24px}
+#say.bad{color:var(--bad)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--line);gap:1px}
+#grid>*{background:var(--page);aspect-ratio:1/.8}
+#grid>:nth-child(-n+4){aspect-ratio:1/.5}
+#grid :focus-visible{outline-offset:-2px}
+.cat{display:flex;align-items:center;justify-content:center;text-align:center;padding:var(--s);font-size:clamp(12px,1.6vw,15px);font-weight:600;line-height:1.25}
+.cat span{overflow-wrap:break-word;max-width:100%}
+button.cat:hover{background:var(--hover)}
+.corner{color:var(--soft);font-weight:400;font-size:clamp(12px,1.4vw,13px)}
+.cell{display:flex;flex-direction:column;overflow:hidden}
+.cell.open,.cell.missed{align-items:center;justify-content:center;color:var(--soft);font-size:14px;text-align:center}
+.cell.open svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.5}
+.cell.open:hover,.cell.missed:hover{background:var(--hover);color:var(--ink)}
+.cell img{flex:1;width:100%;min-height:0;object-fit:cover;border-bottom:1px solid var(--line)}
+.cell .cap{flex:none;height:54px;padding:var(--s) 12px;font-size:14px;line-height:19px;font-weight:600}
+.cell .cap>span{display:block}
+.cell .cap>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell .cap>span:last-child{font-weight:400;color:var(--soft)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
+aside{display:grid;gap:calc(var(--s)*3)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--s)*2)}
 .nums span,.hint{color:var(--soft);font-size:14px}
-.switch{display:flex;gap:10px;align-items:center;min-height:44px;margin-top:6px}
-.switch input{width:22px;height:22px;accent-color:var(--accent)}
-aside .btn{width:100%}
-#key{list-style:none;margin:8px 0 0;padding:0;font-size:14px}
-#key li{display:flex;justify-content:space-between;gap:8px;padding-block:2px}
-summary{cursor:pointer;font-weight:600;min-height:28px}
-#say{min-height:48px;margin:0 0 8px;padding:10px 14px;border-radius:8px;background:var(--cell);border:1px solid var(--line)}
-#say.bad{border-color:var(--bad)}#say.good{border-color:var(--accent)}
-dialog{width:min(480px,calc(100vw - 24px));max-height:min(80vh,640px);border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--ink);padding:18px;overflow:auto}
-dialog::backdrop{background:rgba(3,10,12,.72)}
-dialog p{margin:0 0 10px}dialog a{color:var(--accent)}
-.top{display:flex;justify-content:space-between;gap:12px;align-items:start}
-.x{min-width:44px;min-height:44px;margin:-10px -10px 0 0;font-size:22px;border-radius:8px}
-#q{width:100%;min-height:48px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--cell);font-size:17px}
-#hits{list-style:none;margin:8px 0 0;padding:0}
-#hits li{display:flex;gap:10px;align-items:center;min-height:46px;padding:6px 12px;border-radius:8px;cursor:pointer}
-#hits li[aria-selected=true]{background:var(--tile);box-shadow:inset 0 0 0 2px var(--accent)}
-#hits li[aria-disabled=true]{opacity:.5;cursor:default}
-#hits small{color:var(--soft)}
-.list{margin:0 0 12px;padding:0;list-style:none}
-.list li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}
-.list li.mine{color:var(--accent);font-weight:600}
-.list .note{display:block;color:var(--soft);font-size:14px;font-weight:400}
-footer{color:var(--soft);font-size:14px;padding-block:24px}
-[hidden]{display:none!important}
-@media(max-width:719px){main{grid-template-columns:minmax(0,1fr)}#grid{gap:4px}.cat{padding:4px}.cell{padding:3px}h1{font-size:26px}#grid>*{aspect-ratio:1/1.05}#grid>:nth-child(-n+4){aspect-ratio:1/.9}}
+.nums b{display:block;font-size:32px;font-weight:600;line-height:1.2;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stack{display:grid;gap:var(--s)}
+.switch{display:flex;justify-content:space-between;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.switch input{appearance:none;width:40px;height:24px;margin:0;border-radius:12px;background:var(--line);position:relative;cursor:pointer}
+.switch input::after{content:"";position:absolute;inset:3px auto auto 3px;width:18px;height:18px;border-radius:50%;background:var(--page)}
+.switch input:checked{background:var(--ink)}.switch input:checked::after{left:19px}
+.switch input:disabled{opacity:.5;cursor:default}
+.list{list-style:none;margin:0;padding:0;font-size:14px}
+.list li{display:flex;justify-content:space-between;align-items:center;gap:calc(var(--s)*2);padding-block:var(--s);border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list li>:last-child{flex:none;color:var(--soft);font-variant-numeric:tabular-nums}
+.list .mine{font-weight:600}
+.list small{display:block;color:var(--soft);font-size:13px;font-weight:400}
+.who{display:flex;align-items:center;gap:12px}
+.who img{width:28px;height:21px;border-radius:2px;outline:1px solid var(--line);flex:none}
+footer{color:var(--soft);font-size:13px;padding-block:calc(var(--s)*4)}
+dialog{width:min(480px,calc(100vw - 32px));max-height:min(80vh,640px);border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--ink);padding:calc(var(--s)*3)}
+dialog::backdrop{background:rgb(0 0 0/.4)}
+dialog p{margin:0 0 calc(var(--s)*2)}
+dialog p:last-child,#infoBody>:last-child{margin-bottom:0}
+dialog a{color:inherit;text-underline-offset:3px}
+.top{display:flex;justify-content:space-between;gap:calc(var(--s)*2);align-items:start;margin-bottom:calc(var(--s)*2)}
+.x{width:44px;height:44px;margin:-10px -10px -10px 0;flex:none;display:grid;place-items:center;border-radius:var(--r)}
+.x:hover{background:var(--hover)}
+.x svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.75}
+#q{width:100%;height:48px;padding:0 calc(var(--s)*2);border-radius:var(--r);border:1px solid var(--line);background:var(--page)}
+#q:focus{outline:2px solid var(--ink);outline-offset:-1px}
+#hits{list-style:none;margin:var(--s) 0 0;padding:0}
+#hits li{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 12px;border-radius:var(--r);cursor:pointer}
+#hits li[aria-selected=true]{background:var(--hover)}
+#hits li[aria-disabled=true]{color:var(--soft);cursor:default}
+#hits small{color:var(--soft);font-size:14px;margin-left:auto}
+#tried{margin:calc(var(--s)*2) 0 0}#tried:empty{display:none}
+@media(max-width:719px){
+  .wrap{padding-inline:calc(var(--s)*2)}
+  header{padding-block:calc(var(--s)*2)}
+  main{grid-template-columns:minmax(0,1fr);gap:calc(var(--s)*3)}
+  #say{min-height:48px}
+  #grid>*,#grid>:nth-child(-n+4){aspect-ratio:1/1.05}
+  .cat{padding:4px}
+  .cell .cap{height:52px;padding:4px 6px;font-size:12px;line-height:14.5px}
+  .cell .cap>span:first-child{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  .cell .dot{width:8px;height:8px;margin-right:4px}
+}
 </style>
 </head>
 <body>
-<header>
+<header class="wrap">
   <h1 id="name"></h1>
   <div><button class="btn" id="help">How to play</button><button class="btn main" id="new">New grid</button></div>
 </header>
-<main>
+<main class="wrap">
   <section aria-label="Grid">
     <p id="say" role="status" aria-live="polite"></p>
     <div id="grid"></div>
   </section>
   <aside>
-    <div class="box">
-      <div class="nums"><div><span>Score</span><b id="score"></b></div><div><span>Guesses left</span><b id="left"></b></div></div>
-      <label class="switch"><input type="checkbox" id="unlimited"> Unlimited guesses</label>
+    <div class="nums"><div><span>Score</span><b id="score"></b></div><div><span>Guesses</span><b id="left"></b></div></div>
+    <div class="stack">
+      <label class="switch">Unlimited guesses<input type="checkbox" role="switch" id="unlimited"></label>
+      <button class="btn" id="finish">Finish</button>
+      <button class="btn" id="share">Copy result</button>
     </div>
-    <button class="btn" id="finish">Finish and show answers</button>
-    <button class="btn" id="share">Copy result</button>
-    <details class="box" open><summary>Rarity key</summary><ul id="key"></ul></details>
+    <div><h2 class="hint" style="font-weight:400;margin-bottom:8px">Rarity</h2><ul class="list" id="key"></ul></div>
   </aside>
 </main>
-<footer>Rarity is an estimate from Wikipedia page views, until there are real players to count. Country data: world-countries, ODbL. Every category links to its source.</footer>
+<footer class="wrap" id="foot"></footer>
 
 <dialog id="pick" aria-labelledby="pickTitle">
-  <div class="top"><h2 id="pickTitle"></h2><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="top"><h2 id="pickTitle"></h2><button class="x" data-close aria-label="Close"><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg></button></div>
   <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="hits" aria-label="Country" placeholder="Type a country" autocomplete="off" autocorrect="off" spellcheck="false">
   <ul id="hits" role="listbox" aria-label="Matching countries"></ul>
-  <p id="tried" class="hint" style="margin-top:10px"></p>
+  <p id="tried" class="hint"></p>
 </dialog>
 <dialog id="info" aria-labelledby="infoTitle">
-  <div class="top"><h2 id="infoTitle"></h2><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="top"><h2 id="infoTitle"></h2><button class="x" data-close aria-label="Close"><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg></button></div>
   <div id="infoBody"></div>
 </dialog>
 
 <script src="data.js"></script>
+<script src="flags.js"></script>
 <script src="game.js"></script>
 <script src="page.js"></script>
 </body>

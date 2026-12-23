@@ -1,16 +1,17 @@
 {
-  "name": "poligrid",
+  "name": "blocgrid",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node --test play/"
+    "test": "node --test play/ worker/"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "world-countries": "^5.1.0"
+    "world-countries": "^5.1.0",
+    "wrangler": "^4.177.0"
   }
 }

@@ -14,6 +14,8 @@ Checked 23 December 2026. Each category file names its own source and date.
 | [ICOW Colonial History 1.1](https://www.paulhensel.org/icowcol.html) | British rule, French rule, independent since 1990 | No licence stated. Free academic download | Cite Hensel (2018). Publish only the country lists. **Ask the author before launch** |
 | [Wikimedia Pageviews API](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html) | Fame estimate | CC0 1.0 | No condition |
 | Wikipedia | Arab League, NAM, monarchies, no army, Soviet republics, Palestine recognition, second check on colonial history; most smaller blocs, WTO, death penalty, same-sex marriage, driving side, nuclear reactors, federations, Olympic and World Cup hosts, women leaders, second check on official languages | Text is CC BY-SA 4.0 | We take facts, not text. Credit it on the category page |
+| [flag-icons](https://github.com/lipis/flag-icons) | Flag pictures | MIT | Credit it in the page footer and in `play/flags.js` |
+| [Instrument Sans](https://github.com/Instrument/instrument-sans) | Typeface | SIL Open Font License 1.1 | Embed it. Do not sell the font by itself |
 | [UN Treaty Collection](https://treaties.un.org), UN, NATO, EU, AU, OECD, OPEC, SCO, ASEAN, Commonwealth, BRICS, G20, US State Department, Taiwan MOFA, FAS | Membership lists | Facts from official lists | Name and link the source |
 
 ## Left out
@@ -22,5 +24,4 @@ Checked 23 December 2026. Each category file names its own source and date.
 - **Inflation over 10%.** The World Bank has no 2025 figure for Argentina, Sudan, Zimbabwe and others that players would try first.
 - **CSTO.** With five undisputed members it cannot make a valid grid with any other category.
 - **US dollar as official currency.** Official and widely used are hard to tell apart.
-
 - **Has conscription.** No authoritative current list was found. Counts differ by source, and several countries changed their law in 2025-26 (Croatia, Germany, Denmark).

@@ -1,5 +1,6 @@
 """The page works out answers in JavaScript. It must agree with Python on every country."""
 import json
+import re
 import subprocess
 from datetime import date
 
@@ -46,8 +47,10 @@ def test_committed_page_data_is_up_to_date(tmp_path):
 
 def test_the_game_is_one_file_that_needs_nothing_else():
     page = (ROOT / "play/blocgrid.html").read_text(encoding="utf-8")
-    assert "<script src" not in page and "<link" not in page
-    for name in ("data.js", "game.js", "page.js"):
+    assert "<script src" not in page
+    assert re.findall(r"<link[^>]*href=\"(?!data:)", page) == []  # the tab icon is built in
+    for name in ("data.js", "flags.js", "game.js", "page.js"):
         assert (ROOT / "play" / name).read_text(encoding="utf-8") in page, \
             "run: python -m pipeline.cli export"
-    assert page.count("</script>") == 3
+    assert page.count("</script>") == 4
+    assert "url(font.woff2)" not in page
