@@ -86,7 +86,7 @@ test("a finished game is compared with earlier ones, then counted", async () => 
   const { scores } = await (await finish({ ...game, player: P(2) })).json();
   assert.equal(Object.values(scores).join(), "1");
   const [score] = Object.keys(scores).map(Number);
-  assert.ok(score > 800 && score < 900, String(score));
+  assert.ok(score > 0 && score < 100, String(score));
 });
 
 test("the same game sent twice counts once", async () => {

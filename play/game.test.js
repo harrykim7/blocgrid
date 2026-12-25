@@ -62,7 +62,7 @@ test("right, contested, wrong, no data and repeated guesses", () => {
   let s = Game.start(toy), r;
   assert.equal(s.guesses, 10);
   [s, r] = Game.guess(s, 0, "DE");
-  assert.deepEqual([r.result, s.guesses, Game.score(s)], ["correct", 9, 805.5]);
+  assert.deepEqual([r.result, s.guesses, Game.score(s)], ["correct", 9, 94.5]);
   [s, r] = Game.guess(s, 1, "PL");
   assert.deepEqual([r.result, r.note, s.guesses], ["contested", "Disputed.", 8]);
   [s, r] = Game.guess(s, 2, "US");
@@ -91,7 +91,7 @@ test("filling all nine ends the game", () => {
   let s = Game.start({ ...toy, cells: Array(9).fill({ yes, contested: {}, unknown: [] }) });
   isos.forEach((iso, n) => { [s] = Game.guess(s, n, iso); });
   assert.equal(s.over, true);
-  assert.ok(Math.abs(Game.score(s) - 100) < 1e-6);
+  assert.ok(Math.abs(Game.score(s) - 800) < 1e-6);
 });
 
 test("tier edges fall in the more common tier", () => {
@@ -112,7 +112,7 @@ test("search finds countries by the names people type", () => {
 test("share text", () => {
   let s = Game.start(toy);
   [s] = Game.guess(s, 0, "FR"); [s] = Game.guess(s, 4, "DE");
-  assert.equal(Game.shareText(s), "BlocGrid · 766\n🟦⬜⬜\n⬜🟨⬜\n⬜⬜⬜");
+  assert.equal(Game.shareText(s), "BlocGrid · 135\n🟦⬜⬜\n⬜🟨⬜\n⬜⬜⬜");
 });
 
 test("a displayed share never contradicts its tier", () => {
@@ -158,26 +158,43 @@ test("simulated players give a spread of believable scores", () => {
   const sims = Game.simulate(grid, Game.seeded(1));
   assert.equal(sims.length, 1000);
   assert.deepEqual(sims, Game.simulate(grid, Game.seeded(1)));
-  assert.ok(sims.every(s => s > 0 && s <= 900));
+  assert.ok(sims.every(s => s >= 0 && s < 900));
   assert.ok(new Set(sims.map(Math.round)).size > 100);
 });
 
-test("standing says what share of games you beat; lower scores are better", () => {
-  const sims = [100, 200, 300, 400];
-  assert.equal(Game.standing(150, sims).beat, 75);
-  assert.equal(Game.standing(200, sims).beat, 62.5); // a tie counts half
-  assert.equal(Game.standing(50, sims).beat, 99); // never 100
-  assert.equal(Game.standing(900, sims).beat, 1);
-  assert.equal(Game.standing(150, sims).games, 0);
+test("standing says what share of games you beat; higher scores are better", () => {
+  const sims = [500, 600, 700, 800];
+  assert.equal(Game.standing(750, sims).beat, 75);
+  assert.equal(Game.standing(700, sims).beat, 62.5); // a tie counts half
+  assert.equal(Game.standing(850, sims).beat, 99); // never 100
+  assert.equal(Game.standing(0, sims).beat, 1);
+  assert.equal(Game.standing(750, sims).games, 0);
 });
 
 test("real finished games take over from the simulation", () => {
-  const s = Game.standing(150, [100, 200, 300, 400], { 100: 40, 500: 10 });
+  const s = Game.standing(750, [500, 600, 700, 800], { 800: 40, 400: 10 });
   assert.equal(s.games, 50);
   assert.equal(s.beat, 47.5); // half of 20% and 75%
   assert.equal(s.bins.length, 10);
   assert.ok(Math.abs(s.bins.reduce((a, b) => a + b) - 100) < 1e-9);
-  assert.equal(s.mine, 1);
+  assert.equal(s.mine, 8);
+});
+
+test("an empty grid scores nothing", () => {
+  assert.equal(Game.score(Game.start(toy)), 0);
+});
+
+test("the daily grid is the same for everyone and changes every day", () => {
+  const days = Array.from({ length: 60 }, (_, i) => new Date(Date.UTC(2026, 11, 20 + i)).toISOString().slice(0, 10));
+  const grids = days.map(d => Game.daily(DATA, d));
+  assert.deepEqual(Game.daily(DATA, days[9]), grids[9]);
+  assert.equal(new Set(grids.map(g => [...g.rows, ...g.cols].sort().join())).size, 60);
+  grids.forEach((g, i) => {
+    assert.ok(g.cells.every(c => Object.keys(c.yes).length >= 3), days[i]);
+    // Within a week, no category comes back the next day. Weeks start on Monday.
+    if (i && new Date(days[i]).getUTCDay() !== 1)
+      assert.ok(![...g.rows, ...g.cols].some(c => [...grids[i - 1].rows, ...grids[i - 1].cols].includes(c)), days[i]);
+  });
 });
 
 test("rank goes up with the share of games beaten", () => {

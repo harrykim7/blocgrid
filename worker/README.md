@@ -3,7 +3,7 @@
 Serves the page and counts which countries players name for each pair of categories.
 
 - Stored: a random player ID with the first right answer for each pair, and which grids that ID finished.
-- Also stored: how many finished games got each score. Scores are not linked to players.
+- Also stored: how many finished games got each score (0 to 900, higher is better), daily and random together. Scores are not linked to players.
 - Rarity is `(answers + 50 x estimate) / (players + 50)`, so real answers outweigh the estimate after 50 players.
 - A percentile compares a score with every finished game, blended the same way with 1,000 simulated games.
   Unlimited games and games stopped early are not added.

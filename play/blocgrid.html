@@ -14,8 +14,9 @@
   --edge:light-dark(#1d2b53,#05060f);--panel:light-dark(#fff1e8,#1d2b53);--ink:light-dark(#1d2b53,#fff1e8);
   --soft:light-dark(#5a5470,#b9b6cf);--shade:light-dark(#d9bfae,#121b38);--shine:light-dark(#fff,#3a4c85);
   --well:light-dark(#fff,#0f1730);--bad:light-dark(#c4003b,#ff7a9c);--dark:#1d2b53;
-  --blue:#29adff;--pink:#ff77a8;--gold:#ffd21f;--green:#1fd655}
+  --blue:#29adff;--gold:#ffd21f;--green:#1fd655}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;min-height:100vh;color:var(--ink);font:400 21px/1.25 Pixel,ui-monospace,monospace;font-synthesis:none;font-variant-ligatures:none;
   image-rendering:pixelated;background:linear-gradient(light-dark(#0000,#0a0f38c4),light-dark(#0000,#0a0f38c4)) fixed,#29a3f5 url(data:image/png;base64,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) center/cover fixed}
 button,input{font:inherit;color:inherit}
@@ -40,17 +41,18 @@ h2{margin:0;font-size:26px;line-height:1.3}
 .btn:active:not(:disabled){transform:translateY(var(--p));--hi:var(--lo)}
 .btn:disabled{color:var(--soft);cursor:default;--hi:var(--panel);--lo:var(--panel)}
 main{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:calc(var(--s)*4);align-items:start}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--s)*2);margin-bottom:calc(var(--s)*3)}
+.modes [aria-pressed=true]{background:var(--gold);color:var(--dark);--hi:#d98a00;--lo:#fff3a3}
+.modes [aria-pressed=true]::before{content:"";display:inline-block;margin-right:10px;border:6px solid transparent;border-left-color:currentColor;border-right:0}
 #say{margin:0 0 calc(var(--s)*3);position:relative;padding:14px 18px 14px 42px;min-height:56px}
 #say::before{content:"";position:absolute;left:20px;top:22px;border:6px solid transparent;border-left-color:currentColor;border-right:0;animation:blink 1s steps(1) infinite}
 #say.bad{color:var(--bad)}
 
 #grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--p)*4)}
-#grid>*{position:relative;aspect-ratio:1/.92;background:var(--panel)}
-#grid>:nth-child(-n+4){aspect-ratio:auto;min-height:98px}
+#grid>*{position:relative;aspect-ratio:1/.84;background:var(--panel)}
 .cat{display:flex;align-items:center;justify-content:center;text-align:center;padding:var(--s) 6px;font-size:clamp(15px,2.1vw,23px);line-height:1;color:var(--dark)}
 .cat span{overflow-wrap:break-word;max-width:100%}
-#grid>.cat{background:var(--pink);--hi:#ffc2d9;--lo:#c93f78}
-#grid>.cat:nth-child(-n+4){background:var(--blue);--hi:#a5e0ff;--lo:#0b6fc2}
+#grid>.cat{background:var(--blue);--hi:#a5e0ff;--lo:#0b6fc2}
 #grid>.corner{background:#1d2b53!important;color:#fff1e8;--hi:#3a4c85!important;--lo:#0b1230!important;font-size:clamp(15px,1.8vw,19px)}
 button.cat:hover,.cell:hover{filter:brightness(1.08)}
 #grid>button:active{transform:translateY(var(--p))}
@@ -95,7 +97,10 @@ aside{display:grid;gap:calc(var(--s)*3)}
 .list .mine small{color:inherit}
 .who{display:flex;align-items:center;gap:14px}
 .who img{width:32px;height:24px;box-shadow:0 0 0 2px var(--edge);flex:none}
-footer p{margin:calc(var(--s)*4) 0;padding:12px 18px!important;font-size:19px}
+footer .panel{margin:calc(var(--s)*4) 0;padding:14px 18px}
+footer p{margin:0;font-size:19px;color:var(--soft)}
+footer .by{margin-bottom:4px;font-size:23px;color:var(--ink)}
+footer a{display:inline-block;margin-left:12px;padding:6px 0;color:inherit;text-underline-offset:4px}
 
 dialog{width:min(500px,calc(100vw - 32px));max-height:min(80vh,660px);border:0;background:var(--panel);color:var(--ink);padding:calc(var(--s)*3)}
 dialog[open]{animation:pop .2s steps(4)}
@@ -162,10 +167,9 @@ dialog a{color:inherit;text-underline-offset:3px}
   #say{min-height:72px;padding:10px 14px 10px 34px;margin-bottom:18px;font-size:20px}
   #say::before{left:14px;top:17px}
   #grid{gap:9px}
-  #grid>*,#grid>:nth-child(-n+4){aspect-ratio:auto;height:104px}
-  #grid>:nth-child(-n+4){height:auto;min-height:88px}
-  .cat{padding:3px 0;font-size:15px;letter-spacing:-.4px}
-  .corner{font-size:15px!important}
+  #grid>*{aspect-ratio:auto;height:104px}
+  .cat{padding:3px;font-size:14px;letter-spacing:-.3px}
+  .corner{font-size:14px!important}
   .cell.open b{font-size:24px}
   .cell .cap{height:52px;padding:3px 5px 0;font-size:16px;line-height:14px}
   .cell .cap>span:first-child,.cell .cap>.long:first-child{white-space:normal;font-size:16px;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
@@ -183,6 +187,7 @@ dialog a{color:inherit;text-underline-offset:3px}
 </header>
 <main class="wrap">
   <section aria-label="Grid">
+    <div class="modes" role="group" aria-label="Game mode"><button class="btn" id="daily">Daily</button><button class="btn" id="random">Random</button></div>
     <p id="say" class="panel" role="status" aria-live="polite"></p>
     <div id="grid"></div>
   </section>
@@ -193,13 +198,13 @@ dialog a{color:inherit;text-underline-offset:3px}
       <button class="btn" id="share">Copy result</button>
     </div>
     <div class="panel">
-      <label class="switch">Unlimited guesses<input type="checkbox" role="switch" id="unlimited"></label>
+      <label class="switch" id="unlimitedRow">Unlimited guesses<input type="checkbox" role="switch" id="unlimited"></label>
       <label class="switch">Sound<input type="checkbox" role="switch" id="sound"></label>
     </div>
     <div class="panel"><h2 style="margin-bottom:8px">Rarity</h2><ul class="list" id="key"></ul></div>
   </aside>
 </main>
-<footer class="wrap"><p class="panel" id="foot"></p></footer>
+<footer class="wrap"><div class="panel"><p class="by">Created by Harry Kim <a href="https://github.com/harrykim7" target="_blank" rel="noopener">GitHub</a></p><p id="foot"></p></div></footer>
 
 <dialog id="pick" aria-labelledby="pickTitle">
   <div class="top"><h2 id="pickTitle"></h2><button class="x" data-close aria-label="Close">X</button></div>
@@ -380,6 +385,19 @@ var Game = (() => {
     throw new Error("no grid fits these categories");
   }
 
+  /** The one grid everyone gets on a day (YYYY-MM-DD).
+   *  It builds the week so far, so it can leave out the categories used the day before. */
+  function daily(data, day) {
+    const n = Date.parse(`${day}T00:00:00Z`) / 86400000;
+    const monday = n - (new Date(n * 86400000).getUTCDay() + 6) % 7;
+    let grid = null;
+    for (let d = monday; d <= n; d++) {
+      const world = prepare(data, new Date(d * 86400000).toISOString().slice(0, 10));
+      grid = makeGrid(world, seeded(d), grid ? [...grid.rows, ...grid.cols] : []);
+    }
+    return grid;
+  }
+
   function start(grid, unlimited = false) {
     return { grid, unlimited, guesses: GUESSES, over: false,
       cells: Array(9).fill(null), wrong: Array.from({ length: 9 }, () => []) };
@@ -439,8 +457,8 @@ var Game = (() => {
       i === n ? { ...c, share: now, players: cell.players } : c) };
   }
 
-  /** Starts at 900. Each filled cell swaps 100 for its share. Lower is better. */
-  const score = state => state.cells.reduce((sum, c) => sum + (c ? c.share : 100), 0);
+  /** Each filled cell earns 100 minus its share, so rarer answers earn more. Higher is better. */
+  const score = state => state.cells.reduce((sum, c) => sum + (c ? 100 - c.share : 0), 0);
   const tier = share => TIERS.find(t => share >= t.min);
 
   /** Scores of made-up players on this grid. Each guess is right SIM_SKILL of the time,
@@ -450,7 +468,7 @@ var Game = (() => {
       ...Object.entries(c.contested).map(([iso, x]) => [iso, x.share])]);
     return Array.from({ length: players }, () => {
       const used = new Set();
-      let total = 900, n = 0;
+      let total = 0, n = 0;
       for (let g = 0; g < GUESSES && n < 9; g++) {
         if (rng() >= SIM_SKILL) continue;
         const left = pools[n++].filter(([iso]) => !used.has(iso));
@@ -458,7 +476,7 @@ var Game = (() => {
         const pick = left.find(([, s]) => (at -= s) < 0) ?? left.at(-1);
         if (!pick) continue;
         used.add(pick[0]);
-        total += pick[1] - 100;
+        total += 100 - pick[1];
       }
       return total;
     });
@@ -469,7 +487,7 @@ var Game = (() => {
   function standing(mine, sims, scores = {}) {
     const real = Object.entries(scores).map(([s, n]) => [Number(s), n]);
     const games = real.reduce((sum, [, n]) => sum + n, 0);
-    const worse = (list, me) => list.reduce((sum, [s, n]) => sum + (s > me ? n : s === me ? n / 2 : 0), 0);
+    const worse = (list, me) => list.reduce((sum, [s, n]) => sum + (s < me ? n : s === me ? n / 2 : 0), 0);
     const made = sims.map(s => [s, 1]);
     const bin = s => Math.min(9, Math.floor(s / 90));
     const blend = f => share(f(real, Math.round(mine)), games, 100 * f(made, mine) / sims.length);
@@ -513,13 +531,13 @@ var Game = (() => {
     return found.sort((a, b) => a.key - b.key || a.name.localeCompare(b.name)).slice(0, limit);
   }
 
-  function shareText(state, line = "") {
+  function shareText(state, line = "", label = "") {
     const icons = state.cells.map(c => c ? tier(c.share).icon : "⬜");
     const rows = [0, 3, 6].map(i => icons.slice(i, i + 3).join(""));
-    return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...(line ? [line] : []), ...rows].join("\n");
+    return [`${SITE_NAME}${label && ` ${label}`} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...(line ? [line] : []), ...rows].join("\n");
   }
 
-  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, answers, start, guess,
+  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, daily, answers, start, guess,
     simulate, standing, rank, score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
 })();
 if (typeof module !== "undefined") module.exports = Game;
@@ -575,19 +593,66 @@ if (typeof module !== "undefined") module.exports = Game;
 
   function say(text, tone = "") { $("say").textContent = text; $("say").className = `panel ${tone}`; }
 
+  // Two games can be open at once, one per mode. The one not on screen waits in `parked`.
+  let mode = "random", posted = false, dailyGrid = null;
+  const parked = {};
+  const HOW = "Pick a square and name a country that fits both its row and its column.";
+  const localDay = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].join();
+  const dateText = opts => now.toLocaleDateString("en-GB", { day: "numeric", ...opts });
+
+  function begin(grid, unlimited, text) {
+    state = Game.start(grid, unlimited);
+    counted = saved = null;
+    revealed = early = posted = false;
+    scores = {};
+    said = "";
+    clearTimeout(opening);
+    say(text);
+    draw();
+  }
+
   function newGrid() {
     const last = memory.get("lastGrid", []);
     const grid = Game.makeGrid(world, Math.random, Array.isArray(last) ? last : []);
     memory.set("lastGrid", [...grid.rows, ...grid.cols]);
-    state = Game.start(grid, $("unlimited").checked);
-    counted = null;
-    revealed = early = false;
-    scores = {};
-    saved = null;
-    clearTimeout(opening);
-    said = "";
-    say("Pick a square and name a country that fits both its row and its column.");
+    begin(grid, $("unlimited").checked, HOW);
+  }
+
+  /** Keep today's daily game in the browser, so a refresh neither loses it nor allows a second try. */
+  function keep() {
+    if (mode !== "daily") return;
+    const { grid, ...rest } = state;
+    memory.set("daily", { day: today, sides: [...grid.rows, ...grid.cols], state: rest, early, scores, saved, posted });
+  }
+
+  function openDaily() {
+    dailyGrid ??= Game.daily(DATA, today);
+    const old = memory.get("daily", {}), s = old.state;
+    begin(dailyGrid, false, `Daily grid for ${dateText({ month: "long" })}. ${HOW}`);
+    const fits = old.day === today && String(old.sides) === String([...dailyGrid.rows, ...dailyGrid.cols]) &&
+      s && Array.isArray(s.cells) && s.cells.length === 9 && Array.isArray(s.wrong) && s.wrong.length === 9;
+    if (!fits) return;
+    state = { ...s, grid: dailyGrid };
+    ({ early, scores, saved, posted } = old);
+    if (state.guesses < Game.GUESSES) say("Welcome back. Your daily grid is as you left it.");
     draw();
+    if (state.over) { revealed = true; summary(); report(); }
+  }
+
+  function openMode(next) {
+    if (localDay(new Date()) !== localDay(now)) { memory.set("mode", next); location.reload(); return; }
+    if (state) parked[mode] = { state, early, scores, saved, said, counted, revealed, posted, text: $("say").textContent, tone: $("say").classList.contains("bad") ? "bad" : "" };
+    mode = next;
+    memory.set("mode", mode);
+    const p = parked[mode];
+    if (mode === "daily") openDaily();
+    else if (!p) newGrid();
+    else {
+      clearTimeout(opening);
+      ({ state, early, scores, saved, said, counted, revealed, posted } = p);
+      say(p.text, p.tone);
+      draw();
+    }
   }
 
   function category(id) {
@@ -618,7 +683,7 @@ if (typeof module !== "undefined") module.exports = Game;
   }
 
   /** Run the score to its new value in a few steps, like an arcade counter. */
-  let shown = 900, ticking = 0;
+  let shown = 0, ticking = 0;
   function tally() {
     clearInterval(ticking);
     const goal = Math.round(Game.score(state)), from = shown;
@@ -703,7 +768,12 @@ if (typeof module !== "undefined") module.exports = Game;
     const begun = state.guesses < Game.GUESSES;
     $("unlimited").disabled = begun;
     $("finish").disabled = !begun && !state.over;
-    $("share").disabled = !state.over;
+    $("share").hidden = !state.over;
+    const isDaily = mode === "daily";
+    $("daily").setAttribute("aria-pressed", isDaily);
+    $("random").setAttribute("aria-pressed", !isDaily);
+    $("new").hidden = $("unlimitedRow").hidden = isDaily;
+    $("again").textContent = isDaily ? "Play random" : "New grid";
     sure = false;
     $("finish").textContent = state.over ? "See results" : "Finish";
   }
@@ -755,6 +825,7 @@ if (typeof module !== "undefined") module.exports = Game;
     if (messages[r.result]) say(...messages[r.result]());
     said = $("say").textContent;
     draw();
+    keep();
     if (state.over) finished();
     $("grid").querySelectorAll(".cell")[n].focus({ focusVisible: false });
     react(n, r);
@@ -769,23 +840,41 @@ if (typeof module !== "undefined") module.exports = Game;
     old.style.cssText = fresh.style.cssText;
     old.setAttribute("aria-label", fresh.getAttribute("aria-label"));
     tally();
+    keep();
     if (state.over) finished();
   }
 
-  async function finished() {
+  function summary() {
     const n = state.cells.filter(Boolean).length;
     say(`${said ? said + " " : ""}You filled ${n} of 9 and scored ${Math.round(Game.score(state))}. Select a square to see its answers.`);
+    return n;
+  }
+
+  function finished() {
+    const n = summary();
     if (revealed) { if ($("done").open) results(); return; }
     revealed = true;
-    const grid = state.grid;
     opening = setTimeout(() => { if (!document.querySelector("dialog[open]")) results(); }, calm.matches ? 300 : n === 9 ? 2200 : 1300);
-    if (ranked()) api("/api/finish", { rows: grid.rows, cols: grid.cols, cells: state.cells.map(c => c && c.iso), player: player() }).then(reply => {
+    report();
+  }
+
+  /** Send a finished game once, and fetch the real counts behind its answers. */
+  async function report() {
+    const grid = state.grid;
+    if (ranked() && !posted) api("/api/finish", { rows: grid.rows, cols: grid.cols, cells: state.cells.map(c => c && c.iso), player: player() }).then(reply => {
       if (!reply || state.grid !== grid) return;
       scores = reply.scores;
+      posted = true;
+      keep();
       if ($("done").open) results();
     });
     const all = await api(`/api/counts?pairs=${[...Array(9).keys()].map(pair).join()}`);
     if (all && state.grid === grid) counted = [...Array(9).keys()].map(i => Game.live(grid.cells[i], all[pair(i)] ?? {}));
+  }
+
+  function untilTomorrow() {
+    const d = new Date(), mins = Math.ceil((new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1) - d) / 60000);
+    return `${Math.floor(mins / 60)}h ${mins % 60}m`;
   }
 
   /** Games that are compared with others: ten guesses, played to the end. */
@@ -802,13 +891,16 @@ if (typeof module !== "undefined") module.exports = Game;
   function results() {
     const total = Math.round(Game.score(state)), got = state.cells.filter(Boolean), p = place();
     if (!saved) {
-      const old = memory.get("record", {}), best = Number.isFinite(old.best) ? old.best : null, games = old.games || 0;
-      saved = { isBest: best !== null && ranked() && total < best, best, games: games + (ranked() ? 1 : 0) };
-      if (ranked() && (best === null || total < best)) saved.best = total;
-      if (ranked()) memory.set("record", { best: saved.best, games: saved.games });
+      const old = memory.get("record", {}), games = old.games || 0;
+      // Early versions kept a lowest score, counted down from 900.
+      const best = Number.isFinite(old.high) ? old.high : Number.isFinite(old.best) ? 900 - old.best : null;
+      saved = { isBest: best !== null && ranked() && total > best, best, games: games + (ranked() ? 1 : 0) };
+      if (ranked() && (best === null || total > best)) saved.best = total;
+      if (ranked()) memory.set("record", { high: saved.best, games: saved.games });
+      keep();
     }
     const rarest = got.length ? got.reduce((a, b) => b.share < a.share ? b : a) : null;
-    $("doneKind").textContent = state.unlimited ? "Unlimited guesses" : got.length === 9 ? "Grid complete!" : early ? "Stopped early" : "Out of guesses";
+    $("doneKind").textContent = (mode === "daily" ? `Daily, ${dateText({ month: "long" })}. ` : "") + (state.unlimited ? "Unlimited guesses" : got.length === 9 ? "Grid complete!" : early ? "Stopped early" : "Out of guesses");
     $("rank").textContent = p ? Game.rank(p.beat).name : "Practice";
     $("doneBody").className = $("done").open ? "still" : "";
     const top = p && Math.max(...p.bins);
@@ -828,19 +920,20 @@ if (typeof module !== "undefined") module.exports = Game;
           bar.style.setProperty("--h", 72 * b / top);
           return bar;
         })),
-        el("div", { className: "hint ends-of", "aria-hidden": "true" }, el("span", {}, "0 (best)"), el("span", {}, "900")),
+        el("div", { className: "hint ends-of", "aria-hidden": "true" }, el("span", {}, "0"), el("span", {}, "900 (best)")),
         el("p", { className: "hint" }, (p.games ? `From ${p.games} finished ${p.games === 1 ? "game" : "games"} and 1,000 simulated ones.`
           : "An estimate from 1,000 simulated games, until real ones are counted.") + (early ? " This game is not added, because you stopped early." : "")),
       ] : [el("p", { className: "hint", style: "margin-top:16px" }, "Turn off unlimited guesses to get a rank.")]),
       el("ul", { className: "list" }, row("Squares filled", `${got.length} of 9`),
         ...(rarest ? [el("li", {}, el("span", {}, "Rarest pick"), el("span", { className: "who" }, flag(rarest.iso), el("span", {}, `${name(rarest.iso)}, ${percent(rarest.share)}`)))] : []),
         ...(saved.best !== null ? [row("Your best score", String(saved.best))] : []),
-        ...(saved.games ? [row("Games finished", String(saved.games))] : [])));
+        ...(saved.games ? [row("Games finished", String(saved.games))] : []),
+        ...(mode === "daily" ? [row("Next daily grid", untilTomorrow())] : [])));
     if (!$("done").open) { $("done").showModal(); $("done").scrollTop = 0; }
   }
 
   async function copy() {
-    const text = Game.shareText(state, beatLine(place()));
+    const text = Game.shareText(state, beatLine(place()), mode === "daily" ? `Daily ${dateText({ month: "short", year: "numeric" })}` : "");
     try { await navigator.clipboard.writeText(text); return true; }
     catch { $("done").close(); show("Copy your result", el("pre", {}, text)); return false; }
   }
@@ -882,12 +975,12 @@ if (typeof module !== "undefined") module.exports = Game;
   const HELP = [
     "Fill all nine squares. Each needs a country that fits both its row and its column.",
     "You have 10 guesses, and each country can be used once. A right or wrong guess costs one. If there is no data for a country, the guess is free.",
-    "Your score starts at 900. Each filled square swaps 100 points for the share of people likely to pick that country, so rarer answers score better. Lowest wins.",
+    "Each filled square earns up to 100 points: 100 minus the share of people who pick that country. Rarer answers earn more, and the most you can get is just under 900.",
     "Some answers are disputed. They count, and the game tells you why.",
     "Rarity starts as an estimate from Wikipedia page views. Real players' answers take over as they come in.",
     "At the end you get a rank from how many games you beat. That starts as an estimate from 1,000 simulated players who get 7 in 10 guesses right, and real finished games take over as they come in.",
     "To count answers and games, the site stores your right answers and which grids you finished with a random ID kept in your browser. It also keeps a tally of final scores. It does not store your name, email or address, and uses no cookies.",
-    "Every refresh makes a new grid.",
+    "Daily is one grid a day, the same for everyone, with one try. Random gives you a new grid every time.",
     "There are 197 countries here: the 193 UN members plus Vatican City, Palestine, Kosovo and Taiwan. That is a choice for the game, not a legal position.",
   ];
 
@@ -911,6 +1004,7 @@ if (typeof module !== "undefined") module.exports = Game;
     early = true;
     said = "";
     draw();
+    keep();
     finished();
     beep("over");
   };
@@ -922,7 +1016,18 @@ if (typeof module !== "undefined") module.exports = Game;
     $("share2").textContent = "Copied!";
     setTimeout(() => { $("share2").textContent = "Copy result"; }, 1500);
   };
-  $("again").onclick = () => { $("done").close(); $("new").click(); };
+  $("again").onclick = () => {
+    $("done").close();
+    if (mode === "daily") openMode("random");
+    if (state.over) newGrid();
+    beep("start");
+  };
+  $("daily").onclick = () => { if (mode !== "daily") openMode("daily"); };
+  $("random").onclick = () => { if (mode !== "random") openMode("random"); };
+  // A page left open overnight picks up the new day's grid.
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && mode === "daily" && localDay(new Date()) !== localDay(now)) location.reload();
+  });
   $("q").oninput = find;
   $("q").onkeydown = e => {
     if ((e.key === "ArrowDown" || e.key === "ArrowUp") && hits.length) {
@@ -935,7 +1040,7 @@ if (typeof module !== "undefined") module.exports = Game;
     d.onclick = e => { if (e.target === d || e.target.closest("[data-close]")) d.close(); };
   $("foot").textContent = (online ? "" : "Opened from a file, so rarity is an estimate and answers are not counted. ")
     + "Country data from world-countries (ODbL). Flags from flag-icons (MIT). Each category links to its source.";
-  newGrid();
+  openMode(memory.get("mode", "random") === "daily" ? "daily" : "random");
 }
 </script>
 </body>

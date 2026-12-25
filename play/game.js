@@ -151,6 +151,19 @@ var Game = (() => {
     throw new Error("no grid fits these categories");
   }
 
+  /** The one grid everyone gets on a day (YYYY-MM-DD).
+   *  It builds the week so far, so it can leave out the categories used the day before. */
+  function daily(data, day) {
+    const n = Date.parse(`${day}T00:00:00Z`) / 86400000;
+    const monday = n - (new Date(n * 86400000).getUTCDay() + 6) % 7;
+    let grid = null;
+    for (let d = monday; d <= n; d++) {
+      const world = prepare(data, new Date(d * 86400000).toISOString().slice(0, 10));
+      grid = makeGrid(world, seeded(d), grid ? [...grid.rows, ...grid.cols] : []);
+    }
+    return grid;
+  }
+
   function start(grid, unlimited = false) {
     return { grid, unlimited, guesses: GUESSES, over: false,
       cells: Array(9).fill(null), wrong: Array.from({ length: 9 }, () => []) };
@@ -210,8 +223,8 @@ var Game = (() => {
       i === n ? { ...c, share: now, players: cell.players } : c) };
   }
 
-  /** Starts at 900. Each filled cell swaps 100 for its share. Lower is better. */
-  const score = state => state.cells.reduce((sum, c) => sum + (c ? c.share : 100), 0);
+  /** Each filled cell earns 100 minus its share, so rarer answers earn more. Higher is better. */
+  const score = state => state.cells.reduce((sum, c) => sum + (c ? 100 - c.share : 0), 0);
   const tier = share => TIERS.find(t => share >= t.min);
 
   /** Scores of made-up players on this grid. Each guess is right SIM_SKILL of the time,
@@ -221,7 +234,7 @@ var Game = (() => {
       ...Object.entries(c.contested).map(([iso, x]) => [iso, x.share])]);
     return Array.from({ length: players }, () => {
       const used = new Set();
-      let total = 900, n = 0;
+      let total = 0, n = 0;
       for (let g = 0; g < GUESSES && n < 9; g++) {
         if (rng() >= SIM_SKILL) continue;
         const left = pools[n++].filter(([iso]) => !used.has(iso));
@@ -229,7 +242,7 @@ var Game = (() => {
         const pick = left.find(([, s]) => (at -= s) < 0) ?? left.at(-1);
         if (!pick) continue;
         used.add(pick[0]);
-        total += pick[1] - 100;
+        total += 100 - pick[1];
       }
       return total;
     });
@@ -240,7 +253,7 @@ var Game = (() => {
   function standing(mine, sims, scores = {}) {
     const real = Object.entries(scores).map(([s, n]) => [Number(s), n]);
     const games = real.reduce((sum, [, n]) => sum + n, 0);
-    const worse = (list, me) => list.reduce((sum, [s, n]) => sum + (s > me ? n : s === me ? n / 2 : 0), 0);
+    const worse = (list, me) => list.reduce((sum, [s, n]) => sum + (s < me ? n : s === me ? n / 2 : 0), 0);
     const made = sims.map(s => [s, 1]);
     const bin = s => Math.min(9, Math.floor(s / 90));
     const blend = f => share(f(real, Math.round(mine)), games, 100 * f(made, mine) / sims.length);
@@ -284,13 +297,13 @@ var Game = (() => {
     return found.sort((a, b) => a.key - b.key || a.name.localeCompare(b.name)).slice(0, limit);
   }
 
-  function shareText(state, line = "") {
+  function shareText(state, line = "", label = "") {
     const icons = state.cells.map(c => c ? tier(c.share).icon : "⬜");
     const rows = [0, 3, 6].map(i => icons.slice(i, i + 3).join(""));
-    return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...(line ? [line] : []), ...rows].join("\n");
+    return [`${SITE_NAME}${label && ` ${label}`} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...(line ? [line] : []), ...rows].join("\n");
   }
 
-  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, answers, start, guess,
+  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, daily, answers, start, guess,
     simulate, standing, rank, score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
 })();
 if (typeof module !== "undefined") module.exports = Game;

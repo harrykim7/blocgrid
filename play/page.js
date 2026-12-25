@@ -48,19 +48,66 @@
 
   function say(text, tone = "") { $("say").textContent = text; $("say").className = `panel ${tone}`; }
 
+  // Two games can be open at once, one per mode. The one not on screen waits in `parked`.
+  let mode = "random", posted = false, dailyGrid = null;
+  const parked = {};
+  const HOW = "Pick a square and name a country that fits both its row and its column.";
+  const localDay = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].join();
+  const dateText = opts => now.toLocaleDateString("en-GB", { day: "numeric", ...opts });
+
+  function begin(grid, unlimited, text) {
+    state = Game.start(grid, unlimited);
+    counted = saved = null;
+    revealed = early = posted = false;
+    scores = {};
+    said = "";
+    clearTimeout(opening);
+    say(text);
+    draw();
+  }
+
   function newGrid() {
     const last = memory.get("lastGrid", []);
     const grid = Game.makeGrid(world, Math.random, Array.isArray(last) ? last : []);
     memory.set("lastGrid", [...grid.rows, ...grid.cols]);
-    state = Game.start(grid, $("unlimited").checked);
-    counted = null;
-    revealed = early = false;
-    scores = {};
-    saved = null;
-    clearTimeout(opening);
-    said = "";
-    say("Pick a square and name a country that fits both its row and its column.");
+    begin(grid, $("unlimited").checked, HOW);
+  }
+
+  /** Keep today's daily game in the browser, so a refresh neither loses it nor allows a second try. */
+  function keep() {
+    if (mode !== "daily") return;
+    const { grid, ...rest } = state;
+    memory.set("daily", { day: today, sides: [...grid.rows, ...grid.cols], state: rest, early, scores, saved, posted });
+  }
+
+  function openDaily() {
+    dailyGrid ??= Game.daily(DATA, today);
+    const old = memory.get("daily", {}), s = old.state;
+    begin(dailyGrid, false, `Daily grid for ${dateText({ month: "long" })}. ${HOW}`);
+    const fits = old.day === today && String(old.sides) === String([...dailyGrid.rows, ...dailyGrid.cols]) &&
+      s && Array.isArray(s.cells) && s.cells.length === 9 && Array.isArray(s.wrong) && s.wrong.length === 9;
+    if (!fits) return;
+    state = { ...s, grid: dailyGrid };
+    ({ early, scores, saved, posted } = old);
+    if (state.guesses < Game.GUESSES) say("Welcome back. Your daily grid is as you left it.");
     draw();
+    if (state.over) { revealed = true; summary(); report(); }
+  }
+
+  function openMode(next) {
+    if (localDay(new Date()) !== localDay(now)) { memory.set("mode", next); location.reload(); return; }
+    if (state) parked[mode] = { state, early, scores, saved, said, counted, revealed, posted, text: $("say").textContent, tone: $("say").classList.contains("bad") ? "bad" : "" };
+    mode = next;
+    memory.set("mode", mode);
+    const p = parked[mode];
+    if (mode === "daily") openDaily();
+    else if (!p) newGrid();
+    else {
+      clearTimeout(opening);
+      ({ state, early, scores, saved, said, counted, revealed, posted } = p);
+      say(p.text, p.tone);
+      draw();
+    }
   }
 
   function category(id) {
@@ -91,7 +138,7 @@
   }
 
   /** Run the score to its new value in a few steps, like an arcade counter. */
-  let shown = 900, ticking = 0;
+  let shown = 0, ticking = 0;
   function tally() {
     clearInterval(ticking);
     const goal = Math.round(Game.score(state)), from = shown;
@@ -176,7 +223,12 @@
     const begun = state.guesses < Game.GUESSES;
     $("unlimited").disabled = begun;
     $("finish").disabled = !begun && !state.over;
-    $("share").disabled = !state.over;
+    $("share").hidden = !state.over;
+    const isDaily = mode === "daily";
+    $("daily").setAttribute("aria-pressed", isDaily);
+    $("random").setAttribute("aria-pressed", !isDaily);
+    $("new").hidden = $("unlimitedRow").hidden = isDaily;
+    $("again").textContent = isDaily ? "Play random" : "New grid";
     sure = false;
     $("finish").textContent = state.over ? "See results" : "Finish";
   }
@@ -228,6 +280,7 @@
     if (messages[r.result]) say(...messages[r.result]());
     said = $("say").textContent;
     draw();
+    keep();
     if (state.over) finished();
     $("grid").querySelectorAll(".cell")[n].focus({ focusVisible: false });
     react(n, r);
@@ -242,23 +295,41 @@
     old.style.cssText = fresh.style.cssText;
     old.setAttribute("aria-label", fresh.getAttribute("aria-label"));
     tally();
+    keep();
     if (state.over) finished();
   }
 
-  async function finished() {
+  function summary() {
     const n = state.cells.filter(Boolean).length;
     say(`${said ? said + " " : ""}You filled ${n} of 9 and scored ${Math.round(Game.score(state))}. Select a square to see its answers.`);
+    return n;
+  }
+
+  function finished() {
+    const n = summary();
     if (revealed) { if ($("done").open) results(); return; }
     revealed = true;
-    const grid = state.grid;
     opening = setTimeout(() => { if (!document.querySelector("dialog[open]")) results(); }, calm.matches ? 300 : n === 9 ? 2200 : 1300);
-    if (ranked()) api("/api/finish", { rows: grid.rows, cols: grid.cols, cells: state.cells.map(c => c && c.iso), player: player() }).then(reply => {
+    report();
+  }
+
+  /** Send a finished game once, and fetch the real counts behind its answers. */
+  async function report() {
+    const grid = state.grid;
+    if (ranked() && !posted) api("/api/finish", { rows: grid.rows, cols: grid.cols, cells: state.cells.map(c => c && c.iso), player: player() }).then(reply => {
       if (!reply || state.grid !== grid) return;
       scores = reply.scores;
+      posted = true;
+      keep();
       if ($("done").open) results();
     });
     const all = await api(`/api/counts?pairs=${[...Array(9).keys()].map(pair).join()}`);
     if (all && state.grid === grid) counted = [...Array(9).keys()].map(i => Game.live(grid.cells[i], all[pair(i)] ?? {}));
+  }
+
+  function untilTomorrow() {
+    const d = new Date(), mins = Math.ceil((new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1) - d) / 60000);
+    return `${Math.floor(mins / 60)}h ${mins % 60}m`;
   }
 
   /** Games that are compared with others: ten guesses, played to the end. */
@@ -275,13 +346,16 @@
   function results() {
     const total = Math.round(Game.score(state)), got = state.cells.filter(Boolean), p = place();
     if (!saved) {
-      const old = memory.get("record", {}), best = Number.isFinite(old.best) ? old.best : null, games = old.games || 0;
-      saved = { isBest: best !== null && ranked() && total < best, best, games: games + (ranked() ? 1 : 0) };
-      if (ranked() && (best === null || total < best)) saved.best = total;
-      if (ranked()) memory.set("record", { best: saved.best, games: saved.games });
+      const old = memory.get("record", {}), games = old.games || 0;
+      // Early versions kept a lowest score, counted down from 900.
+      const best = Number.isFinite(old.high) ? old.high : Number.isFinite(old.best) ? 900 - old.best : null;
+      saved = { isBest: best !== null && ranked() && total > best, best, games: games + (ranked() ? 1 : 0) };
+      if (ranked() && (best === null || total > best)) saved.best = total;
+      if (ranked()) memory.set("record", { high: saved.best, games: saved.games });
+      keep();
     }
     const rarest = got.length ? got.reduce((a, b) => b.share < a.share ? b : a) : null;
-    $("doneKind").textContent = state.unlimited ? "Unlimited guesses" : got.length === 9 ? "Grid complete!" : early ? "Stopped early" : "Out of guesses";
+    $("doneKind").textContent = (mode === "daily" ? `Daily, ${dateText({ month: "long" })}. ` : "") + (state.unlimited ? "Unlimited guesses" : got.length === 9 ? "Grid complete!" : early ? "Stopped early" : "Out of guesses");
     $("rank").textContent = p ? Game.rank(p.beat).name : "Practice";
     $("doneBody").className = $("done").open ? "still" : "";
     const top = p && Math.max(...p.bins);
@@ -301,19 +375,20 @@
           bar.style.setProperty("--h", 72 * b / top);
           return bar;
         })),
-        el("div", { className: "hint ends-of", "aria-hidden": "true" }, el("span", {}, "0 (best)"), el("span", {}, "900")),
+        el("div", { className: "hint ends-of", "aria-hidden": "true" }, el("span", {}, "0"), el("span", {}, "900 (best)")),
         el("p", { className: "hint" }, (p.games ? `From ${p.games} finished ${p.games === 1 ? "game" : "games"} and 1,000 simulated ones.`
           : "An estimate from 1,000 simulated games, until real ones are counted.") + (early ? " This game is not added, because you stopped early." : "")),
       ] : [el("p", { className: "hint", style: "margin-top:16px" }, "Turn off unlimited guesses to get a rank.")]),
       el("ul", { className: "list" }, row("Squares filled", `${got.length} of 9`),
         ...(rarest ? [el("li", {}, el("span", {}, "Rarest pick"), el("span", { className: "who" }, flag(rarest.iso), el("span", {}, `${name(rarest.iso)}, ${percent(rarest.share)}`)))] : []),
         ...(saved.best !== null ? [row("Your best score", String(saved.best))] : []),
-        ...(saved.games ? [row("Games finished", String(saved.games))] : [])));
+        ...(saved.games ? [row("Games finished", String(saved.games))] : []),
+        ...(mode === "daily" ? [row("Next daily grid", untilTomorrow())] : [])));
     if (!$("done").open) { $("done").showModal(); $("done").scrollTop = 0; }
   }
 
   async function copy() {
-    const text = Game.shareText(state, beatLine(place()));
+    const text = Game.shareText(state, beatLine(place()), mode === "daily" ? `Daily ${dateText({ month: "short", year: "numeric" })}` : "");
     try { await navigator.clipboard.writeText(text); return true; }
     catch { $("done").close(); show("Copy your result", el("pre", {}, text)); return false; }
   }
@@ -355,12 +430,12 @@
   const HELP = [
     "Fill all nine squares. Each needs a country that fits both its row and its column.",
     "You have 10 guesses, and each country can be used once. A right or wrong guess costs one. If there is no data for a country, the guess is free.",
-    "Your score starts at 900. Each filled square swaps 100 points for the share of people likely to pick that country, so rarer answers score better. Lowest wins.",
+    "Each filled square earns up to 100 points: 100 minus the share of people who pick that country. Rarer answers earn more, and the most you can get is just under 900.",
     "Some answers are disputed. They count, and the game tells you why.",
     "Rarity starts as an estimate from Wikipedia page views. Real players' answers take over as they come in.",
     "At the end you get a rank from how many games you beat. That starts as an estimate from 1,000 simulated players who get 7 in 10 guesses right, and real finished games take over as they come in.",
     "To count answers and games, the site stores your right answers and which grids you finished with a random ID kept in your browser. It also keeps a tally of final scores. It does not store your name, email or address, and uses no cookies.",
-    "Every refresh makes a new grid.",
+    "Daily is one grid a day, the same for everyone, with one try. Random gives you a new grid every time.",
     "There are 197 countries here: the 193 UN members plus Vatican City, Palestine, Kosovo and Taiwan. That is a choice for the game, not a legal position.",
   ];
 
@@ -384,6 +459,7 @@
     early = true;
     said = "";
     draw();
+    keep();
     finished();
     beep("over");
   };
@@ -395,7 +471,18 @@
     $("share2").textContent = "Copied!";
     setTimeout(() => { $("share2").textContent = "Copy result"; }, 1500);
   };
-  $("again").onclick = () => { $("done").close(); $("new").click(); };
+  $("again").onclick = () => {
+    $("done").close();
+    if (mode === "daily") openMode("random");
+    if (state.over) newGrid();
+    beep("start");
+  };
+  $("daily").onclick = () => { if (mode !== "daily") openMode("daily"); };
+  $("random").onclick = () => { if (mode !== "random") openMode("random"); };
+  // A page left open overnight picks up the new day's grid.
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && mode === "daily" && localDay(new Date()) !== localDay(now)) location.reload();
+  });
   $("q").oninput = find;
   $("q").onkeydown = e => {
     if ((e.key === "ArrowDown" || e.key === "ArrowUp") && hits.length) {
@@ -408,5 +495,5 @@
     d.onclick = e => { if (e.target === d || e.target.closest("[data-close]")) d.close(); };
   $("foot").textContent = (online ? "" : "Opened from a file, so rarity is an estimate and answers are not counted. ")
     + "Country data from world-countries (ODbL). Flags from flag-icons (MIT). Each category links to its source.";
-  newGrid();
+  openMode(memory.get("mode", "random") === "daily" ? "daily" : "random");
 }

@@ -14,8 +14,9 @@
   --edge:light-dark(#1d2b53,#05060f);--panel:light-dark(#fff1e8,#1d2b53);--ink:light-dark(#1d2b53,#fff1e8);
   --soft:light-dark(#5a5470,#b9b6cf);--shade:light-dark(#d9bfae,#121b38);--shine:light-dark(#fff,#3a4c85);
   --well:light-dark(#fff,#0f1730);--bad:light-dark(#c4003b,#ff7a9c);--dark:#1d2b53;
-  --blue:#29adff;--pink:#ff77a8;--gold:#ffd21f;--green:#1fd655}
+  --blue:#29adff;--gold:#ffd21f;--green:#1fd655}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;min-height:100vh;color:var(--ink);font:400 21px/1.25 Pixel,ui-monospace,monospace;font-synthesis:none;font-variant-ligatures:none;
   image-rendering:pixelated;background:linear-gradient(light-dark(#0000,#0a0f38c4),light-dark(#0000,#0a0f38c4)) fixed,#29a3f5 url(map.png) center/cover fixed}
 button,input{font:inherit;color:inherit}
@@ -40,17 +41,18 @@ h2{margin:0;font-size:26px;line-height:1.3}
 .btn:active:not(:disabled){transform:translateY(var(--p));--hi:var(--lo)}
 .btn:disabled{color:var(--soft);cursor:default;--hi:var(--panel);--lo:var(--panel)}
 main{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:calc(var(--s)*4);align-items:start}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--s)*2);margin-bottom:calc(var(--s)*3)}
+.modes [aria-pressed=true]{background:var(--gold);color:var(--dark);--hi:#d98a00;--lo:#fff3a3}
+.modes [aria-pressed=true]::before{content:"";display:inline-block;margin-right:10px;border:6px solid transparent;border-left-color:currentColor;border-right:0}
 #say{margin:0 0 calc(var(--s)*3);position:relative;padding:14px 18px 14px 42px;min-height:56px}
 #say::before{content:"";position:absolute;left:20px;top:22px;border:6px solid transparent;border-left-color:currentColor;border-right:0;animation:blink 1s steps(1) infinite}
 #say.bad{color:var(--bad)}
 
 #grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--p)*4)}
-#grid>*{position:relative;aspect-ratio:1/.92;background:var(--panel)}
-#grid>:nth-child(-n+4){aspect-ratio:auto;min-height:98px}
+#grid>*{position:relative;aspect-ratio:1/.84;background:var(--panel)}
 .cat{display:flex;align-items:center;justify-content:center;text-align:center;padding:var(--s) 6px;font-size:clamp(15px,2.1vw,23px);line-height:1;color:var(--dark)}
 .cat span{overflow-wrap:break-word;max-width:100%}
-#grid>.cat{background:var(--pink);--hi:#ffc2d9;--lo:#c93f78}
-#grid>.cat:nth-child(-n+4){background:var(--blue);--hi:#a5e0ff;--lo:#0b6fc2}
+#grid>.cat{background:var(--blue);--hi:#a5e0ff;--lo:#0b6fc2}
 #grid>.corner{background:#1d2b53!important;color:#fff1e8;--hi:#3a4c85!important;--lo:#0b1230!important;font-size:clamp(15px,1.8vw,19px)}
 button.cat:hover,.cell:hover{filter:brightness(1.08)}
 #grid>button:active{transform:translateY(var(--p))}
@@ -95,7 +97,10 @@ aside{display:grid;gap:calc(var(--s)*3)}
 .list .mine small{color:inherit}
 .who{display:flex;align-items:center;gap:14px}
 .who img{width:32px;height:24px;box-shadow:0 0 0 2px var(--edge);flex:none}
-footer p{margin:calc(var(--s)*4) 0;padding:12px 18px!important;font-size:19px}
+footer .panel{margin:calc(var(--s)*4) 0;padding:14px 18px}
+footer p{margin:0;font-size:19px;color:var(--soft)}
+footer .by{margin-bottom:4px;font-size:23px;color:var(--ink)}
+footer a{display:inline-block;margin-left:12px;padding:6px 0;color:inherit;text-underline-offset:4px}
 
 dialog{width:min(500px,calc(100vw - 32px));max-height:min(80vh,660px);border:0;background:var(--panel);color:var(--ink);padding:calc(var(--s)*3)}
 dialog[open]{animation:pop .2s steps(4)}
@@ -162,10 +167,9 @@ dialog a{color:inherit;text-underline-offset:3px}
   #say{min-height:72px;padding:10px 14px 10px 34px;margin-bottom:18px;font-size:20px}
   #say::before{left:14px;top:17px}
   #grid{gap:9px}
-  #grid>*,#grid>:nth-child(-n+4){aspect-ratio:auto;height:104px}
-  #grid>:nth-child(-n+4){height:auto;min-height:88px}
-  .cat{padding:3px 0;font-size:15px;letter-spacing:-.4px}
-  .corner{font-size:15px!important}
+  #grid>*{aspect-ratio:auto;height:104px}
+  .cat{padding:3px;font-size:14px;letter-spacing:-.3px}
+  .corner{font-size:14px!important}
   .cell.open b{font-size:24px}
   .cell .cap{height:52px;padding:3px 5px 0;font-size:16px;line-height:14px}
   .cell .cap>span:first-child,.cell .cap>.long:first-child{white-space:normal;font-size:16px;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
@@ -183,6 +187,7 @@ dialog a{color:inherit;text-underline-offset:3px}
 </header>
 <main class="wrap">
   <section aria-label="Grid">
+    <div class="modes" role="group" aria-label="Game mode"><button class="btn" id="daily">Daily</button><button class="btn" id="random">Random</button></div>
     <p id="say" class="panel" role="status" aria-live="polite"></p>
     <div id="grid"></div>
   </section>
@@ -193,13 +198,13 @@ dialog a{color:inherit;text-underline-offset:3px}
       <button class="btn" id="share">Copy result</button>
     </div>
     <div class="panel">
-      <label class="switch">Unlimited guesses<input type="checkbox" role="switch" id="unlimited"></label>
+      <label class="switch" id="unlimitedRow">Unlimited guesses<input type="checkbox" role="switch" id="unlimited"></label>
       <label class="switch">Sound<input type="checkbox" role="switch" id="sound"></label>
     </div>
     <div class="panel"><h2 style="margin-bottom:8px">Rarity</h2><ul class="list" id="key"></ul></div>
   </aside>
 </main>
-<footer class="wrap"><p class="panel" id="foot"></p></footer>
+<footer class="wrap"><div class="panel"><p class="by">Created by Harry Kim <a href="https://github.com/harrykim7" target="_blank" rel="noopener">GitHub</a></p><p id="foot"></p></div></footer>
 
 <dialog id="pick" aria-labelledby="pickTitle">
   <div class="top"><h2 id="pickTitle"></h2><button class="x" data-close aria-label="Close">X</button></div>

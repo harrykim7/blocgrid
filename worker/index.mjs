@@ -84,9 +84,9 @@ async function finish(request, env) {
   const pairs = rows.flatMap(r => cols.map(c => Game.pairKey(r, c)));
   const found = await env.DB.batch(pairs.map(p => readCounts(env, p)));
   const total = given.reduce((sum, iso, i) => {
-    if (iso === null) return sum + 100;
+    if (iso === null) return sum;
     const cell = Game.live(cells[i], asCounts(found[i]));
-    return sum + (cell.yes[iso] ?? cell.contested[iso].share);
+    return sum + 100 - (cell.yes[iso] ?? cell.contested[iso].share);
   }, 0);
   // Read the earlier games first, so a player is not compared with themselves.
   const [before] = await env.DB.batch([
