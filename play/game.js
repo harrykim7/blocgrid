@@ -13,6 +13,16 @@ var Game = (() => {
     { min: 0, name: "Top Secret", icon: "🟪", colour: "#a13be8" },
   ];
 
+  const SIM_PLAYERS = 1000, SIM_SKILL = 0.7;
+  const RANKS = [
+    { min: 95, name: "Secretary-General" },
+    { min: 80, name: "Foreign Minister" },
+    { min: 60, name: "Ambassador" },
+    { min: 35, name: "Consul" },
+    { min: 15, name: "Attaché" },
+    { min: 0, name: "Intern" },
+  ];
+
   /** Every category as it stands on one day (YYYY-MM-DD). */
   function prepare(data, day) {
     const on = ([, from, to]) => from <= day && day < to;
@@ -204,6 +214,45 @@ var Game = (() => {
   const score = state => state.cells.reduce((sum, c) => sum + (c ? c.share : 100), 0);
   const tier = share => TIERS.find(t => share >= t.min);
 
+  /** Scores of made-up players on this grid. Each guess is right SIM_SKILL of the time,
+   *  and a right guess picks a country as often as people are expected to. */
+  function simulate(grid, rng = Math.random, players = SIM_PLAYERS) {
+    const pools = grid.cells.map(c => [...Object.entries(c.yes),
+      ...Object.entries(c.contested).map(([iso, x]) => [iso, x.share])]);
+    return Array.from({ length: players }, () => {
+      const used = new Set();
+      let total = 900, n = 0;
+      for (let g = 0; g < GUESSES && n < 9; g++) {
+        if (rng() >= SIM_SKILL) continue;
+        const left = pools[n++].filter(([iso]) => !used.has(iso));
+        let at = rng() * left.reduce((sum, [, s]) => sum + s, 0);
+        const pick = left.find(([, s]) => (at -= s) < 0) ?? left.at(-1);
+        if (!pick) continue;
+        used.add(pick[0]);
+        total += pick[1] - 100;
+      }
+      return total;
+    });
+  }
+
+  /** Where a score stands: `beat` is the share of games it is better than, from 1 to 99.
+   *  `scores` are real games, {whole score: how many}. They outweigh the simulation as they grow. */
+  function standing(mine, sims, scores = {}) {
+    const real = Object.entries(scores).map(([s, n]) => [Number(s), n]);
+    const games = real.reduce((sum, [, n]) => sum + n, 0);
+    const worse = (list, me) => list.reduce((sum, [s, n]) => sum + (s > me ? n : s === me ? n / 2 : 0), 0);
+    const made = sims.map(s => [s, 1]);
+    const bin = s => Math.min(9, Math.floor(s / 90));
+    const blend = f => share(f(real, Math.round(mine)), games, 100 * f(made, mine) / sims.length);
+    return {
+      games, mine: bin(mine), beat: Math.min(99, Math.max(1, blend(worse))),
+      bins: Array.from({ length: 10 }, (_, i) =>
+        blend(list => list.reduce((sum, [s, n]) => sum + (bin(s) === i ? n : 0), 0))),
+    };
+  }
+
+  const rank = beat => RANKS.find(r => beat >= r.min);
+
   /** Rounds down, so 4.97% never reads as 5% beside the tier below 5%. */
   const percent = share => share >= 10 ? `${Math.floor(share)}%`
     : share < 0.1 ? "under 0.1%" : `${Math.floor(share * 10 + 1e-9) / 10}%`;
@@ -235,13 +284,13 @@ var Game = (() => {
     return found.sort((a, b) => a.key - b.key || a.name.localeCompare(b.name)).slice(0, limit);
   }
 
-  function shareText(state) {
+  function shareText(state, line = "") {
     const icons = state.cells.map(c => c ? tier(c.share).icon : "⬜");
     const rows = [0, 3, 6].map(i => icons.slice(i, i + 3).join(""));
-    return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...rows].join("\n");
+    return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...(line ? [line] : []), ...rows].join("\n");
   }
 
-  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, start, guess,
-    score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
+  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, answers, start, guess,
+    simulate, standing, rank, score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
 })();
 if (typeof module !== "undefined") module.exports = Game;

@@ -116,6 +116,29 @@ dialog a{color:inherit;text-underline-offset:3px}
 #hits small{font-size:19px;margin-left:auto}
 #tried{margin:calc(var(--s)*2) 0 0}#tried:empty{display:none}
 
+#done{text-align:center;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);padding-block:16px var(--p)}
+#done .top{text-align:left;align-items:center;margin-bottom:4px}
+#done .x{margin-block:0}
+#rank{font:400 24px/1.3 Title,monospace;color:var(--gold);text-shadow:2px 0 #1d2b53,-2px 0 #1d2b53,0 2px #1d2b53,0 -2px #1d2b53,2px 2px #1d2b53,-2px -2px #1d2b53,2px -2px #1d2b53,-2px 2px #1d2b53,0 5px #1d2b53;margin-bottom:calc(var(--s)*2)}
+.sum{display:flex;align-items:center;justify-content:center;gap:calc(var(--s)*4)}
+.sum b{display:block;font:400 40px/1.1 Title,monospace}
+.new{display:inline-block;padding:2px 8px;background:var(--green);color:var(--dark);animation:blink 1s steps(1) infinite}
+.mini{display:grid;grid-template-columns:repeat(3,24px);gap:6px}
+.mini i{height:24px;background:var(--c,var(--shade));box-shadow:0 0 0 2px var(--edge),inset 3px 3px #fff8,inset -3px -3px #0004}
+.beat{margin:calc(var(--s)*2) 0 0!important;font-size:26px;line-height:1.1}
+.bars{display:grid;grid-template-columns:repeat(10,1fr);align-items:end;gap:4px;height:80px;margin-top:var(--s);border-bottom:var(--p) solid var(--edge)}
+.bars i{height:max(4px,calc(var(--h)*1%));background:var(--blue);box-shadow:inset 3px 3px #fff6,inset -3px 0 #0003;transform-origin:bottom;animation:rise .5s steps(8)}
+.still .bars i{animation:none}
+.bars .me{background:var(--gold);position:relative}
+.bars .me::before{content:"You";position:absolute;bottom:100%;left:50%;translate:-50% 0;font-style:normal;line-height:20px}
+.ends-of{display:flex;justify-content:space-between}
+#doneBody .hint{line-height:1.15}
+#doneBody .list li{padding-block:5px}
+#doneBody .list{margin-top:var(--s);text-align:left}
+.ends{display:flex;flex-wrap:wrap;gap:calc(var(--s)*2);position:sticky;bottom:var(--p);background:var(--panel);padding:16px 4px 20px;margin:0 -4px}
+.ends .btn{flex:1}
+@keyframes rise{from{transform:scaleY(0)}}
+
 .bit{position:fixed;z-index:9;width:8px;height:8px;pointer-events:none}
 .tag{position:fixed;z-index:9;pointer-events:none;translate:-50% 0;white-space:nowrap;font:400 14px/1 Title,monospace;color:#fff;text-shadow:2px 0 #1d2b53,-2px 0 #1d2b53,0 2px #1d2b53,0 -2px #1d2b53,2px 2px #1d2b53,-2px 2px #1d2b53,2px -2px #1d2b53,-2px -2px #1d2b53,0 5px #1d2b53}
 #grid>.land{animation:land .35s steps(5)}
@@ -146,6 +169,9 @@ dialog a{color:inherit;text-underline-offset:3px}
   .cell.open b{font-size:24px}
   .cell .cap{height:52px;padding:3px 5px 0;font-size:16px;line-height:14px}
   .cell .cap>span:first-child,.cell .cap>.long:first-child{white-space:normal;font-size:16px;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  #rank{font-size:18px}
+  .ends{gap:12px}
+  .ends .main{flex-basis:100%;order:-1}
   .cell .dot{width:8px;height:8px;margin:0 5px 0 2px}
 }
 </style>
@@ -180,6 +206,12 @@ dialog a{color:inherit;text-underline-offset:3px}
   <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="hits" aria-label="Country" placeholder="Type a country" autocomplete="off" autocorrect="off" spellcheck="false">
   <ul id="hits" role="listbox" aria-label="Matching countries"></ul>
   <p id="tried" class="hint"></p>
+</dialog>
+<dialog id="done" aria-labelledby="rank">
+  <div class="top"><span class="hint" id="doneKind"></span><button class="x" data-close aria-label="Close">X</button></div>
+  <h2 id="rank"></h2>
+  <div id="doneBody"></div>
+  <div class="ends"><button class="btn" data-close>See answers</button><button class="btn" id="share2">Copy result</button><button class="btn main" id="again">New grid</button></div>
 </dialog>
 <dialog id="info" aria-labelledby="infoTitle">
   <div class="top"><h2 id="infoTitle"></h2><button class="x" data-close aria-label="Close">X</button></div>

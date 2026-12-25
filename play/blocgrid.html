@@ -116,6 +116,29 @@ dialog a{color:inherit;text-underline-offset:3px}
 #hits small{font-size:19px;margin-left:auto}
 #tried{margin:calc(var(--s)*2) 0 0}#tried:empty{display:none}
 
+#done{text-align:center;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);padding-block:16px var(--p)}
+#done .top{text-align:left;align-items:center;margin-bottom:4px}
+#done .x{margin-block:0}
+#rank{font:400 24px/1.3 Title,monospace;color:var(--gold);text-shadow:2px 0 #1d2b53,-2px 0 #1d2b53,0 2px #1d2b53,0 -2px #1d2b53,2px 2px #1d2b53,-2px -2px #1d2b53,2px -2px #1d2b53,-2px 2px #1d2b53,0 5px #1d2b53;margin-bottom:calc(var(--s)*2)}
+.sum{display:flex;align-items:center;justify-content:center;gap:calc(var(--s)*4)}
+.sum b{display:block;font:400 40px/1.1 Title,monospace}
+.new{display:inline-block;padding:2px 8px;background:var(--green);color:var(--dark);animation:blink 1s steps(1) infinite}
+.mini{display:grid;grid-template-columns:repeat(3,24px);gap:6px}
+.mini i{height:24px;background:var(--c,var(--shade));box-shadow:0 0 0 2px var(--edge),inset 3px 3px #fff8,inset -3px -3px #0004}
+.beat{margin:calc(var(--s)*2) 0 0!important;font-size:26px;line-height:1.1}
+.bars{display:grid;grid-template-columns:repeat(10,1fr);align-items:end;gap:4px;height:80px;margin-top:var(--s);border-bottom:var(--p) solid var(--edge)}
+.bars i{height:max(4px,calc(var(--h)*1%));background:var(--blue);box-shadow:inset 3px 3px #fff6,inset -3px 0 #0003;transform-origin:bottom;animation:rise .5s steps(8)}
+.still .bars i{animation:none}
+.bars .me{background:var(--gold);position:relative}
+.bars .me::before{content:"You";position:absolute;bottom:100%;left:50%;translate:-50% 0;font-style:normal;line-height:20px}
+.ends-of{display:flex;justify-content:space-between}
+#doneBody .hint{line-height:1.15}
+#doneBody .list li{padding-block:5px}
+#doneBody .list{margin-top:var(--s);text-align:left}
+.ends{display:flex;flex-wrap:wrap;gap:calc(var(--s)*2);position:sticky;bottom:var(--p);background:var(--panel);padding:16px 4px 20px;margin:0 -4px}
+.ends .btn{flex:1}
+@keyframes rise{from{transform:scaleY(0)}}
+
 .bit{position:fixed;z-index:9;width:8px;height:8px;pointer-events:none}
 .tag{position:fixed;z-index:9;pointer-events:none;translate:-50% 0;white-space:nowrap;font:400 14px/1 Title,monospace;color:#fff;text-shadow:2px 0 #1d2b53,-2px 0 #1d2b53,0 2px #1d2b53,0 -2px #1d2b53,2px 2px #1d2b53,-2px 2px #1d2b53,2px -2px #1d2b53,-2px -2px #1d2b53,0 5px #1d2b53}
 #grid>.land{animation:land .35s steps(5)}
@@ -146,6 +169,9 @@ dialog a{color:inherit;text-underline-offset:3px}
   .cell.open b{font-size:24px}
   .cell .cap{height:52px;padding:3px 5px 0;font-size:16px;line-height:14px}
   .cell .cap>span:first-child,.cell .cap>.long:first-child{white-space:normal;font-size:16px;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  #rank{font-size:18px}
+  .ends{gap:12px}
+  .ends .main{flex-basis:100%;order:-1}
   .cell .dot{width:8px;height:8px;margin:0 5px 0 2px}
 }
 </style>
@@ -181,6 +207,12 @@ dialog a{color:inherit;text-underline-offset:3px}
   <ul id="hits" role="listbox" aria-label="Matching countries"></ul>
   <p id="tried" class="hint"></p>
 </dialog>
+<dialog id="done" aria-labelledby="rank">
+  <div class="top"><span class="hint" id="doneKind"></span><button class="x" data-close aria-label="Close">X</button></div>
+  <h2 id="rank"></h2>
+  <div id="doneBody"></div>
+  <div class="ends"><button class="btn" data-close>See answers</button><button class="btn" id="share2">Copy result</button><button class="btn main" id="again">New grid</button></div>
+</dialog>
 <dialog id="info" aria-labelledby="infoTitle">
   <div class="top"><h2 id="infoTitle"></h2><button class="x" data-close aria-label="Close">X</button></div>
   <div id="infoBody"></div>
@@ -208,6 +240,16 @@ var Game = (() => {
     { min: 2, name: "Backchannel", icon: "🟧", colour: "#ff8f00" },
     { min: 0.5, name: "Classified", icon: "🟥", colour: "#ff004d" },
     { min: 0, name: "Top Secret", icon: "🟪", colour: "#a13be8" },
+  ];
+
+  const SIM_PLAYERS = 1000, SIM_SKILL = 0.7;
+  const RANKS = [
+    { min: 95, name: "Secretary-General" },
+    { min: 80, name: "Foreign Minister" },
+    { min: 60, name: "Ambassador" },
+    { min: 35, name: "Consul" },
+    { min: 15, name: "Attaché" },
+    { min: 0, name: "Intern" },
   ];
 
   /** Every category as it stands on one day (YYYY-MM-DD). */
@@ -401,6 +443,45 @@ var Game = (() => {
   const score = state => state.cells.reduce((sum, c) => sum + (c ? c.share : 100), 0);
   const tier = share => TIERS.find(t => share >= t.min);
 
+  /** Scores of made-up players on this grid. Each guess is right SIM_SKILL of the time,
+   *  and a right guess picks a country as often as people are expected to. */
+  function simulate(grid, rng = Math.random, players = SIM_PLAYERS) {
+    const pools = grid.cells.map(c => [...Object.entries(c.yes),
+      ...Object.entries(c.contested).map(([iso, x]) => [iso, x.share])]);
+    return Array.from({ length: players }, () => {
+      const used = new Set();
+      let total = 900, n = 0;
+      for (let g = 0; g < GUESSES && n < 9; g++) {
+        if (rng() >= SIM_SKILL) continue;
+        const left = pools[n++].filter(([iso]) => !used.has(iso));
+        let at = rng() * left.reduce((sum, [, s]) => sum + s, 0);
+        const pick = left.find(([, s]) => (at -= s) < 0) ?? left.at(-1);
+        if (!pick) continue;
+        used.add(pick[0]);
+        total += pick[1] - 100;
+      }
+      return total;
+    });
+  }
+
+  /** Where a score stands: `beat` is the share of games it is better than, from 1 to 99.
+   *  `scores` are real games, {whole score: how many}. They outweigh the simulation as they grow. */
+  function standing(mine, sims, scores = {}) {
+    const real = Object.entries(scores).map(([s, n]) => [Number(s), n]);
+    const games = real.reduce((sum, [, n]) => sum + n, 0);
+    const worse = (list, me) => list.reduce((sum, [s, n]) => sum + (s > me ? n : s === me ? n / 2 : 0), 0);
+    const made = sims.map(s => [s, 1]);
+    const bin = s => Math.min(9, Math.floor(s / 90));
+    const blend = f => share(f(real, Math.round(mine)), games, 100 * f(made, mine) / sims.length);
+    return {
+      games, mine: bin(mine), beat: Math.min(99, Math.max(1, blend(worse))),
+      bins: Array.from({ length: 10 }, (_, i) =>
+        blend(list => list.reduce((sum, [s, n]) => sum + (bin(s) === i ? n : 0), 0))),
+    };
+  }
+
+  const rank = beat => RANKS.find(r => beat >= r.min);
+
   /** Rounds down, so 4.97% never reads as 5% beside the tier below 5%. */
   const percent = share => share >= 10 ? `${Math.floor(share)}%`
     : share < 0.1 ? "under 0.1%" : `${Math.floor(share * 10 + 1e-9) / 10}%`;
@@ -432,14 +513,14 @@ var Game = (() => {
     return found.sort((a, b) => a.key - b.key || a.name.localeCompare(b.name)).slice(0, limit);
   }
 
-  function shareText(state) {
+  function shareText(state, line = "") {
     const icons = state.cells.map(c => c ? tier(c.share).icon : "⬜");
     const rows = [0, 3, 6].map(i => icons.slice(i, i + 3).join(""));
-    return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...rows].join("\n");
+    return [`${SITE_NAME} · ${Math.round(score(state))}${state.unlimited ? " ∞" : ""}`, ...(line ? [line] : []), ...rows].join("\n");
   }
 
-  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, start, guess,
-    score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
+  return { SITE_NAME, GUESSES, TIERS, prepare, stateOf, seeded, canFill, makeGrid, answers, start, guess,
+    simulate, standing, rank, score, tier, percent, pairKey, share, live, reshare, normalise, search, shareText };
 })();
 if (typeof module !== "undefined") module.exports = Game;
 </script>
@@ -452,6 +533,7 @@ if (typeof module !== "undefined") module.exports = Game;
     .map(n => String(n).padStart(2, "0")).join("-");
   const world = Game.prepare(DATA, today);
   let state, asked = 0, active = 0, hits = [], sure = false;
+  let early = false, scores = {}, saved = null, opening = 0; // for the results popup
   let said = "", counted = null, revealed = false; // real counts for the answer lists, once the game is over
 
   // Browsers can block storage. The game must still work.
@@ -499,7 +581,10 @@ if (typeof module !== "undefined") module.exports = Game;
     memory.set("lastGrid", [...grid.rows, ...grid.cols]);
     state = Game.start(grid, $("unlimited").checked);
     counted = null;
-    revealed = false;
+    revealed = early = false;
+    scores = {};
+    saved = null;
+    clearTimeout(opening);
     said = "";
     say("Pick a square and name a country that fits both its row and its column.");
     draw();
@@ -617,10 +702,10 @@ if (typeof module !== "undefined") module.exports = Game;
     $("left").textContent = state.unlimited ? "∞" : state.guesses;
     const begun = state.guesses < Game.GUESSES;
     $("unlimited").disabled = begun;
-    $("finish").disabled = !begun || state.over;
+    $("finish").disabled = !begun && !state.over;
     $("share").disabled = !state.over;
     sure = false;
-    $("finish").textContent = "Finish";
+    $("finish").textContent = state.over ? "See results" : "Finish";
   }
 
   function ask(n) {
@@ -690,11 +775,74 @@ if (typeof module !== "undefined") module.exports = Game;
   async function finished() {
     const n = state.cells.filter(Boolean).length;
     say(`${said ? said + " " : ""}You filled ${n} of 9 and scored ${Math.round(Game.score(state))}. Select a square to see its answers.`);
-    if (revealed) return;
+    if (revealed) { if ($("done").open) results(); return; }
     revealed = true;
     const grid = state.grid;
+    opening = setTimeout(() => { if (!document.querySelector("dialog[open]")) results(); }, calm.matches ? 300 : n === 9 ? 2200 : 1300);
+    if (ranked()) api("/api/finish", { rows: grid.rows, cols: grid.cols, cells: state.cells.map(c => c && c.iso), player: player() }).then(reply => {
+      if (!reply || state.grid !== grid) return;
+      scores = reply.scores;
+      if ($("done").open) results();
+    });
     const all = await api(`/api/counts?pairs=${[...Array(9).keys()].map(pair).join()}`);
     if (all && state.grid === grid) counted = [...Array(9).keys()].map(i => Game.live(grid.cells[i], all[pair(i)] ?? {}));
+  }
+
+  /** Games that are compared with others: ten guesses, played to the end. */
+  const ranked = () => !state.unlimited && !early;
+
+  /** Beaten share and rank, or null in unlimited mode, where anyone can fill the grid. */
+  function place() {
+    if (state.unlimited) return null;
+    // The same seed each time, so reopening the popup shows the same number.
+    return Game.standing(Game.score(state), Game.simulate(state.grid, Game.seeded(1)), scores);
+  }
+  const beatLine = p => p ? `Better than ${Math.floor(p.beat)}% of games` : "";
+
+  function results() {
+    const total = Math.round(Game.score(state)), got = state.cells.filter(Boolean), p = place();
+    if (!saved) {
+      const old = memory.get("record", {}), best = Number.isFinite(old.best) ? old.best : null, games = old.games || 0;
+      saved = { isBest: best !== null && ranked() && total < best, best, games: games + (ranked() ? 1 : 0) };
+      if (ranked() && (best === null || total < best)) saved.best = total;
+      if (ranked()) memory.set("record", { best: saved.best, games: saved.games });
+    }
+    const rarest = got.length ? got.reduce((a, b) => b.share < a.share ? b : a) : null;
+    $("doneKind").textContent = state.unlimited ? "Unlimited guesses" : got.length === 9 ? "Grid complete!" : early ? "Stopped early" : "Out of guesses";
+    $("rank").textContent = p ? Game.rank(p.beat).name : "Practice";
+    $("doneBody").className = $("done").open ? "still" : "";
+    const top = p && Math.max(...p.bins);
+    const row = (label, value) => el("li", {}, el("span", {}, label), el("span", {}, value));
+    $("doneBody").replaceChildren(
+      el("div", { className: "sum" },
+        el("div", {}, el("span", { className: "hint" }, "Score"), el("b", {}, String(total)), ...(saved.isBest ? [el("span", { className: "new" }, "New best!")] : [])),
+        el("div", { className: "mini", role: "img", "aria-label": `${got.length} of 9 squares filled` }, ...state.cells.map(c => {
+          const i = el("i");
+          if (c) i.style.setProperty("--c", Game.tier(c.share).colour);
+          return i;
+        }))),
+      ...(p ? [
+        el("p", { className: "beat" }, beatLine(p)),
+        el("div", { className: "bars", "aria-hidden": "true" }, ...p.bins.map((b, i) => {
+          const bar = el("i", { className: i === p.mine ? "me" : "" });
+          bar.style.setProperty("--h", 72 * b / top);
+          return bar;
+        })),
+        el("div", { className: "hint ends-of", "aria-hidden": "true" }, el("span", {}, "0 (best)"), el("span", {}, "900")),
+        el("p", { className: "hint" }, (p.games ? `From ${p.games} finished ${p.games === 1 ? "game" : "games"} and 1,000 simulated ones.`
+          : "An estimate from 1,000 simulated games, until real ones are counted.") + (early ? " This game is not added, because you stopped early." : "")),
+      ] : [el("p", { className: "hint", style: "margin-top:16px" }, "Turn off unlimited guesses to get a rank.")]),
+      el("ul", { className: "list" }, row("Squares filled", `${got.length} of 9`),
+        ...(rarest ? [el("li", {}, el("span", {}, "Rarest pick"), el("span", { className: "who" }, flag(rarest.iso), el("span", {}, `${name(rarest.iso)}, ${percent(rarest.share)}`)))] : []),
+        ...(saved.best !== null ? [row("Your best score", String(saved.best))] : []),
+        ...(saved.games ? [row("Games finished", String(saved.games))] : [])));
+    if (!$("done").open) { $("done").showModal(); $("done").scrollTop = 0; }
+  }
+
+  async function copy() {
+    const text = Game.shareText(state, beatLine(place()));
+    try { await navigator.clipboard.writeText(text); return true; }
+    catch { $("done").close(); show("Copy your result", el("pre", {}, text)); return false; }
   }
 
   function show(title, ...body) {
@@ -737,7 +885,8 @@ if (typeof module !== "undefined") module.exports = Game;
     "Your score starts at 900. Each filled square swaps 100 points for the share of people likely to pick that country, so rarer answers score better. Lowest wins.",
     "Some answers are disputed. They count, and the game tells you why.",
     "Rarity starts as an estimate from Wikipedia page views. Real players' answers take over as they come in.",
-    "To count answers, the site stores each right answer with a random ID kept in your browser. It does not store your name, email or address, and uses no cookies.",
+    "At the end you get a rank from how many games you beat. That starts as an estimate from 1,000 simulated players who get 7 in 10 guesses right, and real finished games take over as they come in.",
+    "To count answers and games, the site stores your right answers and which grids you finished with a random ID kept in your browser. It also keeps a tally of final scores. It does not store your name, email or address, and uses no cookies.",
     "Every refresh makes a new grid.",
     "There are 197 countries here: the 193 UN members plus Vatican City, Palestine, Kosovo and Taiwan. That is a choice for the game, not a legal position.",
   ];
@@ -756,18 +905,24 @@ if (typeof module !== "undefined") module.exports = Game;
   $("new").onclick = () => { newGrid(); beep("start"); };
   $("help").onclick = () => show("How to play", ...HELP.map(t => el("p", {}, t)));
   $("finish").onclick = () => {
+    if (state.over) return results();
     if (!sure) { sure = true; $("finish").textContent = "Press again to finish"; return; }
     state = { ...state, over: true };
+    early = true;
     said = "";
     draw();
     finished();
     beep("over");
   };
   $("share").onclick = async () => {
-    const text = Game.shareText(state);
-    try { await navigator.clipboard.writeText(text); say("Result copied."); }
-    catch { show("Copy your result", el("pre", {}, text)); }
+    if (await copy()) say("Result copied.");
   };
+  $("share2").onclick = async () => {
+    if (!await copy()) return;
+    $("share2").textContent = "Copied!";
+    setTimeout(() => { $("share2").textContent = "Copy result"; }, 1500);
+  };
+  $("again").onclick = () => { $("done").close(); $("new").click(); };
   $("q").oninput = find;
   $("q").onkeydown = e => {
     if ((e.key === "ArrowDown" || e.key === "ArrowUp") && hits.length) {

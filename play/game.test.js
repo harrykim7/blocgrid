@@ -152,3 +152,39 @@ test("the pixel font can draw every name and label", () => {
   const text = JSON.stringify([Object.values(DATA.countries).map(c => c.name), Object.values(DATA.cats).map(c => c.label)]);
   assert.deepEqual([...new Set(text)].filter(c => c > "\u00ff"), []);
 });
+
+test("simulated players give a spread of believable scores", () => {
+  const grid = Game.makeGrid(world, Game.seeded(5));
+  const sims = Game.simulate(grid, Game.seeded(1));
+  assert.equal(sims.length, 1000);
+  assert.deepEqual(sims, Game.simulate(grid, Game.seeded(1)));
+  assert.ok(sims.every(s => s > 0 && s <= 900));
+  assert.ok(new Set(sims.map(Math.round)).size > 100);
+});
+
+test("standing says what share of games you beat; lower scores are better", () => {
+  const sims = [100, 200, 300, 400];
+  assert.equal(Game.standing(150, sims).beat, 75);
+  assert.equal(Game.standing(200, sims).beat, 62.5); // a tie counts half
+  assert.equal(Game.standing(50, sims).beat, 99); // never 100
+  assert.equal(Game.standing(900, sims).beat, 1);
+  assert.equal(Game.standing(150, sims).games, 0);
+});
+
+test("real finished games take over from the simulation", () => {
+  const s = Game.standing(150, [100, 200, 300, 400], { 100: 40, 500: 10 });
+  assert.equal(s.games, 50);
+  assert.equal(s.beat, 47.5); // half of 20% and 75%
+  assert.equal(s.bins.length, 10);
+  assert.ok(Math.abs(s.bins.reduce((a, b) => a + b) - 100) < 1e-9);
+  assert.equal(s.mine, 1);
+});
+
+test("rank goes up with the share of games beaten", () => {
+  assert.deepEqual([1, 15, 35, 60, 80, 95].map(b => Game.rank(b).name),
+    ["Intern", "Attaché", "Consul", "Ambassador", "Foreign Minister", "Secretary-General"]);
+});
+
+test("the result can carry a percentile line", () => {
+  assert.equal(Game.shareText(Game.start(toy), "Better than 80%").split("\n")[1], "Better than 80%");
+});

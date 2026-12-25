@@ -2,8 +2,11 @@
 
 Serves the page and counts which countries players name for each pair of categories.
 
-- Stored: a random player ID, the pair, and the first right answer for that pair. Nothing else.
+- Stored: a random player ID with the first right answer for each pair, and which grids that ID finished.
+- Also stored: how many finished games got each score. Scores are not linked to players.
 - Rarity is `(answers + 50 x estimate) / (players + 50)`, so real answers outweigh the estimate after 50 players.
+- A percentile compares a score with every finished game, blended the same way with 1,000 simulated games.
+  Unlimited games and games stopped early are not added.
 - If the server or database is down, the page still works and shows the estimate.
 
 Run it on this computer, then open http://localhost:8787:

@@ -6,6 +6,7 @@
     .map(n => String(n).padStart(2, "0")).join("-");
   const world = Game.prepare(DATA, today);
   let state, asked = 0, active = 0, hits = [], sure = false;
+  let early = false, scores = {}, saved = null, opening = 0; // for the results popup
   let said = "", counted = null, revealed = false; // real counts for the answer lists, once the game is over
 
   // Browsers can block storage. The game must still work.
@@ -53,7 +54,10 @@
     memory.set("lastGrid", [...grid.rows, ...grid.cols]);
     state = Game.start(grid, $("unlimited").checked);
     counted = null;
-    revealed = false;
+    revealed = early = false;
+    scores = {};
+    saved = null;
+    clearTimeout(opening);
     said = "";
     say("Pick a square and name a country that fits both its row and its column.");
     draw();
@@ -171,10 +175,10 @@
     $("left").textContent = state.unlimited ? "∞" : state.guesses;
     const begun = state.guesses < Game.GUESSES;
     $("unlimited").disabled = begun;
-    $("finish").disabled = !begun || state.over;
+    $("finish").disabled = !begun && !state.over;
     $("share").disabled = !state.over;
     sure = false;
-    $("finish").textContent = "Finish";
+    $("finish").textContent = state.over ? "See results" : "Finish";
   }
 
   function ask(n) {
@@ -244,11 +248,74 @@
   async function finished() {
     const n = state.cells.filter(Boolean).length;
     say(`${said ? said + " " : ""}You filled ${n} of 9 and scored ${Math.round(Game.score(state))}. Select a square to see its answers.`);
-    if (revealed) return;
+    if (revealed) { if ($("done").open) results(); return; }
     revealed = true;
     const grid = state.grid;
+    opening = setTimeout(() => { if (!document.querySelector("dialog[open]")) results(); }, calm.matches ? 300 : n === 9 ? 2200 : 1300);
+    if (ranked()) api("/api/finish", { rows: grid.rows, cols: grid.cols, cells: state.cells.map(c => c && c.iso), player: player() }).then(reply => {
+      if (!reply || state.grid !== grid) return;
+      scores = reply.scores;
+      if ($("done").open) results();
+    });
     const all = await api(`/api/counts?pairs=${[...Array(9).keys()].map(pair).join()}`);
     if (all && state.grid === grid) counted = [...Array(9).keys()].map(i => Game.live(grid.cells[i], all[pair(i)] ?? {}));
+  }
+
+  /** Games that are compared with others: ten guesses, played to the end. */
+  const ranked = () => !state.unlimited && !early;
+
+  /** Beaten share and rank, or null in unlimited mode, where anyone can fill the grid. */
+  function place() {
+    if (state.unlimited) return null;
+    // The same seed each time, so reopening the popup shows the same number.
+    return Game.standing(Game.score(state), Game.simulate(state.grid, Game.seeded(1)), scores);
+  }
+  const beatLine = p => p ? `Better than ${Math.floor(p.beat)}% of games` : "";
+
+  function results() {
+    const total = Math.round(Game.score(state)), got = state.cells.filter(Boolean), p = place();
+    if (!saved) {
+      const old = memory.get("record", {}), best = Number.isFinite(old.best) ? old.best : null, games = old.games || 0;
+      saved = { isBest: best !== null && ranked() && total < best, best, games: games + (ranked() ? 1 : 0) };
+      if (ranked() && (best === null || total < best)) saved.best = total;
+      if (ranked()) memory.set("record", { best: saved.best, games: saved.games });
+    }
+    const rarest = got.length ? got.reduce((a, b) => b.share < a.share ? b : a) : null;
+    $("doneKind").textContent = state.unlimited ? "Unlimited guesses" : got.length === 9 ? "Grid complete!" : early ? "Stopped early" : "Out of guesses";
+    $("rank").textContent = p ? Game.rank(p.beat).name : "Practice";
+    $("doneBody").className = $("done").open ? "still" : "";
+    const top = p && Math.max(...p.bins);
+    const row = (label, value) => el("li", {}, el("span", {}, label), el("span", {}, value));
+    $("doneBody").replaceChildren(
+      el("div", { className: "sum" },
+        el("div", {}, el("span", { className: "hint" }, "Score"), el("b", {}, String(total)), ...(saved.isBest ? [el("span", { className: "new" }, "New best!")] : [])),
+        el("div", { className: "mini", role: "img", "aria-label": `${got.length} of 9 squares filled` }, ...state.cells.map(c => {
+          const i = el("i");
+          if (c) i.style.setProperty("--c", Game.tier(c.share).colour);
+          return i;
+        }))),
+      ...(p ? [
+        el("p", { className: "beat" }, beatLine(p)),
+        el("div", { className: "bars", "aria-hidden": "true" }, ...p.bins.map((b, i) => {
+          const bar = el("i", { className: i === p.mine ? "me" : "" });
+          bar.style.setProperty("--h", 72 * b / top);
+          return bar;
+        })),
+        el("div", { className: "hint ends-of", "aria-hidden": "true" }, el("span", {}, "0 (best)"), el("span", {}, "900")),
+        el("p", { className: "hint" }, (p.games ? `From ${p.games} finished ${p.games === 1 ? "game" : "games"} and 1,000 simulated ones.`
+          : "An estimate from 1,000 simulated games, until real ones are counted.") + (early ? " This game is not added, because you stopped early." : "")),
+      ] : [el("p", { className: "hint", style: "margin-top:16px" }, "Turn off unlimited guesses to get a rank.")]),
+      el("ul", { className: "list" }, row("Squares filled", `${got.length} of 9`),
+        ...(rarest ? [el("li", {}, el("span", {}, "Rarest pick"), el("span", { className: "who" }, flag(rarest.iso), el("span", {}, `${name(rarest.iso)}, ${percent(rarest.share)}`)))] : []),
+        ...(saved.best !== null ? [row("Your best score", String(saved.best))] : []),
+        ...(saved.games ? [row("Games finished", String(saved.games))] : [])));
+    if (!$("done").open) { $("done").showModal(); $("done").scrollTop = 0; }
+  }
+
+  async function copy() {
+    const text = Game.shareText(state, beatLine(place()));
+    try { await navigator.clipboard.writeText(text); return true; }
+    catch { $("done").close(); show("Copy your result", el("pre", {}, text)); return false; }
   }
 
   function show(title, ...body) {
@@ -291,7 +358,8 @@
     "Your score starts at 900. Each filled square swaps 100 points for the share of people likely to pick that country, so rarer answers score better. Lowest wins.",
     "Some answers are disputed. They count, and the game tells you why.",
     "Rarity starts as an estimate from Wikipedia page views. Real players' answers take over as they come in.",
-    "To count answers, the site stores each right answer with a random ID kept in your browser. It does not store your name, email or address, and uses no cookies.",
+    "At the end you get a rank from how many games you beat. That starts as an estimate from 1,000 simulated players who get 7 in 10 guesses right, and real finished games take over as they come in.",
+    "To count answers and games, the site stores your right answers and which grids you finished with a random ID kept in your browser. It also keeps a tally of final scores. It does not store your name, email or address, and uses no cookies.",
     "Every refresh makes a new grid.",
     "There are 197 countries here: the 193 UN members plus Vatican City, Palestine, Kosovo and Taiwan. That is a choice for the game, not a legal position.",
   ];
@@ -310,18 +378,24 @@
   $("new").onclick = () => { newGrid(); beep("start"); };
   $("help").onclick = () => show("How to play", ...HELP.map(t => el("p", {}, t)));
   $("finish").onclick = () => {
+    if (state.over) return results();
     if (!sure) { sure = true; $("finish").textContent = "Press again to finish"; return; }
     state = { ...state, over: true };
+    early = true;
     said = "";
     draw();
     finished();
     beep("over");
   };
   $("share").onclick = async () => {
-    const text = Game.shareText(state);
-    try { await navigator.clipboard.writeText(text); say("Result copied."); }
-    catch { show("Copy your result", el("pre", {}, text)); }
+    if (await copy()) say("Result copied.");
   };
+  $("share2").onclick = async () => {
+    if (!await copy()) return;
+    $("share2").textContent = "Copied!";
+    setTimeout(() => { $("share2").textContent = "Copy result"; }, 1500);
+  };
+  $("again").onclick = () => { $("done").close(); $("new").click(); };
   $("q").oninput = find;
   $("q").onkeydown = e => {
     if ((e.key === "ArrowDown" || e.key === "ArrowUp") && hits.length) {
