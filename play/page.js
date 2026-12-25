@@ -10,6 +10,11 @@
   let said = "", counted = null, revealed = false; // real counts for the answer lists, once the game is over
 
   // Browsers can block storage. The game must still work.
+  // Every visit opens on Daily. A refresh in the same tab stays in the mode you were in.
+  const visit = {
+    get() { try { return sessionStorage.getItem("mode"); } catch { return null; } },
+    set(mode) { try { sessionStorage.setItem("mode", mode); } catch { /* play on */ } },
+  };
   const memory = {
     get(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } },
     set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* play on */ } },
@@ -83,7 +88,7 @@
   function openDaily() {
     dailyGrid ??= Game.daily(DATA, today);
     const old = memory.get("daily", {}), s = old.state;
-    begin(dailyGrid, false, `Daily grid for ${dateText({ month: "long" })}. ${HOW}`);
+    begin(dailyGrid, false, `${dateText({ month: "long" })}: name a country that fits each square's row and column.`);
     const fits = old.day === today && String(old.sides) === String([...dailyGrid.rows, ...dailyGrid.cols]) &&
       s && Array.isArray(s.cells) && s.cells.length === 9 && Array.isArray(s.wrong) && s.wrong.length === 9;
     if (!fits) return;
@@ -95,10 +100,10 @@
   }
 
   function openMode(next) {
-    if (localDay(new Date()) !== localDay(now)) { memory.set("mode", next); location.reload(); return; }
+    if (localDay(new Date()) !== localDay(now)) { visit.set(next); location.reload(); return; }
     if (state) parked[mode] = { state, early, scores, saved, said, counted, revealed, posted, text: $("say").textContent, tone: $("say").classList.contains("bad") ? "bad" : "" };
     mode = next;
-    memory.set("mode", mode);
+    visit.set(mode);
     const p = parked[mode];
     if (mode === "daily") openDaily();
     else if (!p) newGrid();
@@ -435,7 +440,7 @@
     "Rarity starts as an estimate from Wikipedia page views. Real players' answers take over as they come in.",
     "At the end you get a rank from how many games you beat. That starts as an estimate from 1,000 simulated players who get 7 in 10 guesses right, and real finished games take over as they come in.",
     "To count answers and games, the site stores your right answers and which grids you finished with a random ID kept in your browser. It also keeps a tally of final scores. It does not store your name, email or address, and uses no cookies.",
-    "Daily is one grid a day, the same for everyone, with one try. Random gives you a new grid every time.",
+    "The game opens on Daily: one grid a day, the same for everyone, with one try. Random gives you a new grid every time.",
     "There are 197 countries here: the 193 UN members plus Vatican City, Palestine, Kosovo and Taiwan. That is a choice for the game, not a legal position.",
   ];
 
@@ -495,5 +500,5 @@
     d.onclick = e => { if (e.target === d || e.target.closest("[data-close]")) d.close(); };
   $("foot").textContent = (online ? "" : "Opened from a file, so rarity is an estimate and answers are not counted. ")
     + "Country data from world-countries (ODbL). Flags from flag-icons (MIT). Each category links to its source.";
-  openMode(memory.get("mode", "random") === "daily" ? "daily" : "random");
+  openMode(visit.get() === "random" ? "random" : "daily");
 }
