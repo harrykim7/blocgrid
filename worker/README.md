@@ -15,12 +15,10 @@ Run it on this computer, then open http://localhost:8787:
     npx wrangler d1 migrations apply blocgrid --local
     npx wrangler dev
 
-Put it online (needs a Cloudflare account; `wrangler login` opens the browser):
+Put a change online (the database already exists; its ID is in wrangler.jsonc):
 
-    npx wrangler login
-    npx wrangler d1 create blocgrid        # copy the ID it prints into wrangler.jsonc
-    npx wrangler d1 migrations apply blocgrid --remote
     uv run python -m pipeline.cli export
+    npx wrangler d1 migrations apply blocgrid --remote
     npx wrangler deploy
 
 Known limit: IDs are made in the browser, so someone determined could send fake answers.

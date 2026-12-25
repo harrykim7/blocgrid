@@ -2,6 +2,8 @@
 
 Checked 23 December 2026. Each category file names its own source and date.
 
+**Permission:** on 25 December 2026 Harry confirmed that the coup, colonial-history and IMF data may be used on the public site. The "before launch" notes below are settled. The no-ads conditions still apply.
+
 | Source | Used for | Terms | What we do |
 |---|---|---|---|
 | [world-countries 5.1.0](https://github.com/mledoze/countries) | Roster, names, borders, landlocked, the background map | ODbL 1.0 | Credit it. `data/build/countries.json` and the geography lists are a derived database, shared under ODbL |
